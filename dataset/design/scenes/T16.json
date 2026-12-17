@@ -1,0 +1,1377 @@
+[
+  {
+    "task_id": "T16",
+    "image": "support/000.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 306423252,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        -2,
+        -10
+      ],
+      "radius": 13
+    },
+    "pixel_sha256": "b4e5a94e910d201620b64076f9be3d4621b0e6abdda4a5f838327b5fa492581f",
+    "content_sha256": "e36f571a4e8235a9d0634dea2bfc7f606049dd35c23ed06fc56f79ab17c02657"
+  },
+  {
+    "task_id": "T16",
+    "image": "support/001.png",
+    "label": "dax",
+    "class_index": 3,
+    "render_seed": 4053341552,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "color": "red",
+      "shift": [
+        -5,
+        -10
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "6d1c445c509b79bf0aed58d6219b96dcecb4f86fe8671567c3af7ff7398da2a0",
+    "content_sha256": "132699306eca487a9c41f34159a305467c6831060a878572a159bbf437d54d41"
+  },
+  {
+    "task_id": "T16",
+    "image": "support/002.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 998199197,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          true
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        7,
+        -7
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "fc2769718bbe1e5b9000adb3f7b6388db74aade9e449ae339b99e3d13c912806",
+    "content_sha256": "ff199a9af3af4b2bd8f3ed6ce15ee1dda32ecfdb40300febc9e7b9f3b6ea2120"
+  },
+  {
+    "task_id": "T16",
+    "image": "support/003.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 2257883406,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          false,
+          true,
+          false
+        ]
+      ],
+      "color": "purple",
+      "shift": [
+        -6,
+        4
+      ],
+      "radius": 14
+    },
+    "pixel_sha256": "5db961b6cf62e5b1d6aefa75921747a5a7d0080c8374b589b1ca666a66790ab6",
+    "content_sha256": "60a18fc9f7ad3ec707d2587d6e3f4e47fd9cf8ada5f532b70b6b7241a9cb196e"
+  },
+  {
+    "task_id": "T16",
+    "image": "support/004.png",
+    "label": "dax",
+    "class_index": 3,
+    "render_seed": 3969024695,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        -10,
+        11
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "3cd1c4221956f196c071f5a3b033be524480106827ded0959fdda8e353dfb2b3",
+    "content_sha256": "e30e32a2bf3c3d69a131ee81642283d0627e5de5f7d3e388c89f0ce00d177cc6"
+  },
+  {
+    "task_id": "T16",
+    "image": "support/005.png",
+    "label": "mep",
+    "class_index": 0,
+    "render_seed": 862684787,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        -5,
+        0
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "5b06d4f468f6b34907ada31c8d9f17344370fd26c936b2f2d70eab07695fd25e",
+    "content_sha256": "cd346fb4fe55e96a3115fa4b642dd7dc0627c441d189f0d78859099b395ce0ef"
+  },
+  {
+    "task_id": "T16",
+    "image": "support/006.png",
+    "label": "mep",
+    "class_index": 0,
+    "render_seed": 3833384733,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true
+        ]
+      ],
+      "color": "purple",
+      "shift": [
+        -11,
+        1
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "0bc0d98133177e28b2704918e9fd0d63f4b4087f4674b75dedd9b866fea35aba",
+    "content_sha256": "8f0ec6184f9849bbb7083cae8aae195451af9941ce0a1876e6a88854fede2b17"
+  },
+  {
+    "task_id": "T16",
+    "image": "support/007.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 2557073456,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ]
+      ],
+      "color": "blue",
+      "shift": [
+        -8,
+        6
+      ],
+      "radius": 13
+    },
+    "pixel_sha256": "343ed6eb17b1992786a9d0413b2ef54fa62ce0a496e2f908fc0c526c699fe226",
+    "content_sha256": "28f787a0b4360536e96e1f918ff82600493f4c4e0c7b0f61dd48dcc30641800b"
+  },
+  {
+    "task_id": "T16",
+    "image": "support/008.png",
+    "label": "mep",
+    "class_index": 0,
+    "render_seed": 930761598,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          false,
+          true,
+          false
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          false,
+          false,
+          true
+        ]
+      ],
+      "color": "blue",
+      "shift": [
+        2,
+        10
+      ],
+      "radius": 14
+    },
+    "pixel_sha256": "8ae8ac1f2fa1290c67ccebc0739647931d013bed8c5d534ea853da202e2d9b33",
+    "content_sha256": "3f05545d1b80aaeffa979e6b2dc23bfa8419e9780bb65ed086c96b2d80595c59"
+  },
+  {
+    "task_id": "T16",
+    "image": "support/009.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 3002385058,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        -1,
+        4
+      ],
+      "radius": 13
+    },
+    "pixel_sha256": "a985739367cf1a45163f4ce244fbe542e80fa68db03424d3cd4ae978011689d7",
+    "content_sha256": "8b377e5af33860c90cdc4882d325a1ed58b636ab8151cf6708530d1daee87311"
+  },
+  {
+    "task_id": "T16",
+    "image": "support/010.png",
+    "label": "mep",
+    "class_index": 0,
+    "render_seed": 2715650381,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true
+        ]
+      ],
+      "color": "purple",
+      "shift": [
+        5,
+        -12
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "c19635b2b3ba59b725377ce5229b0c52ee94094ac610db46a974b51f88753532",
+    "content_sha256": "69e960180627325a15c6742599478e7eeee08443ff22b56670c253380f56b5b8"
+  },
+  {
+    "task_id": "T16",
+    "image": "support/011.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 3419023386,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          false,
+          true,
+          true,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          true,
+          false
+        ]
+      ],
+      "color": "green",
+      "shift": [
+        1,
+        10
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "33ddd574e22ba21b62c6ac688c33fc3377e6065d8dad4b68b2d3e516ae832209",
+    "content_sha256": "cd8242b8beaef9863e3b404381cffc03661bb3329980bcc604cab14f1e1eb0a7"
+  },
+  {
+    "task_id": "T16",
+    "image": "support/012.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 2690505569,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          false,
+          false
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        2,
+        2
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "dd1cecfd58fe929886eb8733a4df567a62bad45961424f7e5ac157434112eda3",
+    "content_sha256": "622656815f0aabfe426dbc33932fd9ebf694a3fd38d514c3da454bbbda0fbaec"
+  },
+  {
+    "task_id": "T16",
+    "image": "support/013.png",
+    "label": "dax",
+    "class_index": 3,
+    "render_seed": 1493534565,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "color": "green",
+      "shift": [
+        1,
+        -5
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "526ac20e29b4d538510ddad4a9acb3ffe43a636d18bc7e83af7bfad592594869",
+    "content_sha256": "7af2fbaf1b955952b53e6089bf41e57f4a1d5cb577fa9c04e3150f56b9a99a45"
+  },
+  {
+    "task_id": "T16",
+    "image": "support/014.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 2536784076,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ]
+      ],
+      "color": "blue",
+      "shift": [
+        1,
+        -2
+      ],
+      "radius": 14
+    },
+    "pixel_sha256": "0d9dbabf76232f7cefaf32fa301a93d48f951b9f421eced1c9965c779e3241b3",
+    "content_sha256": "a076de0177f32d78cde574ea8a1436c1ad393637699bacd75e927a5dcca363d0"
+  },
+  {
+    "task_id": "T16",
+    "image": "query/000.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 1261115410,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          true,
+          false,
+          true,
+          false
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      ],
+      "color": "red",
+      "shift": [
+        -4,
+        -1
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "dd1125a46d4baca083485fe5b9b59128b0db9727887c5f41d1ddec49a5d771c9",
+    "content_sha256": "739efe4950f7816185ce774abc450666f5d58513fb0ad2ee853e35d6f254dfbf"
+  },
+  {
+    "task_id": "T16",
+    "image": "query/001.png",
+    "label": "mep",
+    "class_index": 0,
+    "render_seed": 2060510612,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "color": "green",
+      "shift": [
+        -7,
+        -9
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "1259cf9cec943b2cd94ed68908f3267c7eda70fa81786ee2a6f7445553973638",
+    "content_sha256": "ad30cc0c1803edccef89c196a6ad7e22c6edb3b624d8e90e6ba3b61127c90c56"
+  },
+  {
+    "task_id": "T16",
+    "image": "query/002.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 2083992118,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          true,
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          false,
+          true,
+          false
+        ]
+      ],
+      "color": "purple",
+      "shift": [
+        2,
+        -9
+      ],
+      "radius": 14
+    },
+    "pixel_sha256": "16cce9bbe3111e59d7995ebdf162e16cd673d8e8a0bb854595e6192a2c5ee4fd",
+    "content_sha256": "08a2af7a9a47ceda8ae97752b24c36530348f39302faad93ee3d757a29bfda64"
+  },
+  {
+    "task_id": "T16",
+    "image": "query/003.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 4212692524,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      ],
+      "color": "green",
+      "shift": [
+        -5,
+        11
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "08a1f6487edac58937238456ad4102fa582992ae9cf8df5959bbf1c944a769a8",
+    "content_sha256": "db3bae569b466248e0b49b11311121727b243a9496529070c8b6dc3ceac2bd5a"
+  },
+  {
+    "task_id": "T16",
+    "image": "query/004.png",
+    "label": "dax",
+    "class_index": 3,
+    "render_seed": 2249929691,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      ],
+      "color": "purple",
+      "shift": [
+        -6,
+        -3
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "28740f4126251020c0350547127f8faacc0cb8222f5d63d4bddf98f368a0d04e",
+    "content_sha256": "a93f37e1a8fae7051b677711d1b4ff107beae0230be88c9643ccf36ebea3ef59"
+  },
+  {
+    "task_id": "T16",
+    "image": "query/005.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 2551808566,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ]
+      ],
+      "color": "red",
+      "shift": [
+        -12,
+        -5
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "c27176e376479b6166cb4565f4029ac351e5995f7de7374282268bab73f37d38",
+    "content_sha256": "8dbfb60f9dbb93cb5ab8d64428d9e22079124afded6410c484aa986d0b43c9ae"
+  },
+  {
+    "task_id": "T16",
+    "image": "query/006.png",
+    "label": "mep",
+    "class_index": 0,
+    "render_seed": 1956037688,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          false,
+          true,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          false,
+          true
+        ]
+      ],
+      "color": "purple",
+      "shift": [
+        -1,
+        7
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "5ac3330ebd048a5ba3771a6ae3d8f5caaf0942dc3f1850cdf2bd9038aa9f01db",
+    "content_sha256": "0f9cfc167f707da49f63f9a38dc9af21a28b3d3571795c8373f2c2d3dcb7c179"
+  },
+  {
+    "task_id": "T16",
+    "image": "query/007.png",
+    "label": "mep",
+    "class_index": 0,
+    "render_seed": 4018661936,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          false,
+          false,
+          true
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        -5,
+        -4
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "6521b00343dd2d828b1d5a66d465a872320f5841ecc79b564e2fa549804a5cd6",
+    "content_sha256": "23f7ce45526cc9567ca0c8782ca666f626e87c8b528dea610154603fdf3df45d"
+  },
+  {
+    "task_id": "T16",
+    "image": "query/008.png",
+    "label": "dax",
+    "class_index": 3,
+    "render_seed": 1616840943,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ]
+      ],
+      "color": "blue",
+      "shift": [
+        -6,
+        -2
+      ],
+      "radius": 13
+    },
+    "pixel_sha256": "ef6c0de430ebdd4739497b6eab6761e4223c467614151f80a47a654bfad74153",
+    "content_sha256": "5554191148eb628a85a2e221118bebbd2a9c5bf246429f06b4a8b0fb1d124d6c"
+  },
+  {
+    "task_id": "T16",
+    "image": "query/009.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 2110440855,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          false,
+          true,
+          false
+        ]
+      ],
+      "color": "red",
+      "shift": [
+        9,
+        -10
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "f94a55d2d55ef620ade450c6633e21ccd37432fe9d9271dbe3cd4f6a00b99df5",
+    "content_sha256": "9b4d3bfdaeab14a1cc2b4f468677c5168d5fee58840dd802513493b646e310dd"
+  }
+]

@@ -1,0 +1,275 @@
+[
+  {
+    "task_id": "T38",
+    "image": "support/000.png",
+    "label": "wug",
+    "class_index": 1,
+    "render_seed": 244777056,
+    "scene": {
+      "kind": "scale",
+      "value": "same",
+      "angle": 5.51759620423953,
+      "center": [
+        -1,
+        1
+      ],
+      "radius": 25.049268496340915,
+      "color": "purple",
+      "variant": 1.0827316702936716
+    },
+    "pixel_sha256": "848b0bfef4a7548ddffe11c0bcccfc0125e0a5b221815122c8022bd62c9e852b",
+    "content_sha256": "4d942a66408684ca787920d33436587af768a7aeaaf0e8f7350b21a3599a614d"
+  },
+  {
+    "task_id": "T38",
+    "image": "support/001.png",
+    "label": "tav",
+    "class_index": 2,
+    "render_seed": 1238967659,
+    "scene": {
+      "kind": "scale",
+      "value": "larger",
+      "angle": 2.2857897086901136,
+      "center": [
+        0,
+        -1
+      ],
+      "radius": 28.707516005452785,
+      "color": "yellow",
+      "variant": 1.0691629130392568
+    },
+    "pixel_sha256": "d69358c04dfaa44b073e714b3800a45476e26fd688b330428821c085c510e27e",
+    "content_sha256": "01bdad78435eeb8f54514470bd1c4863e7272d9d7ec6baadbd2b61b131df081b"
+  },
+  {
+    "task_id": "T38",
+    "image": "support/002.png",
+    "label": "mep",
+    "class_index": 0,
+    "render_seed": 784136296,
+    "scene": {
+      "kind": "scale",
+      "value": "smaller",
+      "angle": 0.7678107613875439,
+      "center": [
+        4,
+        -2
+      ],
+      "radius": 26.465586910895006,
+      "color": "red",
+      "variant": 0.7871396363965287
+    },
+    "pixel_sha256": "93de2bfeea9688ded00e2d18f26927e51f48c6580f45b7542fc2d686468f5917",
+    "content_sha256": "a367146ff006afac25aafaee9add87f1fcdccd1c75387a471bbcac828aafc0b0"
+  },
+  {
+    "task_id": "T38",
+    "image": "query/000.png",
+    "label": "mep",
+    "class_index": 0,
+    "render_seed": 1506635947,
+    "scene": {
+      "kind": "scale",
+      "value": "smaller",
+      "angle": 4.961354374923126,
+      "center": [
+        1,
+        1
+      ],
+      "radius": 27.922935879367607,
+      "color": "blue",
+      "variant": 1.0295508140233425
+    },
+    "pixel_sha256": "73b6fa320fbc0ab3bce2ed61cf236f4b0d2d57e43d6717182c1ab93fa282ccbb",
+    "content_sha256": "20693bf758d8504f03c48464d0ff3accf3a6c4bc56c877257731770d1857283b"
+  },
+  {
+    "task_id": "T38",
+    "image": "query/001.png",
+    "label": "tav",
+    "class_index": 2,
+    "render_seed": 406006749,
+    "scene": {
+      "kind": "scale",
+      "value": "larger",
+      "angle": 3.417214103587156,
+      "center": [
+        5,
+        6
+      ],
+      "radius": 26.71749826710944,
+      "color": "purple",
+      "variant": 1.135990869822635
+    },
+    "pixel_sha256": "c6a2c432d18f7e65cd99fdfdb23d4240f836f3389ee30fd48d33ddf2b8e09008",
+    "content_sha256": "cf6c35f0ba2ea9315c41b89f57ce54aac9d2868e37f77333977d0a1338b3004f"
+  },
+  {
+    "task_id": "T38",
+    "image": "query/002.png",
+    "label": "wug",
+    "class_index": 1,
+    "render_seed": 2604175225,
+    "scene": {
+      "kind": "scale",
+      "value": "same",
+      "angle": 2.357486288101857,
+      "center": [
+        0,
+        -6
+      ],
+      "radius": 26.135668225967727,
+      "color": "green",
+      "variant": 0.7658290121034217
+    },
+    "pixel_sha256": "f1ea634f9b967e955604032118e6f0f8808e6fbb71941faae04618307beb2f61",
+    "content_sha256": "630a1f4fd89a555d53cb97d9dfa620ea07eba9f391aad7af89cf7bb7592aa760"
+  },
+  {
+    "task_id": "T38",
+    "image": "query/003.png",
+    "label": "tav",
+    "class_index": 2,
+    "render_seed": 1075358195,
+    "scene": {
+      "kind": "scale",
+      "value": "larger",
+      "angle": 6.035959180641888,
+      "center": [
+        -3,
+        -7
+      ],
+      "radius": 27.664245554528584,
+      "color": "blue",
+      "variant": 0.663260929825974
+    },
+    "pixel_sha256": "1c998f613d120a8c347b08bf5681b06cfabbedae24ffa17f69f0e2dc7ab8b61b",
+    "content_sha256": "5a819a869bb6165eae4efcc1a20d48bd1e1c77420152e194ec0bf29ce6b6d01b"
+  },
+  {
+    "task_id": "T38",
+    "image": "query/004.png",
+    "label": "tav",
+    "class_index": 2,
+    "render_seed": 2162417583,
+    "scene": {
+      "kind": "scale",
+      "value": "larger",
+      "angle": 2.944904146816575,
+      "center": [
+        1,
+        0
+      ],
+      "radius": 27.02864459807089,
+      "color": "blue",
+      "variant": 0.8703207170851656
+    },
+    "pixel_sha256": "a1e6f20163f5461207e874561eaaf589007822fda798b17f8b36475db97beb83",
+    "content_sha256": "d4178cc3dbbcfb977a539b441446a06d2419e362b01bc6b5742dd48b2b672cf1"
+  },
+  {
+    "task_id": "T38",
+    "image": "query/005.png",
+    "label": "mep",
+    "class_index": 0,
+    "render_seed": 3444030496,
+    "scene": {
+      "kind": "scale",
+      "value": "smaller",
+      "angle": 5.929267580058229,
+      "center": [
+        -6,
+        6
+      ],
+      "radius": 28.35744922037608,
+      "color": "yellow",
+      "variant": 1.0029937422379163
+    },
+    "pixel_sha256": "e88e3f7b84994dc33e0d4d9f3cbfc3e9f356c0b13092e28f907fb3c4f4245346",
+    "content_sha256": "a911568c8c61aea232dbb08078c22ce64798ec6e356545373aa6791512083099"
+  },
+  {
+    "task_id": "T38",
+    "image": "query/006.png",
+    "label": "wug",
+    "class_index": 1,
+    "render_seed": 2517814985,
+    "scene": {
+      "kind": "scale",
+      "value": "same",
+      "angle": 3.6724964553054655,
+      "center": [
+        -2,
+        1
+      ],
+      "radius": 27.589613496127395,
+      "color": "purple",
+      "variant": 0.7817413652256958
+    },
+    "pixel_sha256": "952205e417b2d3759df2e02342364b2c7d4c8f0b70a27d25b039cda681c78953",
+    "content_sha256": "007899fe984d9e67f48713efd895c3dd1ded11150cdbf6f7986d75010609fcb2"
+  },
+  {
+    "task_id": "T38",
+    "image": "query/007.png",
+    "label": "wug",
+    "class_index": 1,
+    "render_seed": 3951521955,
+    "scene": {
+      "kind": "scale",
+      "value": "same",
+      "angle": 5.599491350955231,
+      "center": [
+        -2,
+        5
+      ],
+      "radius": 25.90247365454367,
+      "color": "blue",
+      "variant": 1.0306875139204361
+    },
+    "pixel_sha256": "2cc1f0c04ac5e4e01f4aae509992b7d4f24be1de3bdd1178d8577148b06647e4",
+    "content_sha256": "1b0ab62340ef1db2934776b25289678bfb90893aa43a367e99d1ed7903d80b61"
+  },
+  {
+    "task_id": "T38",
+    "image": "query/008.png",
+    "label": "mep",
+    "class_index": 0,
+    "render_seed": 2100843497,
+    "scene": {
+      "kind": "scale",
+      "value": "smaller",
+      "angle": 3.286418935164215,
+      "center": [
+        -1,
+        -2
+      ],
+      "radius": 28.905729734457584,
+      "color": "blue",
+      "variant": 1.0143451107960328
+    },
+    "pixel_sha256": "f6b6ce43dab25067f0b45e00940b406edd4f35edb4401e767535c4e1a7fa099d",
+    "content_sha256": "b8e33693aa9931fad4c991565e49babb44238269c88ebbec3d84c1c3639e7a8d"
+  },
+  {
+    "task_id": "T38",
+    "image": "query/009.png",
+    "label": "tav",
+    "class_index": 2,
+    "render_seed": 1875503194,
+    "scene": {
+      "kind": "scale",
+      "value": "larger",
+      "angle": 0.6178984848632506,
+      "center": [
+        -1,
+        -1
+      ],
+      "radius": 23.091983856419773,
+      "color": "purple",
+      "variant": 0.7194372172714147
+    },
+    "pixel_sha256": "95cafd62336f7837fdf8e580150b6bc3f30bc721f7bcad072be174647a40ea66",
+    "content_sha256": "bf73dd46fe2953ee01ac38c1b7e802983d165c3122ec96ada565cbe318f1594b"
+  }
+]

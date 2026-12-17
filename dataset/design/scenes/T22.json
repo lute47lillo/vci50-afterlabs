@@ -1,0 +1,632 @@
+[
+  {
+    "task_id": "T22",
+    "image": "support/000.png",
+    "label": "mep",
+    "class_index": 1,
+    "render_seed": 3022725299,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "stripes",
+      "frequency": 1,
+      "cycles": 1.0020908963971866,
+      "angle": 90,
+      "phase": 4.637658941521226,
+      "color": "purple"
+    },
+    "pixel_sha256": "e30698aa6b47b17b81cd2192594d6b102156e7298b9d8b797049a1cd1abac429",
+    "content_sha256": "6ddc1343c3cd1d05a276d3c25b495b433124cdbe0433af047b25bd2075bc78c4"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/001.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 2308417439,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "checker",
+      "frequency": 2,
+      "cycles": 1.5906773071472844,
+      "angle": 90,
+      "phase": 3.6740200516457464,
+      "color": "red"
+    },
+    "pixel_sha256": "7724e90befe6d5f8a722fbffaa9aecae35bf91e20b65bc1cfee42c20e2c455f1",
+    "content_sha256": "e4e0b0a8dfc1bde01b8f5af10a3ea14fd4b19ae9a623a9b835ce316de8978ccc"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/002.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 1375687745,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "stripes",
+      "frequency": 2,
+      "cycles": 1.3088298582953444,
+      "angle": 0,
+      "phase": 2.464407909661669,
+      "color": "blue"
+    },
+    "pixel_sha256": "f54ccafca1c1c7eceb6db2921942da7fd3dd9c0caac4cebf60651d0b7a7b14b3",
+    "content_sha256": "a01fdb634bec2ae9e01a281eff314f3d7b2b0c8c3523377ac1842d201ef3a85c"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/003.png",
+    "label": "mep",
+    "class_index": 1,
+    "render_seed": 3995935225,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "waves",
+      "frequency": 1,
+      "cycles": 1.6159070457468694,
+      "angle": 135,
+      "phase": 5.702164755812796,
+      "color": "purple"
+    },
+    "pixel_sha256": "f9d70bffe0b8dc0bd95b65bb260efd5670c24370fb6220beb8ddc8a01afc1a37",
+    "content_sha256": "2940e76fb62e5c3b787242c04a1f8994e83407f95b97a99727dbe447e6709c8d"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/004.png",
+    "label": "lud",
+    "class_index": 0,
+    "render_seed": 535516209,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "checker",
+      "frequency": 0,
+      "cycles": 1.976384128978484,
+      "angle": 90,
+      "phase": 3.6416048600632283,
+      "color": "purple"
+    },
+    "pixel_sha256": "4b769fdb4a3e25d34920f198f9f4bb2d2bfe651e372e6f61317a8248a62b9f59",
+    "content_sha256": "3b85cc042b3eda1265cdcf11558cc7aa4883c68d586a6630e85310f0d8da74a7"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/005.png",
+    "label": "lud",
+    "class_index": 0,
+    "render_seed": 3476369338,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "checker",
+      "frequency": 0,
+      "cycles": 1.4199700362872723,
+      "angle": 135,
+      "phase": 2.277341222824975,
+      "color": "green"
+    },
+    "pixel_sha256": "7c96cb26d6c20a4d475d66326ff0678b84260632b6aaa2a0404ec726f2eeed14",
+    "content_sha256": "90db76c761f12af1258734f99ad95ed4a323383f124628d821804cd21fa04ab8"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/006.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 1315477190,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "stripes",
+      "frequency": 2,
+      "cycles": 1.1972000347856593,
+      "angle": 135,
+      "phase": 4.89027149489453,
+      "color": "red"
+    },
+    "pixel_sha256": "0364afedd9d4a3e444c8abd4c2120a09244c6f26351e78bf0033324ae2f2961f",
+    "content_sha256": "09dfadcab494e96c34a13476f33df99e129f95984d4ed610f59ea89bcd60364f"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/007.png",
+    "label": "lud",
+    "class_index": 0,
+    "render_seed": 3025574247,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "stripes",
+      "frequency": 0,
+      "cycles": 1.6536124640872598,
+      "angle": 90,
+      "phase": 2.6568316799412512,
+      "color": "purple"
+    },
+    "pixel_sha256": "b2e6197ae5f5287ecd8c2e8d2bd036e5a315bbc7688a257cab371061b5c43102",
+    "content_sha256": "95b644f411e9655a4a55c51d38e1677453cde4466f9e61a41c620493f7634037"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/008.png",
+    "label": "mep",
+    "class_index": 1,
+    "render_seed": 3988437455,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "checker",
+      "frequency": 1,
+      "cycles": 1.538078879483259,
+      "angle": 45,
+      "phase": 3.3058671797524872,
+      "color": "blue"
+    },
+    "pixel_sha256": "3000751e355eab239a47022e3cb79e80024f112d96b3d17812bd501e33794fe4",
+    "content_sha256": "a31e0044eac277d4180b8fdbd7df5981686938b37f22f2c949f68f61bb780ce3"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/009.png",
+    "label": "lud",
+    "class_index": 0,
+    "render_seed": 2900937084,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "waves",
+      "frequency": 0,
+      "cycles": 1.8207285614250557,
+      "angle": 135,
+      "phase": 2.6471971763025746,
+      "color": "purple"
+    },
+    "pixel_sha256": "046d7e6fabfe99f54511b072a73efc24d61db70f0dfeee830ed09eddec1df1a3",
+    "content_sha256": "cbf5b919f3b9943437dd64a0ab2ffcf370bf38ca714f10839533bc1009367d88"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/010.png",
+    "label": "lud",
+    "class_index": 0,
+    "render_seed": 121041639,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "waves",
+      "frequency": 0,
+      "cycles": 1.8003896572976537,
+      "angle": 135,
+      "phase": 2.237595691565748,
+      "color": "blue"
+    },
+    "pixel_sha256": "dcafee7a8d3af673816a8221bec7e5fa8438a7a552402143d8edbdb6b410d862",
+    "content_sha256": "623fd9e0f3421305ba5b815e46f0ae98a8546d589ca2e4960b5167c4587b525a"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/011.png",
+    "label": "mep",
+    "class_index": 1,
+    "render_seed": 2290778967,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "stripes",
+      "frequency": 1,
+      "cycles": 1.097221071641595,
+      "angle": 90,
+      "phase": 3.9706144818801152,
+      "color": "green"
+    },
+    "pixel_sha256": "345d26bedd0277db64782432b1273252a9f86968567e6ffd075dca58e58dde0c",
+    "content_sha256": "dcd073de07ba44ca885059b2600140c11559f96b976fae64fa6eda1718f473ca"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/012.png",
+    "label": "lud",
+    "class_index": 0,
+    "render_seed": 249909809,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "waves",
+      "frequency": 0,
+      "cycles": 1.9624094438625286,
+      "angle": 135,
+      "phase": 4.834330423180742,
+      "color": "red"
+    },
+    "pixel_sha256": "0031db86ca925378e44de3ddf1f0900555616e0cbdc70e9425b22f7de3641c4b",
+    "content_sha256": "176bd108989e4080a985d8ac2ae8d37462123253efb726c4cf7d26856f332da4"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/013.png",
+    "label": "mep",
+    "class_index": 1,
+    "render_seed": 1597258147,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "dots",
+      "frequency": 1,
+      "cycles": 1.4768451385336685,
+      "angle": 90,
+      "phase": 4.789576920389049,
+      "color": "yellow"
+    },
+    "pixel_sha256": "04589b2490a953cd73f2048fd37fe474c565c4417a7c5b658b6afd618c52c5bb",
+    "content_sha256": "ff90ad5188056dbcdae91bd6ffbf53eaa83fe9cbe8ca183ff6f8dad14c12c525"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/014.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 587833196,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "stripes",
+      "frequency": 2,
+      "cycles": 1.60860291893854,
+      "angle": 90,
+      "phase": 5.564182975063082,
+      "color": "blue"
+    },
+    "pixel_sha256": "2620c495101fe4ebd40627c1d037886648fd33858c0ab04900e20b31d3304972",
+    "content_sha256": "27aeef317f379f93d33705ad117cdf72cdc53f996ce12769e6d9fd56941170a2"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/015.png",
+    "label": "mep",
+    "class_index": 1,
+    "render_seed": 3646733403,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "waves",
+      "frequency": 1,
+      "cycles": 1.210748471436677,
+      "angle": 90,
+      "phase": 3.5100174571175677,
+      "color": "purple"
+    },
+    "pixel_sha256": "e65b29b09c47b63764b9b8d24d114ef62dffb6921413365bee427c4aaf2366c7",
+    "content_sha256": "d0cc9446b3159937f50f5a936f9df7c78112ff9475e45dee4c82c5ef8537d2b6"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/016.png",
+    "label": "lud",
+    "class_index": 0,
+    "render_seed": 4280833822,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "checker",
+      "frequency": 0,
+      "cycles": 1.949109736667253,
+      "angle": 90,
+      "phase": 4.986463608561379,
+      "color": "purple"
+    },
+    "pixel_sha256": "76ba070f772d3428400f6af18ebf1ebd972735f7c425baec459e250fa02af895",
+    "content_sha256": "fb2d5f66dc96c2de34e16b117481440787b4dfc7e4f0dcf96a2ee37ef27f5ed7"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/017.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 4173827151,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "waves",
+      "frequency": 2,
+      "cycles": 1.1398226551084827,
+      "angle": 135,
+      "phase": 5.9739544709639025,
+      "color": "red"
+    },
+    "pixel_sha256": "2797c5a9ce23a6bf021304a2d0747ad7767938e9922f22065f5a1afbf57a382d",
+    "content_sha256": "c703ae681cdc1e1b03676a66c3ab9bf8667183328aa35b95f9ab31da64c6131d"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/018.png",
+    "label": "lud",
+    "class_index": 0,
+    "render_seed": 1837826193,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "stripes",
+      "frequency": 0,
+      "cycles": 1.2188041986767348,
+      "angle": 90,
+      "phase": 0.36312361302282814,
+      "color": "yellow"
+    },
+    "pixel_sha256": "f17dd306c2cc3ac0f07596621387afffb5b64489a7c3b5e877ee032bb295de51",
+    "content_sha256": "dac02f5a939e8cc8e6970afdf106766f2860a1316b5965522126b36681663cf5"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/019.png",
+    "label": "mep",
+    "class_index": 1,
+    "render_seed": 325428672,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "stripes",
+      "frequency": 1,
+      "cycles": 1.7217406906269885,
+      "angle": 0,
+      "phase": 3.1433683607309924,
+      "color": "purple"
+    },
+    "pixel_sha256": "0f59324baab479ddbb5745aa9bf12815513a04ea1c2a9c3647915c18958992d1",
+    "content_sha256": "44bcb89811a0bda749eaf4f3b2eec52e46fc24a390cee2330e7d53b0505207ad"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/020.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 2729807352,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "stripes",
+      "frequency": 2,
+      "cycles": 1.2861158185232797,
+      "angle": 0,
+      "phase": 4.527431986424337,
+      "color": "blue"
+    },
+    "pixel_sha256": "e72a3188aaebb10c9edc665d67758db46f8d83663f828fceb0543b65332ea7fd",
+    "content_sha256": "10d5973165ba6154883986afabfdc92a5d9795468891a4fb19fd7ec29974c2c0"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/021.png",
+    "label": "lud",
+    "class_index": 0,
+    "render_seed": 3170103171,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "dots",
+      "frequency": 0,
+      "cycles": 1.0108790940985988,
+      "angle": 0,
+      "phase": 1.5700014852261628,
+      "color": "blue"
+    },
+    "pixel_sha256": "c29df781fefc262c47b24b74b6d1581db5a24792d4a59a58372436c6efb753ae",
+    "content_sha256": "205e29babf2baac46efe1606dc45f96df9b0ddc7810694a2be949acf4dc728f6"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/022.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 3707629552,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "dots",
+      "frequency": 2,
+      "cycles": 1.7005923842368298,
+      "angle": 0,
+      "phase": 0.35803585551455847,
+      "color": "yellow"
+    },
+    "pixel_sha256": "8c01633a2cd14726ce459ff2dc8516188b6d105438fed770dbadbd693a66ae8e",
+    "content_sha256": "07819839095c616dffcbaf21d0091a2a3c555e68ae2598a052cfbecfab9f2e6e"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/023.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 2716780232,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "checker",
+      "frequency": 2,
+      "cycles": 1.7581386648822002,
+      "angle": 90,
+      "phase": 2.4022765219077358,
+      "color": "yellow"
+    },
+    "pixel_sha256": "97bcd89c9047975890c59f129bde9ac8ebbafced0647d5b64c1dc39f829ff795",
+    "content_sha256": "be2193c851b5623fbb0287aee7aff7e6b4b269193613d08c59b7855707bfdee9"
+  },
+  {
+    "task_id": "T22",
+    "image": "support/024.png",
+    "label": "mep",
+    "class_index": 1,
+    "render_seed": 2473744612,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "stripes",
+      "frequency": 1,
+      "cycles": 1.067800220157317,
+      "angle": 45,
+      "phase": 4.978658906965672,
+      "color": "blue"
+    },
+    "pixel_sha256": "cf964e6f40d88d6dc29f8c62990efb0d7583a966dc412a2b40ddeab1d230fafc",
+    "content_sha256": "a479edb4389bd09a92fb2c84ab403f9c1eee1c475a11cc3cbe29e887bf3b6f82"
+  },
+  {
+    "task_id": "T22",
+    "image": "query/000.png",
+    "label": "lud",
+    "class_index": 0,
+    "render_seed": 425061812,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "waves",
+      "frequency": 0,
+      "cycles": 1.2454972875449086,
+      "angle": 0,
+      "phase": 4.571101974108609,
+      "color": "green"
+    },
+    "pixel_sha256": "3d74438a3e3cd9f89b6bda866256fe1f8080995272c804b6f2190f91dcf5c053",
+    "content_sha256": "d4e250afc9d2aa8d86a66d37bb972ff3bee138782b6d3fc681d0b7c3bc33b43b"
+  },
+  {
+    "task_id": "T22",
+    "image": "query/001.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 2617226852,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "waves",
+      "frequency": 2,
+      "cycles": 1.3378417159182487,
+      "angle": 0,
+      "phase": 1.5420359495871871,
+      "color": "green"
+    },
+    "pixel_sha256": "fb54e410f11be5b9c3843bc61f4577e033c5d13eca21285b2cf28641523978a4",
+    "content_sha256": "1533451cf406119caf3074500858c424518bbb86e08c65495982683ff1e74cb5"
+  },
+  {
+    "task_id": "T22",
+    "image": "query/002.png",
+    "label": "mep",
+    "class_index": 1,
+    "render_seed": 2016070012,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "stripes",
+      "frequency": 1,
+      "cycles": 1.776432435077576,
+      "angle": 0,
+      "phase": 6.144109572180019,
+      "color": "red"
+    },
+    "pixel_sha256": "ba15eca2d4e88e9de346e86c52fd5f94fcf93a28fe398235f76b567d2a0013f8",
+    "content_sha256": "eb413c6353465580f716fd0a7ecd1de3e4cc8ceef5f6da3956f9f63f5d989334"
+  },
+  {
+    "task_id": "T22",
+    "image": "query/003.png",
+    "label": "lud",
+    "class_index": 0,
+    "render_seed": 3224795285,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "stripes",
+      "frequency": 0,
+      "cycles": 1.9850382015858115,
+      "angle": 45,
+      "phase": 3.1705619322314833,
+      "color": "blue"
+    },
+    "pixel_sha256": "9a5c43d96c4d58e42b164da16898b8553ed7d0e54b88ee174af0bca818a3b11d",
+    "content_sha256": "7864d94b7459b26c7c75b064aaaa73996a5f10da3e2aead445db60593fe2d2cf"
+  },
+  {
+    "task_id": "T22",
+    "image": "query/004.png",
+    "label": "mep",
+    "class_index": 1,
+    "render_seed": 1874056793,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "checker",
+      "frequency": 1,
+      "cycles": 1.1866561920263332,
+      "angle": 0,
+      "phase": 3.5297472650803225,
+      "color": "purple"
+    },
+    "pixel_sha256": "6a84031304479fe8722a6ba7f2fc59af3162f653ef65091542ec6638bdc6d2f0",
+    "content_sha256": "f5b807dd97ee38813369637739256c9d34a2b23f7b5b360450b87a91268d6e3b"
+  },
+  {
+    "task_id": "T22",
+    "image": "query/005.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 3454042450,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "dots",
+      "frequency": 2,
+      "cycles": 1.7537978399460987,
+      "angle": 135,
+      "phase": 6.028200793249687,
+      "color": "yellow"
+    },
+    "pixel_sha256": "b2db531ae0a0cb4a1d2387c44b02966d50b523c906b5909db8f4b278f96cbbf0",
+    "content_sha256": "f524bccd382367ca06abb421e09dae75cb01c7f012bdfc0db20ab61e5cb6e460"
+  },
+  {
+    "task_id": "T22",
+    "image": "query/006.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 1342450482,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "waves",
+      "frequency": 2,
+      "cycles": 1.0701599591729232,
+      "angle": 135,
+      "phase": 2.613322969464226,
+      "color": "green"
+    },
+    "pixel_sha256": "e10cb93f3b33c87e50e37e6a43b2873a1e350f47b3afc05bccc8a6a2866c7dc0",
+    "content_sha256": "b02f247f0feb97a48a108d80ad6b2017e797fb1bfacc3e4a7b9abada59183bb4"
+  },
+  {
+    "task_id": "T22",
+    "image": "query/007.png",
+    "label": "mep",
+    "class_index": 1,
+    "render_seed": 593688274,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "dots",
+      "frequency": 1,
+      "cycles": 1.8250910512583385,
+      "angle": 90,
+      "phase": 1.0571876001426468,
+      "color": "blue"
+    },
+    "pixel_sha256": "eb993b79880faf2eb84727906098c3b2a50a2fdee3c30de149395afce1c632aa",
+    "content_sha256": "4ddfec0ee0d71e3501b3a87ef416ea3703ce64ad664600350d181a690c2dfdf0"
+  },
+  {
+    "task_id": "T22",
+    "image": "query/008.png",
+    "label": "lud",
+    "class_index": 0,
+    "render_seed": 3032576730,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "waves",
+      "frequency": 0,
+      "cycles": 1.1045627185675149,
+      "angle": 90,
+      "phase": 3.9664504193759615,
+      "color": "green"
+    },
+    "pixel_sha256": "3612114b489e1013cf3dc4ce0df0653cd87d906dc241a6884c85c75e052068af",
+    "content_sha256": "ab12d4a8830ba697dade3e7da99ea3bebb00ab991893bd80e19483f4159f442a"
+  },
+  {
+    "task_id": "T22",
+    "image": "query/009.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 3946667283,
+    "scene": {
+      "kind": "pattern",
+      "pattern": "stripes",
+      "frequency": 2,
+      "cycles": 1.8783086627300911,
+      "angle": 0,
+      "phase": 4.993319855929708,
+      "color": "blue"
+    },
+    "pixel_sha256": "81feabb57064f82221593f5b684908dec6474b99502f8eefc478ba34ca96c2bc",
+    "content_sha256": "153e1fdd911983ae49fe70049f4342fdd9ea1e5f10a6406d119a99429a303fc2"
+  }
+]

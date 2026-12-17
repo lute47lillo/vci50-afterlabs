@@ -1,0 +1,16 @@
+task_id,image,label
+T45,support/000.png,nox
+T45,support/001.png,tav
+T45,support/002.png,mep
+T45,support/003.png,mep
+T45,support/004.png,wug
+T45,support/005.png,nox
+T45,support/006.png,wug
+T45,support/007.png,nox
+T45,support/008.png,tav
+T45,support/009.png,nox
+T45,support/010.png,wug
+T45,support/011.png,tav
+T45,support/012.png,tav
+T45,support/013.png,mep
+T45,support/014.png,mep

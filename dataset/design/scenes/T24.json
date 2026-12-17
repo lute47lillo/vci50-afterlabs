@@ -1,0 +1,1362 @@
+[
+  {
+    "task_id": "T24",
+    "image": "support/000.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 1790505818,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6229104252986022,
+      "noise_seed": 1229285961,
+      "color": "red"
+    },
+    "pixel_sha256": "dff6560feddb2b0a1e8989e6b8720b45bb3d12e1bee6be11edb04b4264c50c7e",
+    "content_sha256": "786c7a007c3803f4daab1a7bec2080e3aa7f3466a92482c86fec9a8b371045cb"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/001.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 2952099779,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.3965851779854126,
+      "noise_seed": 96045747,
+      "color": "blue"
+    },
+    "pixel_sha256": "d03f285a1d898c1422050ae77b2f2a79e2124603a93a9303696982993925696b",
+    "content_sha256": "61101d279777249df12ace50f5ca373ac8143276fada9a6a9e4e1d9138a806a1"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/002.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 3711193382,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.12546788547602963,
+      "noise_seed": 1488982209,
+      "color": "red"
+    },
+    "pixel_sha256": "4b59faf0d1f70a13664d88afba8a01d96a5ace1bb868a86e82283f9f92dcdc2c",
+    "content_sha256": "994e3d4d8a2f7c4eee75f0fb02a0c3dbbec53d3c47e2d027410aa2e389234db2"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/003.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 799734871,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.10802413002310571,
+      "noise_seed": 2249584046,
+      "color": "red"
+    },
+    "pixel_sha256": "2c2de214f62158abd91968fa4b5242caab7ff76f4557107a425fd4a2a93e7533",
+    "content_sha256": "3fba85536b76b7418371bae2d546f5c04dca1933f3ef266419b65c9439c03467"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/004.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 3215093313,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.3932171372414829,
+      "noise_seed": 1512011430,
+      "color": "blue"
+    },
+    "pixel_sha256": "fdae491eb8cfff876119c76be237c42e22b038c53fac0885c2de01f06c4b6e26",
+    "content_sha256": "75aa7a40ccd01934afba997e4deb25a91aeab51a8932558e039db2aa0ccfd901"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/005.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 175429747,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.14148896967994898,
+      "noise_seed": 2186399668,
+      "color": "blue"
+    },
+    "pixel_sha256": "9689ab1838caba18883c0e4fd0c89a7cc31a2e5692f785afdf8379a81f2345fc",
+    "content_sha256": "aaf89f4a4c035a23be618e8df28631b2bbef2929528758b2d7b60dc3280246fd"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/006.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 2118274370,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.3183970749811476,
+      "noise_seed": 3792722702,
+      "color": "green"
+    },
+    "pixel_sha256": "230d93ea4a4580791c26c94e0e1d4c6c9ab3cb6ca2e7ab1185195c1d48ddca15",
+    "content_sha256": "9fb4d8ec1ba1045f9dd0b03f041c0a426acb1cc3c6b1a276f49cb4a52fb0222e"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/007.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 859276931,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.12200790248467391,
+      "noise_seed": 1929151996,
+      "color": "yellow"
+    },
+    "pixel_sha256": "9d12d9659e0dfc1f1a2471143d157c0b3c12dbae1fad46af478b224e6cde5040",
+    "content_sha256": "1591b2370671ab2501f37ba3f7bd0febadb1100282b6bc2df26c661472b4910a"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/008.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 4148280059,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.09650475392833474,
+      "noise_seed": 172247100,
+      "color": "blue"
+    },
+    "pixel_sha256": "4de82c7346f1f1df74396ca36061f77008bc06fcee12061a1e75dd2e1e93a64b",
+    "content_sha256": "aa6ff8b306a0655b381117fbe97a6c98d381e3d67608eb66fba6934e2e8c3c92"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/009.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 402082156,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.3693462510467475,
+      "noise_seed": 2429099830,
+      "color": "purple"
+    },
+    "pixel_sha256": "9dad48e25963618ad4a10df4d72d9500a518e3e910021505b0f19b1ced715f38",
+    "content_sha256": "50094bb2dcf9f77d79d6f3c31ba324388479fbdfae2f90952941b356d394db7b"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/010.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 1039569372,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6305308030598531,
+      "noise_seed": 1245551818,
+      "color": "red"
+    },
+    "pixel_sha256": "8997f0f4e0a5b700328de2d0476c204d22da67d9397a3724d38c88a80d5f670c",
+    "content_sha256": "b3f385bb16c90d75f227929814251d8102580b1eefef17a84c2baa4ac62b0cd5"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/011.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 2896987333,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.11245889670203141,
+      "noise_seed": 4042007554,
+      "color": "blue"
+    },
+    "pixel_sha256": "a8ca66a82ef52ad1298c7a13d771fd9965d8f056b9697a016c5b9e97212d2330",
+    "content_sha256": "9db559f76edb8c09572de284f99ebc3b87053d9957b6ace97d36e3d35a469f34"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/012.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 3770667819,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.15075062658454033,
+      "noise_seed": 1971896536,
+      "color": "green"
+    },
+    "pixel_sha256": "85ab9a0d08683429f843d4f62c6d591ab7ccf848f34da041852969cd4d7eddcc",
+    "content_sha256": "e80d126b68e4af60546c3cafb0400aa3e7fdab69ea2544b78a230668cb278a85"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/013.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 2064805371,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.15479639418525631,
+      "noise_seed": 1178622288,
+      "color": "purple"
+    },
+    "pixel_sha256": "9a6e7f1696ead3b278c3d2f4b7f31b212e0bbc2494251a29b554b8be013ca708",
+    "content_sha256": "df00665831a625e0e6f43386759c884ca9230e3bc10e78b1e2c00daf88bbd608"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/014.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 564300081,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.33749778882367404,
+      "noise_seed": 2059261202,
+      "color": "yellow"
+    },
+    "pixel_sha256": "7b98f2a029870960133be0aad80700b5c98c5e0668122da61442a58958c82f09",
+    "content_sha256": "a3ba38c8dae4ef60e43ef2f916fddb449447555e135ce2e451ae00bc2e933532"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/015.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 2966148786,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6710162045415148,
+      "noise_seed": 2198632885,
+      "color": "yellow"
+    },
+    "pixel_sha256": "bac3bcbb68c6bc780a7cd4d269f93b5521316a63af64f3a35ce06cf9fba6d26c",
+    "content_sha256": "904dc41ec4e67e6493605da12c3a33c82618a942a489be2c3c57426c876c273d"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/016.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 3472353072,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.3279897669514119,
+      "noise_seed": 1489421084,
+      "color": "yellow"
+    },
+    "pixel_sha256": "1058992f38b1303ce502def69150acf0679d2fbac5043f2f535fa305809bb82a",
+    "content_sha256": "57f638acabe21944fa81ef425eb7d5798c86089c3d5b220b40dcaa5b3c308106"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/017.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 3261427570,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.35214211706171233,
+      "noise_seed": 499006594,
+      "color": "yellow"
+    },
+    "pixel_sha256": "f433db90af8fca05f0a28d81f227c48787ce7566c9ad47563a611056e23f4765",
+    "content_sha256": "c5c0333c8666dbeb8bba555787a16f4bcd471cc9a72890d9f086fb2fdf2191fc"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/018.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 3879733015,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.09495198663920124,
+      "noise_seed": 240047313,
+      "color": "purple"
+    },
+    "pixel_sha256": "0221b068a3d66b9a453330a51f4211a22893fb2e6fe6051d2bfb6e7c44bdebc8",
+    "content_sha256": "dbe7ac3a4c362c236585702165ec6cc54b61f0b926a731a9e8729520f0e8022c"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/019.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 3853363137,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.38605753462524006,
+      "noise_seed": 1444135842,
+      "color": "green"
+    },
+    "pixel_sha256": "10ba284b1a1453d2913e319e859c43bd5c5521c74f94232d29cc0db7101315f9",
+    "content_sha256": "29e5a9bb4164a2d148e453f8406d2552b32c5ee85e4ee5f58efaa8d74e3517be"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/020.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 1841084483,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.11414332041010819,
+      "noise_seed": 1889453209,
+      "color": "red"
+    },
+    "pixel_sha256": "d14336d1934bdb3f838300d9fccfe8618e701fcae173045dc68c607fd3caa61a",
+    "content_sha256": "892826afe270a4a3647a926c92104f3f0c1422a7d4f65101aae58df860ff4d38"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/021.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 823858742,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6342786592043103,
+      "noise_seed": 3229409318,
+      "color": "blue"
+    },
+    "pixel_sha256": "88d6b56ca9250c8f2b437ec95c9bb6a33caa46e544cbd2b8090f6468c355be52",
+    "content_sha256": "4b872cdc00a1d4c75bfcf38e2b88bb13da97cb9a686e384d86d3459eefa942b0"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/022.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 3956470537,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.14754389937021076,
+      "noise_seed": 552616374,
+      "color": "blue"
+    },
+    "pixel_sha256": "a37fdd313fda08a49fc486943560ace74b7d720ff969bc682e5764130bad7540",
+    "content_sha256": "a813762f4d82e6fcf6b0e0fdec1f5761335dcdd12a5152aa0b8ecb8aa5b6f86c"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/023.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 2622571607,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.3041523598627255,
+      "noise_seed": 1697011521,
+      "color": "blue"
+    },
+    "pixel_sha256": "7083f93932f4b5540aac5cc87bf02ef289cf80325bc41a55deae80fddb97e864",
+    "content_sha256": "8673b3de1eac3bc1445075fd6c8ba9c3096f3702f3ec6e490c57e1b94c52302f"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/024.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 2592852455,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.7074302126557924,
+      "noise_seed": 4281639153,
+      "color": "red"
+    },
+    "pixel_sha256": "1c76d00866296d3aa0ffe6e6db018583e552227fe38dbdd320e69e2e0d0a0d8e",
+    "content_sha256": "e6d1a0351141c08d12ddf9a646df9350bb6a354b5e0979f67c2b8ee9b9ce0e73"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/025.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 1020612439,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6819722216254305,
+      "noise_seed": 1705330642,
+      "color": "blue"
+    },
+    "pixel_sha256": "4bac38fac37a1787d061adbd5f953c7463c74fd6e7fd5a078ecdbbd94d5a860c",
+    "content_sha256": "04b8099338fe3efe3ea01337e6875cf03b6a6e929ca16a393835a5263c205b3f"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/026.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 2723233483,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.10272229798437252,
+      "noise_seed": 3243572641,
+      "color": "blue"
+    },
+    "pixel_sha256": "33baa0942d9d9c8bd036ba1983f875ace99b17db6510a2c6e757b94063eb7cd0",
+    "content_sha256": "58766ea1fa68e60fe702bc527103c0f3d150d0a11d293040bd7f1b090e5f9c34"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/027.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 1852063913,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.35437087524418626,
+      "noise_seed": 3681140636,
+      "color": "yellow"
+    },
+    "pixel_sha256": "2a5629076d0bc3c4c1aef92c809816b24bb035727384774e95b004f0596bcd63",
+    "content_sha256": "fa11e3759a7d34806d5cd4c614a2a114540bf196020f6388901bf131a4508e35"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/028.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 2344025509,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6829109667253191,
+      "noise_seed": 180062229,
+      "color": "green"
+    },
+    "pixel_sha256": "62a7e110e62d5c51b443e20e7e92797fb00c07a4cad04c4675243ac4a3c35fc4",
+    "content_sha256": "b04a189da515ef890811af2f7928bc09970d56432d3d11e87a00bcc93923b3e4"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/029.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 3011653881,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.39686676227749024,
+      "noise_seed": 2305870477,
+      "color": "blue"
+    },
+    "pixel_sha256": "353a1a7b272e4f8abe47e653ed82bd2c3a522e33175a25c2cd2cbf2a94cd9280",
+    "content_sha256": "2f77f39270cb7e3c8e4e95177066dcd3057ff02d19d7492d444c6c9f2f1e5c26"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/030.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 3285207875,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.3420847930152287,
+      "noise_seed": 3566097078,
+      "color": "red"
+    },
+    "pixel_sha256": "452788938e8e11537d0dcfe010c45de206e5e6e99939e1e9424a9356a1f8983f",
+    "content_sha256": "6914d4c51638c637d3d3426f5a3eff5b8625b07a77a18a9b0d09b07f9a6418d3"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/031.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 2334576082,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6841361202849274,
+      "noise_seed": 1454610199,
+      "color": "blue"
+    },
+    "pixel_sha256": "af2f9897a5ae80e9376da3e06fadfd5a9d815aa9433eb222f4662b8e75e25ff5",
+    "content_sha256": "b1cdd5e799a7e5dd59ff5bb5f705c92409ddc4d3855cd2ad5d97ff05bf259549"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/032.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 1674535004,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.34282836027162755,
+      "noise_seed": 3161560792,
+      "color": "blue"
+    },
+    "pixel_sha256": "e6bcb11921851fdb03a46c4f7d6192439359c32f9fdd98891a7e9925233bc0d6",
+    "content_sha256": "9ef74e4d0d8dcc09dbfb1ef6e42a766667fce9e02dd323cbc0e8d3e46f2b0219"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/033.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 3772394263,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.7069303601097431,
+      "noise_seed": 1772161762,
+      "color": "green"
+    },
+    "pixel_sha256": "9774bb5e8b48e10f82576d70f99adc26a060d35bfa4ce912ed02ae44639fab6a",
+    "content_sha256": "8de968c1a8119201ccd9a643784f86c44dfe7f5d028c843aee6e74767aa8d2a2"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/034.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 876294254,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.12728375883237503,
+      "noise_seed": 2399648301,
+      "color": "blue"
+    },
+    "pixel_sha256": "af157c32e33d359305af4dfaf8965add281350bbc5e8009ba0cb7ef1218b4b97",
+    "content_sha256": "396038131159ca1cf155dc97099f03b4b7a43c7c4e317cb30aa2bf3fdf5e8758"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/035.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 3665429364,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.1574278523470633,
+      "noise_seed": 2226255769,
+      "color": "green"
+    },
+    "pixel_sha256": "68bcedafbd9cc918d19f32dbaeae7769fc0deb796aa64db27fde6e10331d6e52",
+    "content_sha256": "a81c8e1dfc5c28796f78180908ea7d728577d029d86c34c8d67502e4ac727bbb"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/036.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 3804272638,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.3903283481988031,
+      "noise_seed": 1571755270,
+      "color": "green"
+    },
+    "pixel_sha256": "45202d1d33c7ab52ced98c00555c6bf4a9e881df8d8600b9a94ff3dc3b1a3b59",
+    "content_sha256": "3d025240e2c6e4da50f0f8ac56fa1bf3de173ecbf68856ad797a352f653a8406"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/037.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 3646142388,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.11161713451839704,
+      "noise_seed": 2797242359,
+      "color": "blue"
+    },
+    "pixel_sha256": "44d41aa3092439619e1af4b67591d041f4bac501b68555af92b2a35d5932605f",
+    "content_sha256": "518a6edfe7e054f397ef6c087c5ebe5c17b5cf3b4860112c849c3e4312535a8b"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/038.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 1173170630,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.632849678613467,
+      "noise_seed": 2420414032,
+      "color": "yellow"
+    },
+    "pixel_sha256": "27580236d748da19fc64f990c1dc654ce43a8e14f57dfd3e338b2488b1a35a74",
+    "content_sha256": "9001fdac0d7c003490d6d7f2bbe5f040187f4d280efd53016650e36b5b2f4970"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/039.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 3344705871,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.3058180143557165,
+      "noise_seed": 2852841382,
+      "color": "blue"
+    },
+    "pixel_sha256": "0ea39e5d557e2aadb0199a7b38e491025f2d4ca63477a6be10f88646801a8071",
+    "content_sha256": "f79c09e5ce7b36b621681f29d9b0a0ab9db9f359d9fa0799c0fc9bf9b768b94b"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/040.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 2020547534,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.33529739857323076,
+      "noise_seed": 1984255917,
+      "color": "yellow"
+    },
+    "pixel_sha256": "4960e372f08a7b4def59b36d817c8485d39fc1ac922444224e1a42d5f6b3fa5f",
+    "content_sha256": "9d93dff1cf407c6d3fb267bfc4e4451ceddb7f4d4202a590277b6754f6c9e03d"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/041.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 2357263411,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.3983651479203709,
+      "noise_seed": 2706224702,
+      "color": "red"
+    },
+    "pixel_sha256": "0b9525a23fdc023af7232f3274f6b758abcc25a6adad1c4d580eee0761eb710c",
+    "content_sha256": "7a5f26035bdfcba555ebf222da909ae31bce18c93950a28b1bb1372c99d4bd84"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/042.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 3294274139,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.328898637326098,
+      "noise_seed": 2047488967,
+      "color": "yellow"
+    },
+    "pixel_sha256": "df76f63a1f2791d2d7987a2a9726b0baf53205ee1d40926bbe9a04401831aff4",
+    "content_sha256": "185d6adda0999b8d77df8af55daab9e6f881c50800eb2971f5005c0dc0407648"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/043.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 843428555,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.10654379239093964,
+      "noise_seed": 452856015,
+      "color": "red"
+    },
+    "pixel_sha256": "4f4a2aca1bc0b88bab6404a95a9027918fc38a9342062b6b5ddc2f50054356fe",
+    "content_sha256": "d80928b2e1f49e8d2fe7aeb2382926aabeaf6f3c3d8a13a48bce44475d606f70"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/044.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 3758839553,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.747211593202306,
+      "noise_seed": 281238938,
+      "color": "purple"
+    },
+    "pixel_sha256": "b13556eb5b442bd03419391d4277ae81ad77ffe3c0e32d309ea3730ff11d453a",
+    "content_sha256": "73219f7e37ae13b39ccf1c49bc4220e8ed51ae55a37390e135fdcb08a11018da"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/045.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 1396702573,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6385206612287038,
+      "noise_seed": 803077766,
+      "color": "red"
+    },
+    "pixel_sha256": "8bb0d062ee9264129e89c28abbbf51fe3fa3ad85efdaf2a004df4d93cd2f123b",
+    "content_sha256": "62616c3c633624b5b9161a0805b91ab0699c1b7a3bbf8bee4e7c9303c8b40fef"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/046.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 2889823992,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.15702933130635732,
+      "noise_seed": 3665629189,
+      "color": "green"
+    },
+    "pixel_sha256": "83a5798e21174343ab920941956eb2aead9cf5d8c9d6778806a3902e709053b0",
+    "content_sha256": "77c0edec66b8e3ccff440cc89874f6745a61a880113ae325fb161e791f60ab75"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/047.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 3567203078,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.13294978754020567,
+      "noise_seed": 2758276015,
+      "color": "red"
+    },
+    "pixel_sha256": "9a565465487fc9dfdf40116aa9ad15649dbdd9d342fad594ded6279b1e7341c4",
+    "content_sha256": "e0bba4abff964b7230a41e7b6e23f8794fef4a6efb8147a9f7b1a26de481c7fb"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/048.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 1599657166,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.09765025384001899,
+      "noise_seed": 119651411,
+      "color": "red"
+    },
+    "pixel_sha256": "36ceb26e0929c62e2ee39745115cdc1dc71321e6cedf7592efd13595bf8ef2de",
+    "content_sha256": "a25c111f87fd517bec1409a90ae2a5771446ed2298ad02030eb40a5d26f89106"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/049.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 780153298,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6680063877316892,
+      "noise_seed": 2514165603,
+      "color": "purple"
+    },
+    "pixel_sha256": "f56a5c4519b42259dae69991b03190006ab16ed408c6a87c9ab88df6b41959ce",
+    "content_sha256": "7f12d27f28cc3543c63791ae46e695ed3e039abc96ac02c8a89a412c441097cc"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/050.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 850244462,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.3553133835822636,
+      "noise_seed": 219702137,
+      "color": "purple"
+    },
+    "pixel_sha256": "781e114f11021618eb3aeb2eed71f906c8a89d38986ca755fe20b9810d2159b4",
+    "content_sha256": "292f43f06c37ef174732e072eeab58c6f1a9e8a0fcf9712d8dc31f204e92807b"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/051.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 1303177325,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.35421241897155004,
+      "noise_seed": 1946844278,
+      "color": "red"
+    },
+    "pixel_sha256": "ff9048a309ff07bb229381c653833ddbde56540a97d9edffcf94489493535cb6",
+    "content_sha256": "a4a21c619b387833f3fe373b7a31c757405b5de682a1f0ae8087174e5baf9456"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/052.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 4283387712,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6771822092480888,
+      "noise_seed": 1649672274,
+      "color": "blue"
+    },
+    "pixel_sha256": "4d3a41ec799dfb37231131b99238b786a65d6ebadc8632abe1a9dc9743b24910",
+    "content_sha256": "495740f920f6ce6f3e3e8ce48cf07089360d8780b0b20e1d9d59a674f6306f87"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/053.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 1019628112,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6219001560599948,
+      "noise_seed": 2060969429,
+      "color": "purple"
+    },
+    "pixel_sha256": "6f630d5c2eade9cf408ecf89faba9ff6e3d950bc6179203de27f40beb4919fad",
+    "content_sha256": "c3760f2f820dd712286182812e98e969ca3948bd76ba202a62df678b16687f42"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/054.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 745890895,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.701321352747085,
+      "noise_seed": 133596610,
+      "color": "green"
+    },
+    "pixel_sha256": "8f5a3bac383b711169a291ecfe5aac2754420159af7898aed3399e330f849e46",
+    "content_sha256": "179dacea09026f99b1086f3659a0a37f03b428137761c063ec3ab7cb605858ec"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/055.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 705523575,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.33484714340206606,
+      "noise_seed": 3716336024,
+      "color": "purple"
+    },
+    "pixel_sha256": "47fe6c97986cc06a7be2da1458fb2edd9391720ca8ebce5b1a7e703535e3a11d",
+    "content_sha256": "8656a9bb10c8e6852060d62437c9893bf1d7f5407981bd0e81728e1f83eab613"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/056.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 113439316,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6962375907897401,
+      "noise_seed": 241951712,
+      "color": "red"
+    },
+    "pixel_sha256": "0de9c1f26b970ea560e0e329127eea1967345eb8007c537eb40cce9b5074d61b",
+    "content_sha256": "69ae3fea77a24f8cbdb35e4e63c1381357d2deb72197e65160399ec0708cf24c"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/057.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 1205497928,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.374537435786237,
+      "noise_seed": 1796842336,
+      "color": "blue"
+    },
+    "pixel_sha256": "cf426a313b492ac9750f0f2dbc6ed184c5915271963778639f52234dd8db66f3",
+    "content_sha256": "fb2c0283c9e7dfe43e028f0a8e09814e17d9f7abe87b623944387a178c35a708"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/058.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 4159307593,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6969688508117851,
+      "noise_seed": 1268879541,
+      "color": "red"
+    },
+    "pixel_sha256": "bd1a0c796508849ce1509eb57aa57f327fdb9ba2a53d25f46ac1f8c9b45027e9",
+    "content_sha256": "7fab5a88c406d5428441f5cc3445fd34c2ac6bdc365d519ae6057270d4152645"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/059.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 3571730202,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.3705893406288595,
+      "noise_seed": 4187113989,
+      "color": "yellow"
+    },
+    "pixel_sha256": "57dcba4be4a9a3d7409ce92cf1416621eeb6430a45ae2b8f56c9026f9f1a23ac",
+    "content_sha256": "abb90fd000a1739e447ebdcb3b18e46c5d2639dbd93c04f7f258e75944ce77f0"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/060.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 934968720,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.11220547985134877,
+      "noise_seed": 251257934,
+      "color": "red"
+    },
+    "pixel_sha256": "4df6edd4b5ee2ff936d8abb1641f890794c51ad898cbd248c7e40314f3f2470d",
+    "content_sha256": "606190efc94b495573ad1178ef2db80ba57cf610f23070fbdd1eed0a5bb18e64"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/061.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 2643361528,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.7454951567307402,
+      "noise_seed": 1552067230,
+      "color": "red"
+    },
+    "pixel_sha256": "bbdd9412dc1baebaa9772d258d0f64a3109de80b4ed5058bb7326b8bb2754291",
+    "content_sha256": "b69ee12067f5eb82d3419a8ff659b7878f32d41af71f32939df6381518422942"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/062.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 1095044240,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6214651733832605,
+      "noise_seed": 3056536936,
+      "color": "green"
+    },
+    "pixel_sha256": "c276b312baf34472c846b7246752723666418ca53fe91c7fcd688cc1a3b8f2a6",
+    "content_sha256": "f7396bf35ec33e18cc63d096b0830cf2ecce4d205a298ffc48d27f3bbb3aee29"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/063.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 3120691316,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.09994111933839446,
+      "noise_seed": 52820778,
+      "color": "blue"
+    },
+    "pixel_sha256": "5d8774237490106e506fef146db9c5d77516fc6b8443c8da0906f49607107d7c",
+    "content_sha256": "8bcb31ae88462de8f41a6c6a774b59a1200ccad2decbaac8b98755ab08d8178c"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/064.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 683298839,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.09778043299295933,
+      "noise_seed": 3534793450,
+      "color": "blue"
+    },
+    "pixel_sha256": "9fd83b7294f635d4248619ecc547490d98c42d0e6ff72ae7971a54d5fd997580",
+    "content_sha256": "88eb5bed8da69b7e45a0cb780fe7432e440b22ca067f52a8af37fc11921f65d3"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/065.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 2994367760,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.1390949549748831,
+      "noise_seed": 2653326185,
+      "color": "yellow"
+    },
+    "pixel_sha256": "cb9dd5a1198e6160835530469553e567cf524e8c0885e65ff0b0ed337d5d1c2c",
+    "content_sha256": "2fd90a07f1cbf60442bc6b131ce4af30d3932d02af3196dd8dabd2c7a95f52c9"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/066.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 1437568502,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.12745021785854305,
+      "noise_seed": 1099290619,
+      "color": "blue"
+    },
+    "pixel_sha256": "4126b8fae2f6affdea7df67b14d44b9d8fc746b51efaf208793cf7c09d150233",
+    "content_sha256": "e9dd979843e878ecf006df911d8802ac97f8e6bd22b4666ed6e02bbfbaf6671f"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/067.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 576538912,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.15433610511172402,
+      "noise_seed": 57979255,
+      "color": "purple"
+    },
+    "pixel_sha256": "df7db437291efc6f28d2438b67eacd1a82cde316eca0f9117ec8834f6c0b37ec",
+    "content_sha256": "398996e50cb22879d0222b275841d4e23c17f8487fb1de7c2422960b476fd58b"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/068.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 2144121630,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6552893135766149,
+      "noise_seed": 3564828477,
+      "color": "yellow"
+    },
+    "pixel_sha256": "b02e942ef27e42119eaf5f51749ed8dd5875ec5f319f5d6daae1416628bbd645",
+    "content_sha256": "e2cc5b704462626ef5e2056572eb035beb742c678ae00cc56d502b02b71916c3"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/069.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 260103643,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.719077510322731,
+      "noise_seed": 3577385406,
+      "color": "yellow"
+    },
+    "pixel_sha256": "059d526113e8c726c7ae26036d642fb38379210376d7285152de9651345bcba9",
+    "content_sha256": "39d35ae82836d0c0405a56ded400c5a20cbc8d8a7b2ce156821e2a3e3307a4eb"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/070.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 615094214,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6999792093460446,
+      "noise_seed": 2570950420,
+      "color": "green"
+    },
+    "pixel_sha256": "f8807ddd36436acfd6ae572b9e6bacffe0f7b08c224d0d85926b0a16437790cc",
+    "content_sha256": "55532c3e39783359d595b48beb632f4e29664a3a203b8a5c3f320fa388bd675c"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/071.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 546335007,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.6687762379900095,
+      "noise_seed": 2464748850,
+      "color": "green"
+    },
+    "pixel_sha256": "af98ddea194ac5fdd8808b3b69007d8260e29c394f648336cdc9a2474a99bfe5",
+    "content_sha256": "8be0cdce3db9d777f258902630541c05a69ce818a736cae711f0f55066e16a78"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/072.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 646662234,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.30909216009130547,
+      "noise_seed": 3856660560,
+      "color": "green"
+    },
+    "pixel_sha256": "dfb98f44d35ee541be8448b8688a3842014b2c25d4bad2073ab5e50f622a2094",
+    "content_sha256": "c56d9b61751fd534f9c8ceb23520e2e5c7eef3ec7409f61b189ac008707b9e39"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/073.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 597024073,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.7100206168574154,
+      "noise_seed": 3234062155,
+      "color": "red"
+    },
+    "pixel_sha256": "5e216ad9a5bcaf48fdc8e518a139da1708cd36d794676e4f11974d5e083bdd7c",
+    "content_sha256": "e74534c40210dab40a30e3a205fb969b364448fd5c088c7b7eeddfc6a36541ce"
+  },
+  {
+    "task_id": "T24",
+    "image": "support/074.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 2511833224,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.32260906078940443,
+      "noise_seed": 59649466,
+      "color": "red"
+    },
+    "pixel_sha256": "5cae218028dcc92f96b1aec07dcad1a0b3cdf4296dd810bc79a4c0dd30564e3d",
+    "content_sha256": "3f2c39947cbdc3a45ce39fbcac9885243be684c1e009029ce754b8ac436675a8"
+  },
+  {
+    "task_id": "T24",
+    "image": "query/000.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 1038236712,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.3653716108420359,
+      "noise_seed": 1457685907,
+      "color": "yellow"
+    },
+    "pixel_sha256": "48bb8f0364a0a04dec0aafce67cce285663f4dd2f311f26b580f1d468ce517da",
+    "content_sha256": "1f7b3f693a50bec56817c98fbc3ce91739afe8c2160d8d377ea6639439137b4c"
+  },
+  {
+    "task_id": "T24",
+    "image": "query/001.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 2921478633,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.135851591442254,
+      "noise_seed": 1448496527,
+      "color": "blue"
+    },
+    "pixel_sha256": "6cbcda95ef79a625b915c5012a007a259ecac5ccc2f6de84b2e5e057b8f9ff16",
+    "content_sha256": "003e72c0c8c483c31e3ccc62dea60cf52650b6b6a05d97edbde058e4d230bed5"
+  },
+  {
+    "task_id": "T24",
+    "image": "query/002.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 931673602,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.7383697833469792,
+      "noise_seed": 4009464422,
+      "color": "green"
+    },
+    "pixel_sha256": "3bca40705df459f30b372a0bb53abf1b2d2ae3828a11ec3e9602cc7cbf0970d6",
+    "content_sha256": "55334be076037fa9b5af424de741765f2327c029bb8f620860a010074dc2d4ab"
+  },
+  {
+    "task_id": "T24",
+    "image": "query/003.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 3055154115,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.1485727560448173,
+      "noise_seed": 3371274355,
+      "color": "yellow"
+    },
+    "pixel_sha256": "5b69222f4103d4f7140d46b8995581db5c105c352153d0b200cac3e3b425d302",
+    "content_sha256": "13ff091e0b848134a8a64bef36ca4dad36cf17042c0d86ef65a6e72d87d1a1cc"
+  },
+  {
+    "task_id": "T24",
+    "image": "query/004.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 3967428106,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.7104944118367215,
+      "noise_seed": 1975312919,
+      "color": "yellow"
+    },
+    "pixel_sha256": "2342e95b4892deaabf8fe8d01720c970d107eed8491accfe2b6ad0c589bf2fb5",
+    "content_sha256": "c08dd8b1f805e938a82ae38df5ad519462beaa5dfd31d968afd6000cd691e017"
+  },
+  {
+    "task_id": "T24",
+    "image": "query/005.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 3083030835,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.3912633378041361,
+      "noise_seed": 158080167,
+      "color": "yellow"
+    },
+    "pixel_sha256": "47b9e7638c5686b159016a4d11daeb9180dd116771b2dafdd0557360b9461a24",
+    "content_sha256": "6eb1fd3816cb3c1747436438d5b701338f6ef6e50303cdafb713efed1d9db6f7"
+  },
+  {
+    "task_id": "T24",
+    "image": "query/006.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 3810543157,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.324991066643106,
+      "noise_seed": 191534853,
+      "color": "purple"
+    },
+    "pixel_sha256": "62ecb3d093d1b59f4206e4720f2c188a239232c0839481cba63e4b0dce126517",
+    "content_sha256": "90ebaffdc3b463fb39f39027dbb367831b0845a784926f0f2c3a61b078fe6272"
+  },
+  {
+    "task_id": "T24",
+    "image": "query/007.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 4030559467,
+    "scene": {
+      "kind": "density",
+      "density": 0,
+      "coverage": 0.14018055119479522,
+      "noise_seed": 3662826898,
+      "color": "blue"
+    },
+    "pixel_sha256": "56407d08d43409bb2245006ba73a9abdf1ea07d6f4737747febb4a3edadd47e9",
+    "content_sha256": "602dea88d798f7be736b403000d3fe1624555d72c0ed743aa8fa09d51d85ddc2"
+  },
+  {
+    "task_id": "T24",
+    "image": "query/008.png",
+    "label": "zup",
+    "class_index": 1,
+    "render_seed": 448066190,
+    "scene": {
+      "kind": "density",
+      "density": 1,
+      "coverage": 0.37651767549662063,
+      "noise_seed": 2505077250,
+      "color": "purple"
+    },
+    "pixel_sha256": "e0362be4e250fdf65ab0d182bbe87f027dbf8198cd13348f31180246671b4dcb",
+    "content_sha256": "4cb584e882fc257af880dd7b69c4d8809c710b1428e649bc1e3d08a25e663b9d"
+  },
+  {
+    "task_id": "T24",
+    "image": "query/009.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 3007093576,
+    "scene": {
+      "kind": "density",
+      "density": 2,
+      "coverage": 0.7322640787278356,
+      "noise_seed": 1150132638,
+      "color": "yellow"
+    },
+    "pixel_sha256": "fdeadf24bf201c55fbab140a6a989905dd11c522293c9f5399c55499fe15c81f",
+    "content_sha256": "76cd4a6c4dbfef72e681401c98d27ee9fb713fde01e49b8db72eb4168743ba99"
+  }
+]

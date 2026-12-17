@@ -1,0 +1,1802 @@
+[
+  {
+    "task_id": "T44",
+    "image": "support/000.png",
+    "label": "lud",
+    "class_index": 2,
+    "render_seed": 1302273362,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        4,
+        -5
+      ]
+    },
+    "pixel_sha256": "ce35313e2e0507195c07a06f53e45ad5351dc547cb4e92ec267149e31182b3a8",
+    "content_sha256": "975812746a57feaa4ea5070f3303a525384655a82aa978f8904db501c2b8db90"
+  },
+  {
+    "task_id": "T44",
+    "image": "support/001.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 1353676518,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -8,
+        0
+      ]
+    },
+    "pixel_sha256": "d60495443d143045b7eb4a25ff0784b42bea244db00e3e6233b8429d841cb642",
+    "content_sha256": "205145473fba5a217141143e73b5795345b5a5c1f73e3b312c4d838373e79093"
+  },
+  {
+    "task_id": "T44",
+    "image": "support/002.png",
+    "label": "lud",
+    "class_index": 2,
+    "render_seed": 3390269226,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -9,
+        -1
+      ]
+    },
+    "pixel_sha256": "eb9bb58aadf023a50fc4575a4316064651235e6c8caac5157415ec779cbfb16c",
+    "content_sha256": "c50ed07a8ae2636c1102aa4d5142f2a81245d556f37bc39e5e42ac0a9b3c1881"
+  },
+  {
+    "task_id": "T44",
+    "image": "support/003.png",
+    "label": "tav",
+    "class_index": 1,
+    "render_seed": 3901967476,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -9,
+        -9
+      ]
+    },
+    "pixel_sha256": "a0f701362a049efc15d986469627367472c144b05586238161af08bc0e2d4a8d",
+    "content_sha256": "56084f1da52f21c8deaa124a11556d142b9c44fefed3bb235ef54f16fe55bd52"
+  },
+  {
+    "task_id": "T44",
+    "image": "support/004.png",
+    "label": "lud",
+    "class_index": 2,
+    "render_seed": 1883510290,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -2,
+        9
+      ]
+    },
+    "pixel_sha256": "9b77c1505bf4f0bbee22d9101d43d529f3947d8dba964d2a45fea7af09cb0827",
+    "content_sha256": "a7c7b4cef6cb619b03ca607cbc45c3e6fb5ea40e659008c454e8da6f184ce54b"
+  },
+  {
+    "task_id": "T44",
+    "image": "support/005.png",
+    "label": "tav",
+    "class_index": 1,
+    "render_seed": 2952989443,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        1,
+        6
+      ]
+    },
+    "pixel_sha256": "9b42725f0096193b2f0faa293f5250e24dec02ad3d89e778e5ad45f054cd91f2",
+    "content_sha256": "daddbfc0d46df895d2c62bd19a32e35042cdf2ac18f4e236fe9d8b36b388ad6c"
+  },
+  {
+    "task_id": "T44",
+    "image": "support/006.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 1016786904,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        2,
+        4
+      ]
+    },
+    "pixel_sha256": "46980e5959010416f6ab231f23217809ddb2e6393b0b137dd253eb97b6b2582f",
+    "content_sha256": "1b2eb1d25062e89e3de38b65a26ad452e63a3980c6d0afd5ea105c324be23d7a"
+  },
+  {
+    "task_id": "T44",
+    "image": "support/007.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 2382270035,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        2,
+        3
+      ]
+    },
+    "pixel_sha256": "61481cf21d86d6c3b832a41964e2498947f3d329c18c63a7714a273606edac50",
+    "content_sha256": "b68de213688ba1f277ae7b130d6bea72978eb834db23cd99be4a0e5aae3203aa"
+  },
+  {
+    "task_id": "T44",
+    "image": "support/008.png",
+    "label": "tav",
+    "class_index": 1,
+    "render_seed": 209799323,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -6,
+        9
+      ]
+    },
+    "pixel_sha256": "512896fd4fff29dad74b09adb8d1cad41fff586d49975cbaa03f78a50e5db712",
+    "content_sha256": "4e2b5a939c8507c70aec835ae735451c1750ff74c1b98259ddefb02af959f310"
+  },
+  {
+    "task_id": "T44",
+    "image": "support/009.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 782914531,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -6,
+        -6
+      ]
+    },
+    "pixel_sha256": "5fb2c2dc68b796b7fceebeeefc8f96feb6557736a8581df5d0f491b923ab8b03",
+    "content_sha256": "03647efb4a2f2a1275b2e69c5fd088d401eb375d25fe606327b39ccac8c090f7"
+  },
+  {
+    "task_id": "T44",
+    "image": "query/000.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 3974370895,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        3,
+        0
+      ]
+    },
+    "pixel_sha256": "1ea3c4ed2d5233c2730cc7de47157fe8d741752f26d9a2b05c7faa2894e57ead",
+    "content_sha256": "43fd009c285181382f17d729bf590395b003cf271561db05cccb16b91ad29c20"
+  },
+  {
+    "task_id": "T44",
+    "image": "query/001.png",
+    "label": "lud",
+    "class_index": 2,
+    "render_seed": 3136374315,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        6,
+        -6
+      ]
+    },
+    "pixel_sha256": "0256777bf3c6331804224870e3df3fccec0435a0f81af33bedc16abebd392f21",
+    "content_sha256": "e5508081ff454761636eed38f7bdf20f437ea35430d518fd6b476a1914d36c32"
+  },
+  {
+    "task_id": "T44",
+    "image": "query/002.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 2232689081,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        6,
+        -8
+      ]
+    },
+    "pixel_sha256": "41def973b7568506296beafee0001e78193af33e3cee0a33f88237ccdce04dbf",
+    "content_sha256": "1269c6b0095eea90efb128bcbbb007bbb6ff52e66ac88a98a9084b93960257bd"
+  },
+  {
+    "task_id": "T44",
+    "image": "query/003.png",
+    "label": "lud",
+    "class_index": 2,
+    "render_seed": 1593042389,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -6,
+        -2
+      ]
+    },
+    "pixel_sha256": "f7a81069e50dece9ec0b4e1ccf13ee05171315520211b385ccd80f9b36641bcb",
+    "content_sha256": "155acf56f7b1b671d7e740ae9055f32592db0abbf4d17d9fb18ce4557947650a"
+  },
+  {
+    "task_id": "T44",
+    "image": "query/004.png",
+    "label": "lud",
+    "class_index": 2,
+    "render_seed": 4164712892,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -8,
+        4
+      ]
+    },
+    "pixel_sha256": "83672deb27a9af89a68047a001563db05432943dbdb4cbbddf7a927d634088eb",
+    "content_sha256": "55aa6066d010727a7f831c3c2c94aa1bb62ae7aceea324721516a45fb59f9a9c"
+  },
+  {
+    "task_id": "T44",
+    "image": "query/005.png",
+    "label": "tav",
+    "class_index": 1,
+    "render_seed": 1244542514,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        0,
+        -9
+      ]
+    },
+    "pixel_sha256": "7a6ca28b42cc466916a732d48e1af29d99edd90a8488125c8e32be50ace7e1b6",
+    "content_sha256": "d3fa93e4989186b48efb1ca7db7fa25dfcefc692ebac64e18551356d5e1f068b"
+  },
+  {
+    "task_id": "T44",
+    "image": "query/006.png",
+    "label": "tav",
+    "class_index": 1,
+    "render_seed": 2044016931,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -3,
+        -1
+      ]
+    },
+    "pixel_sha256": "2d7c0751e4797fd5cae062eeda7781b757b71c4d72878899e1bad3d24835c273",
+    "content_sha256": "2d4118325ae908281ccbed8eb5739aca0b3a0136f4694bd212b1142def9f26ed"
+  },
+  {
+    "task_id": "T44",
+    "image": "query/007.png",
+    "label": "tav",
+    "class_index": 1,
+    "render_seed": 2555033127,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        2,
+        -5
+      ]
+    },
+    "pixel_sha256": "308b95245d4f3b308d72af5291e461c0e9a1537bb836396c837a60bd18b3dc95",
+    "content_sha256": "34abfbc8d9c0484f1e2234a6dc2b7bede0eb1ed66d34ecf0e4376856a177abaa"
+  },
+  {
+    "task_id": "T44",
+    "image": "query/008.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 1439141947,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -8,
+        -5
+      ]
+    },
+    "pixel_sha256": "9ef0e407e83e6f06bbb8f448f96e197dd7a93e4935b0b0966fbeaee5d8172737",
+    "content_sha256": "4d68dd87ea024b789b89f82d580154c7e5dbe49294e063fb6aa7600e1d837044"
+  },
+  {
+    "task_id": "T44",
+    "image": "query/009.png",
+    "label": "tav",
+    "class_index": 1,
+    "render_seed": 3069912306,
+    "scene": {
+      "kind": "missing",
+      "cells": [
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": true
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        6,
+        6
+      ]
+    },
+    "pixel_sha256": "1fb3f3dde96baf83b33fafc31583c00be714fc5f01a5e5b34872a11603cd6fa6",
+    "content_sha256": "1fcf4bb409bd9850679abf389afd3f2dd81b2f5480404bee6678e643a1db0a55"
+  }
+]

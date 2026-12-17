@@ -1,0 +1,11 @@
+task_id,image,label
+T48,support/000.png,nox
+T48,support/001.png,tav
+T48,support/002.png,nox
+T48,support/003.png,tav
+T48,support/004.png,nox
+T48,support/005.png,tav
+T48,support/006.png,tav
+T48,support/007.png,nox
+T48,support/008.png,nox
+T48,support/009.png,tav

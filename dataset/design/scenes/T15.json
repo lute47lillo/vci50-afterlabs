@@ -1,0 +1,3002 @@
+[
+  {
+    "task_id": "T15",
+    "image": "support/000.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 3770674561,
+    "scene": {
+      "objects": [
+        {
+          "x": 142.0,
+          "y": 169.0,
+          "radius": 33.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 175.0,
+          "y": 85.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 146.0,
+          "y": 232.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 65.0,
+          "y": 131.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "1eded4ce7f1dab3993d619fb7c3cc4de4f22982559703d100850199b60b1c9ea",
+    "content_sha256": "601cc408be7748bb1915ccff82f7b700ab29466dfe17443df613ed893e30c1c7"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/001.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 706678367,
+    "scene": {
+      "objects": [
+        {
+          "x": 100.0,
+          "y": 120.0,
+          "radius": 33.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 112.0,
+          "y": 156.0,
+          "radius": 12.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 44.0,
+          "y": 199.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 159.0,
+          "y": 67.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "partial"
+    },
+    "pixel_sha256": "6d338374e78802aa354922491c488d0a6532b2f89edfe977b6061932fc08d4ab",
+    "content_sha256": "5644f6dbe00c5a17fa265fc38ffb5d142b014d7ce6b2e305cb54f987b31563bb"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/002.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 1256188401,
+    "scene": {
+      "objects": [
+        {
+          "x": 107.0,
+          "y": 120.0,
+          "radius": 39.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 187.0,
+          "y": 226.0,
+          "radius": 11.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 152.0,
+          "y": 190.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 31.0,
+          "y": 26.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "4a214a1c8f183e529b4a0e9ddd44a6624db4e42a58a34acece885ec4383e697e",
+    "content_sha256": "146e2728115ccf4e15402a29b35cf8ca072a67a6c03c0abdab4a36c4d7403af0"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/003.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 3396800635,
+    "scene": {
+      "objects": [
+        {
+          "x": 124.0,
+          "y": 168.0,
+          "radius": 36.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 35.0,
+          "y": 94.0,
+          "radius": 11.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 225.0,
+          "y": 95.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 87.0,
+          "y": 111.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "2df63a207ef0ca4574b26832346d17a798da928b4b0c89cbbbf0d2665fd4b1c8",
+    "content_sha256": "7b7afb5f3672b4d7c375f42b6a8b522ad363b0ede0b3c408b19c74675d80e530"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/004.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 989474431,
+    "scene": {
+      "objects": [
+        {
+          "x": 170.0,
+          "y": 85.0,
+          "radius": 35.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 232.0,
+          "y": 141.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 149.0,
+          "y": 209.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 33.0,
+          "y": 152.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "b1e483af70e633aa4f95df250cd726ea27a9f723577b9074ffd5bd1f4f92ae34",
+    "content_sha256": "99eb7a511075d70fa47efc1dbd9187e0d052f98e1ec579d4a981005c700ce904"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/005.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 1056384716,
+    "scene": {
+      "objects": [
+        {
+          "x": 95.0,
+          "y": 136.0,
+          "radius": 37.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 51.0,
+          "y": 138.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 219.0,
+          "y": 42.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 58.0,
+          "y": 231.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "partial"
+    },
+    "pixel_sha256": "92c235810e3ab2d5c1963047a85bb659236d37d326f1ce9a9be1ae637a287876",
+    "content_sha256": "62e0278f4c9fee6c8d4cdbf25023628f24100a8ff10c4e6b15e597d0310a9621"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/006.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 2208576969,
+    "scene": {
+      "objects": [
+        {
+          "x": 134.0,
+          "y": 166.0,
+          "radius": 33.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 100.0,
+          "y": 100.0,
+          "radius": 11.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 208.0,
+          "y": 190.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 23.0,
+          "y": 183.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "cdde360620272794668268efa1f5bf0536d3d8b3a4af3bd58b5a2d33d6c1cb83",
+    "content_sha256": "e13b7a2bb718592f2132c26453e455e07573218bd535da439633a570043a97fa"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/007.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 3994264705,
+    "scene": {
+      "objects": [
+        {
+          "x": 91.0,
+          "y": 146.0,
+          "radius": 36.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 147.0,
+          "y": 24.0,
+          "radius": 12.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 61.0,
+          "y": 44.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 83.0,
+          "y": 215.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "992a97c71addf7302cfa1471dc9fd1c95de6abe2a5a1780fc4e5fa14622677b7",
+    "content_sha256": "87eb5734301a885cb8c5cb20d115cdd5aec2b1dac4db25c19b211acb1ec0e339"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/008.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 451788934,
+    "scene": {
+      "objects": [
+        {
+          "x": 144.0,
+          "y": 109.0,
+          "radius": 34.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 29.0,
+          "y": 228.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 57.0,
+          "y": 159.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 41.0,
+          "y": 131.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "1f5a85d8136f3f3c3ff116b8ea6b47481295b52a1aa675f50b43518adceed954",
+    "content_sha256": "3676724467cdcd8418440dcb159d37a1e9179b8e7f90593ef9b762bd7e6f7cda"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/009.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 2687534132,
+    "scene": {
+      "objects": [
+        {
+          "x": 116.0,
+          "y": 168.0,
+          "radius": 39.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 71.0,
+          "y": 193.0,
+          "radius": 11.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 96.0,
+          "y": 91.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 58.0,
+          "y": 108.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "partial"
+    },
+    "pixel_sha256": "8cfcbc431c6b75ac67031010937984757e5b62a14c59dbcf5177ed1de0a90913",
+    "content_sha256": "ef5b6b485577a2286d882d716ffbf4ea84f87106ea60254a247fffe61242032e"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/010.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 915678233,
+    "scene": {
+      "objects": [
+        {
+          "x": 170.0,
+          "y": 159.0,
+          "radius": 38.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 146.0,
+          "y": 99.0,
+          "radius": 13.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 77.0,
+          "y": 55.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 56.0,
+          "y": 208.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "a32ff8f5066ac5038d9ed0d3fb03861265ce2d3e14c51e1331f3b34c1f1a7598",
+    "content_sha256": "d3137eda1edbd9994a7ee78111c39a716239991022a22bf08124de2a9290e062"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/011.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 201122063,
+    "scene": {
+      "objects": [
+        {
+          "x": 96.0,
+          "y": 156.0,
+          "radius": 33.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 102.0,
+          "y": 224.0,
+          "radius": 12.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 118.0,
+          "y": 29.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 223.0,
+          "y": 24.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "655ccb59189dc861632a43075008255a9e9802f2f7b6584583c2b673e7d80806",
+    "content_sha256": "fccd8a1c72b0185e410bfd9dd16c07d6b4f78720556f80c8f64c240a92c609be"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/012.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 3714688510,
+    "scene": {
+      "objects": [
+        {
+          "x": 134.0,
+          "y": 151.0,
+          "radius": 39.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 54.0,
+          "y": 75.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 138.0,
+          "y": 59.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 193.0,
+          "y": 95.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "37a75823890715675b821533c61210d4bfae8c2cf2eaa5ea946d910d5e4f9012",
+    "content_sha256": "122e5f5247162df782e865af6ba6ec40d91a7cf6131a8e5be0c442fb1561e72a"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/013.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 1020756585,
+    "scene": {
+      "objects": [
+        {
+          "x": 141.0,
+          "y": 124.0,
+          "radius": 38.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 83.0,
+          "y": 29.0,
+          "radius": 13.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 136.0,
+          "y": 232.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 46.0,
+          "y": 68.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "2fd6a8d84dda8a0d419d3df604e1f813102dc49603d6085550f19544fd0ac22a",
+    "content_sha256": "b39e42f60dde2c3316729774ded039d3e53f768f37334d6b15dbaf661052c9db"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/014.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 1435459141,
+    "scene": {
+      "objects": [
+        {
+          "x": 159.0,
+          "y": 114.0,
+          "radius": 36.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 127.0,
+          "y": 139.0,
+          "radius": 10.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 54.0,
+          "y": 207.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 135.0,
+          "y": 218.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "partial"
+    },
+    "pixel_sha256": "fdb6fbf1fb78877fed1dfa11f7d7b1aace564df3cc08fa58c9e7c446cba1b702",
+    "content_sha256": "9f1d46e32a24961497e56386de5f556c85a5dc48f86e0a064adf26eab154de35"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/015.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 104059261,
+    "scene": {
+      "objects": [
+        {
+          "x": 161.0,
+          "y": 170.0,
+          "radius": 39.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 165.0,
+          "y": 151.0,
+          "radius": 10.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 60.0,
+          "y": 86.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 114.0,
+          "y": 43.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "inside"
+    },
+    "pixel_sha256": "250e76b1bed358e0a6655f506b4cf2cb58c64eb131ffffd815642a7f63639bf7",
+    "content_sha256": "a1a6e5b06b556d51373aec63592889c69ee9b12eab6f94d1144a1e8b128d6fae"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/016.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 1829400441,
+    "scene": {
+      "objects": [
+        {
+          "x": 90.0,
+          "y": 138.0,
+          "radius": 38.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 228.0,
+          "y": 108.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 197.0,
+          "y": 32.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 139.0,
+          "y": 210.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "e7e66dd3c749c87b225371acad3943771c2b065c4216911b2611216dad28c476",
+    "content_sha256": "05317fddf01987719a5289ee2781d1f2a473ced15f027b6b18ce61ef0d29f58a"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/017.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 1643088492,
+    "scene": {
+      "objects": [
+        {
+          "x": 97.0,
+          "y": 127.0,
+          "radius": 39.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 107.0,
+          "y": 161.0,
+          "radius": 10.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 56.0,
+          "y": 68.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 183.0,
+          "y": 175.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "partial"
+    },
+    "pixel_sha256": "e2f54d1cf035c479427b484c62f27872742e4437b36e2eef4d4aad15e0208cb6",
+    "content_sha256": "9380a30a2fad0bde7fe9d16f19ecd84669630838456e6347dfbf17e19bcee551"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/018.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 3841594743,
+    "scene": {
+      "objects": [
+        {
+          "x": 125.0,
+          "y": 92.0,
+          "radius": 36.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 158.0,
+          "y": 156.0,
+          "radius": 13.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 40.0,
+          "y": 168.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 52.0,
+          "y": 76.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "3619058610e0cb75d885d924f651c989d5d11ff2b18193063a00d8e020093ff9",
+    "content_sha256": "a0749a0bf6b74e55ad271fa8c88a97fd854b4f3f2c9b3172021804d7107d9e91"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/019.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 2879948560,
+    "scene": {
+      "objects": [
+        {
+          "x": 157.0,
+          "y": 166.0,
+          "radius": 34.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 132.0,
+          "y": 62.0,
+          "radius": 10.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 34.0,
+          "y": 39.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 229.0,
+          "y": 91.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "31e329bb602bb8851af98e4a7e42da98424c69b3baa81f5036f5d8816710615a",
+    "content_sha256": "f0a0013ae34473039cd6cb5847dde7594ad9e61fc654c432bab35cb03a357fa4"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/020.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 3521338997,
+    "scene": {
+      "objects": [
+        {
+          "x": 121.0,
+          "y": 107.0,
+          "radius": 39.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 105.0,
+          "y": 189.0,
+          "radius": 11.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 219.0,
+          "y": 157.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 211.0,
+          "y": 126.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "8378b6bb2c11bc2d889b994e2f37983b19f9931f777b72412d7f6c93b34906df",
+    "content_sha256": "e45520e54e5dbd89f9d0fb5a1197e5f1c7792ab8017c896c78ee8631c6ac17ac"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/021.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 2443359940,
+    "scene": {
+      "objects": [
+        {
+          "x": 105.0,
+          "y": 119.0,
+          "radius": 39.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 156.0,
+          "y": 189.0,
+          "radius": 10.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 168.0,
+          "y": 41.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 206.0,
+          "y": 37.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "f3d0f7694dd95da43e02a1025f5c892a9a7c8517dc1adde48baab31af72731f6",
+    "content_sha256": "8e051eed5b1612149a5a3052a032f7f843cd17cc3fe5c890727a1a7fc746ee9d"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/022.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 3747798146,
+    "scene": {
+      "objects": [
+        {
+          "x": 89.0,
+          "y": 100.0,
+          "radius": 35.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 115.0,
+          "y": 116.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 153.0,
+          "y": 163.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 119.0,
+          "y": 35.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "partial"
+    },
+    "pixel_sha256": "b38718c0ef55205081d535377ac987ea2aa6136c5514424fb0cbc44ec70d33f6",
+    "content_sha256": "0c448bf15d2faf9578b2f02ded5b91ec6b4829dca838c81e6245eb896f541578"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/023.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 2048950436,
+    "scene": {
+      "objects": [
+        {
+          "x": 122.0,
+          "y": 102.0,
+          "radius": 38.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 170.0,
+          "y": 217.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 93.0,
+          "y": 171.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 214.0,
+          "y": 161.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "565af93fb1ba9d2227aeff06837c3b155e7509a37c53e9bb34e63cdfb138dec0",
+    "content_sha256": "0885ac5912591c851578abe10846281e28bae8f41f1f620321f2cf53db1e69c8"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/024.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 1285193927,
+    "scene": {
+      "objects": [
+        {
+          "x": 123.0,
+          "y": 117.0,
+          "radius": 35.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 128.0,
+          "y": 117.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 200.0,
+          "y": 202.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 137.0,
+          "y": 197.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "inside"
+    },
+    "pixel_sha256": "66bef31a2e770c06b00d2b4da09bed6dd229abb0eaf3a41891e0f7f1643058d1",
+    "content_sha256": "068d3b8edbd21faf9046b14073f33f55f4d032183b9622de4adc296c1d41f490"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/025.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 2533350870,
+    "scene": {
+      "objects": [
+        {
+          "x": 135.0,
+          "y": 145.0,
+          "radius": 33.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 150.0,
+          "y": 175.0,
+          "radius": 12.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 43.0,
+          "y": 71.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 30.0,
+          "y": 152.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "partial"
+    },
+    "pixel_sha256": "524fcebf1ebcd5038d84861273b6023383f6b455e6468464539f4e979b1e46ae",
+    "content_sha256": "442ca4a872fe46facd6e53f5bb8f70d95e86dd2306fc9f1df43fb21a7c7329be"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/026.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 1667480167,
+    "scene": {
+      "objects": [
+        {
+          "x": 91.0,
+          "y": 97.0,
+          "radius": 34.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 188.0,
+          "y": 43.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 118.0,
+          "y": 164.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 196.0,
+          "y": 227.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "fb42a4d88f90d01b76d12f24c7d91273bc86763bcfcadaa0d4082ea2d085f3d8",
+    "content_sha256": "d7a779cebce8b7012d6ac673cc31b8baf667478ac833faa3322e6106a3e5900a"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/027.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 3646782802,
+    "scene": {
+      "objects": [
+        {
+          "x": 87.0,
+          "y": 129.0,
+          "radius": 35.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 165.0,
+          "y": 104.0,
+          "radius": 12.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 188.0,
+          "y": 172.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 144.0,
+          "y": 42.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "fe53a55ca258f0e8e9876441bdab843c5136729071a7b03b4846ad78cf76ff7e",
+    "content_sha256": "416f02c6b5599cc8f7e114ca359b447ec5da9cad5df8f7da7ff0d737388fdc25"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/028.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 74675184,
+    "scene": {
+      "objects": [
+        {
+          "x": 155.0,
+          "y": 113.0,
+          "radius": 35.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 138.0,
+          "y": 129.0,
+          "radius": 11.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 66.0,
+          "y": 224.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 90.0,
+          "y": 28.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "inside"
+    },
+    "pixel_sha256": "fb58f844e3f440c4ae1cf84c4d714afc8960d42ffe60eef3cbda06a94e4f273e",
+    "content_sha256": "3b59a03b4f7fee0b050ff406916c6a24db9a73b51e44a64e029ab781e8d9ed32"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/029.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 1716386544,
+    "scene": {
+      "objects": [
+        {
+          "x": 85.0,
+          "y": 104.0,
+          "radius": 35.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 204.0,
+          "y": 173.0,
+          "radius": 10.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 54.0,
+          "y": 199.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 22.0,
+          "y": 38.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "f12f56fa30642ed56dd0d16f5296c1539f0ed98310107fefa04689c12a9e66a8",
+    "content_sha256": "28e4191361ad878fcc75156c8f048a7bc6b00d5843d39487878be1b1073d0a7e"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/030.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 311287861,
+    "scene": {
+      "objects": [
+        {
+          "x": 155.0,
+          "y": 124.0,
+          "radius": 39.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 155.0,
+          "y": 191.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 213.0,
+          "y": 55.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 68.0,
+          "y": 186.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "8b4840d28ba722259b19cfda06bf96d5626bf9170331393552425129524cd4ce",
+    "content_sha256": "9397f9972bbc8aeadc6cb4a4baba0c67efe2d8ad3c9d58e57044a6787a93af0a"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/031.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 3086599332,
+    "scene": {
+      "objects": [
+        {
+          "x": 87.0,
+          "y": 96.0,
+          "radius": 33.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 201.0,
+          "y": 87.0,
+          "radius": 12.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 80.0,
+          "y": 228.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 120.0,
+          "y": 29.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "06807759d419d8e1cf841660ef0de6d185372fbe91ded4391ec089700188c90a",
+    "content_sha256": "e83e91ed7d9b2528e4c14554fa2ac4a4c258385e0254025d018feb43508299b0"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/032.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 3044306195,
+    "scene": {
+      "objects": [
+        {
+          "x": 139.0,
+          "y": 135.0,
+          "radius": 37.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 176.0,
+          "y": 158.0,
+          "radius": 11.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 29.0,
+          "y": 102.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 34.0,
+          "y": 177.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "partial"
+    },
+    "pixel_sha256": "c080c9da952649a8f921d83e2c5560562b8c70a552d9506f8a515703920127a7",
+    "content_sha256": "4be4238be4b1caebdc012b4296389023f89f23f70f0bd37f43a0d7f86fe05618"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/033.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 3122783871,
+    "scene": {
+      "objects": [
+        {
+          "x": 137.0,
+          "y": 102.0,
+          "radius": 39.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 24.0,
+          "y": 125.0,
+          "radius": 10.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 195.0,
+          "y": 50.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 197.0,
+          "y": 176.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "3145303a660711dc43022b81f10e03230d64e7ea99a1d45e9a2436ebf8ac3ee3",
+    "content_sha256": "706b79ff8d6fb6c066a9ea1774402635c205d599099588ed57643bf108b56392"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/034.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 3929056489,
+    "scene": {
+      "objects": [
+        {
+          "x": 122.0,
+          "y": 166.0,
+          "radius": 39.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 193.0,
+          "y": 133.0,
+          "radius": 10.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 219.0,
+          "y": 172.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 31.0,
+          "y": 41.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "7dd5e36af2c54124a949ed777a843f6df9b6918ea1f51ef95663af906742b7bb",
+    "content_sha256": "40f6483052af3e0d33a823c4c4ccb026655f825aa54ec2738d20824d5a7d0bd0"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/035.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 2198279144,
+    "scene": {
+      "objects": [
+        {
+          "x": 158.0,
+          "y": 88.0,
+          "radius": 34.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 122.0,
+          "y": 80.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 50.0,
+          "y": 53.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 75.0,
+          "y": 160.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "partial"
+    },
+    "pixel_sha256": "85100c84e71a53e1d83ee15f2d680c50044440d70430e1278cfaa74f5ab814e6",
+    "content_sha256": "0475007e9796a0c62de833e3614d8ecd5f2f7f351be9b5254a1d3ac1d26416af"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/036.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 215896039,
+    "scene": {
+      "objects": [
+        {
+          "x": 99.0,
+          "y": 132.0,
+          "radius": 38.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 102.0,
+          "y": 197.0,
+          "radius": 12.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 225.0,
+          "y": 109.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 34.0,
+          "y": 169.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "a41e0e601afaef01a754e885a74670c131a3954b2050b9b7dd265b7303ac2a93",
+    "content_sha256": "f61b8ac2b8a8ca6d2a111b60de1c47dea611d384f09315ad09fd9c6b1ead1a7b"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/037.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 3972601238,
+    "scene": {
+      "objects": [
+        {
+          "x": 102.0,
+          "y": 149.0,
+          "radius": 39.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 39.0,
+          "y": 138.0,
+          "radius": 13.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 210.0,
+          "y": 154.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 180.0,
+          "y": 172.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "fc5b39ef378c806a0a79ad7689eb8d4cbb2a8e20f812c784ae717c546e81d738",
+    "content_sha256": "f19ccc2e8c1ae0298fc6ab5b25b8a7fb416f5fbed92e86c3afacaaab54e751a7"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/038.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 1648028004,
+    "scene": {
+      "objects": [
+        {
+          "x": 136.0,
+          "y": 99.0,
+          "radius": 39.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 149.0,
+          "y": 112.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 28.0,
+          "y": 217.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 27.0,
+          "y": 108.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "inside"
+    },
+    "pixel_sha256": "137bb14c1542ee7c702b3a1e74c36c0fe02f1c43a6c95de62d36e08b8dcc01cd",
+    "content_sha256": "ba541994f307bb99348f35ffcc47a7e51f0cae04323bec5a71ba2d4d3815fbf8"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/039.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 3736660600,
+    "scene": {
+      "objects": [
+        {
+          "x": 125.0,
+          "y": 147.0,
+          "radius": 35.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 50.0,
+          "y": 66.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 76.0,
+          "y": 24.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 67.0,
+          "y": 187.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "1e7e55deb2b0537a18382c4ebfdfc237bd457b421e52219c299dea7cca49149a",
+    "content_sha256": "cba22bef11d4a97b4c6744cd37e5b788645a408ef701a6b0498271e479d38a5e"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/040.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 2170738908,
+    "scene": {
+      "objects": [
+        {
+          "x": 169.0,
+          "y": 123.0,
+          "radius": 33.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 173.0,
+          "y": 161.0,
+          "radius": 12.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 36.0,
+          "y": 76.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 143.0,
+          "y": 27.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "partial"
+    },
+    "pixel_sha256": "cf472264f37d8df4197044a0f5c164cf188b7a1e3432c4d633195978058786e9",
+    "content_sha256": "d4bf349c3457b8fbd4d1110e53b7c0d001fca791d2feaa220b92d5d4a5b933bb"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/041.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 3704241419,
+    "scene": {
+      "objects": [
+        {
+          "x": 138.0,
+          "y": 123.0,
+          "radius": 39.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 128.0,
+          "y": 159.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 160.0,
+          "y": 202.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 82.0,
+          "y": 223.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "partial"
+    },
+    "pixel_sha256": "3bedbad825096a4469bde21646c3f0f00f469e2bce769d0ff4c7c9bc86deaccf",
+    "content_sha256": "86dba9f6139390ed6b5825a0a941ba71782ad7314fb79171e0bc359ea4c07b49"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/042.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 449824573,
+    "scene": {
+      "objects": [
+        {
+          "x": 165.0,
+          "y": 161.0,
+          "radius": 33.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 107.0,
+          "y": 129.0,
+          "radius": 11.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 120.0,
+          "y": 59.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 62.0,
+          "y": 199.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "590eea355c2161dd4428a6f94d6e74e538cde20e8871e053661dd3dda4911296",
+    "content_sha256": "1e756d8e5f92d1baa9dd35c4d405544eacadc2790deaade00f504a0a5504ed1a"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/043.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 4095464892,
+    "scene": {
+      "objects": [
+        {
+          "x": 123.0,
+          "y": 124.0,
+          "radius": 38.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 67.0,
+          "y": 71.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 159.0,
+          "y": 227.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 226.0,
+          "y": 172.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "c3bedd7345dd7d4341751b24835f58262ed6b8d2f29aa42effc44ce06224fc76",
+    "content_sha256": "366eba05fb75e4ceff3ac7b37f9a3e73dfa6a48015738b101afe3eb352ac18bb"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/044.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 1798242937,
+    "scene": {
+      "objects": [
+        {
+          "x": 111.0,
+          "y": 100.0,
+          "radius": 33.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 185.0,
+          "y": 145.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 73.0,
+          "y": 194.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 210.0,
+          "y": 44.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "cf81194d220469a5d5c46e870bba41cf793284dca334eb60bcfc40e6479255fb",
+    "content_sha256": "92bd62353c52d2ef666722d8656838491120dbfcee46399e359ba425aef19b61"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/045.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 2495533335,
+    "scene": {
+      "objects": [
+        {
+          "x": 85.0,
+          "y": 169.0,
+          "radius": 36.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 46.0,
+          "y": 176.0,
+          "radius": 11.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 221.0,
+          "y": 188.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 135.0,
+          "y": 33.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "partial"
+    },
+    "pixel_sha256": "2d3aa4e00459e670c7d58c9745178962117bf7e83068ebdc1bf43cdac513af02",
+    "content_sha256": "c74627d23930e8a54b417579789574db9f757a24c97ba3be108a094be3074c80"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/046.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 3949293648,
+    "scene": {
+      "objects": [
+        {
+          "x": 93.0,
+          "y": 149.0,
+          "radius": 36.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 205.0,
+          "y": 225.0,
+          "radius": 10.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 222.0,
+          "y": 126.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 42.0,
+          "y": 72.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "9f6b05d01366f45200a54cc331ea941aefb94ac2ddf1d11dcc06e76e3faa97e0",
+    "content_sha256": "4a76eb6d138950da7d207e8b864ef4a5a3e6d8b7d389c502168a84952cb82325"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/047.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 2281064581,
+    "scene": {
+      "objects": [
+        {
+          "x": 108.0,
+          "y": 166.0,
+          "radius": 34.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 92.0,
+          "y": 178.0,
+          "radius": 13.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 27.0,
+          "y": 217.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 70.0,
+          "y": 86.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "inside"
+    },
+    "pixel_sha256": "95b4e9660a7cacb3a83313d5acc8fa0ca22809f7d68e7d8c33cbb68dddf72ece",
+    "content_sha256": "d5943293097423dd1d4d062abd2fc1c75b5188be44284dbfa234319d45ad11e2"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/048.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 594313679,
+    "scene": {
+      "objects": [
+        {
+          "x": 151.0,
+          "y": 113.0,
+          "radius": 39.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 220.0,
+          "y": 133.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 63.0,
+          "y": 214.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 96.0,
+          "y": 204.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "158ce3142005010ba5fb4c9035f884629d12cc0734a2c97381a0cc8f8923b32f",
+    "content_sha256": "18aa7678a650dfbacccca25e5e90df7eb858e5c13438da86cab02e65fedd83bd"
+  },
+  {
+    "task_id": "T15",
+    "image": "support/049.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 2952254251,
+    "scene": {
+      "objects": [
+        {
+          "x": 133.0,
+          "y": 166.0,
+          "radius": 33.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 191.0,
+          "y": 198.0,
+          "radius": 12.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 73.0,
+          "y": 61.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 220.0,
+          "y": 153.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "7a90902d99d2e900006e3b455ad128cfe33a935d9d0047b7dd9e94f78160b235",
+    "content_sha256": "08f6d35714f8fae80d3960f4d66eba7b7b6a4e2d8b5abcc9fb09a2d299fea797"
+  },
+  {
+    "task_id": "T15",
+    "image": "query/000.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 3843405385,
+    "scene": {
+      "objects": [
+        {
+          "x": 96.0,
+          "y": 104.0,
+          "radius": 37.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 84.0,
+          "y": 122.0,
+          "radius": 11.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 29.0,
+          "y": 122.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 106.0,
+          "y": 202.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "inside"
+    },
+    "pixel_sha256": "203fa993f13de09f7fb550bbdc9e096a946dd5fc6677c1e41c0b7c91906e0ded",
+    "content_sha256": "373be13004d09ec5bbbbad2d3f8b91875c06840e648f283322e92a68a277529f"
+  },
+  {
+    "task_id": "T15",
+    "image": "query/001.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 3240694729,
+    "scene": {
+      "objects": [
+        {
+          "x": 142.0,
+          "y": 139.0,
+          "radius": 34.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 31.0,
+          "y": 62.0,
+          "radius": 10.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 116.0,
+          "y": 34.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 213.0,
+          "y": 130.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "0df0a5074a4857192fb1bdf486e89d2668f4a57bf4d0400659493d2dff796e4f",
+    "content_sha256": "5bb5b7d66b28620c793c20f35b1eb6407eaa4f0201dc35da321465efad42020b"
+  },
+  {
+    "task_id": "T15",
+    "image": "query/002.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 2224199877,
+    "scene": {
+      "objects": [
+        {
+          "x": 107.0,
+          "y": 101.0,
+          "radius": 33.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 182.0,
+          "y": 86.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 165.0,
+          "y": 219.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 112.0,
+          "y": 181.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "203e8d1bf5c6df10de2e96959610762cbf83fa2935053567700413cc80cf99de",
+    "content_sha256": "ac5c7ca2502e8bf47972217d6dd0d7d1a84ab2cfba88740ba56d336d9fd9d342"
+  },
+  {
+    "task_id": "T15",
+    "image": "query/003.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 3225005732,
+    "scene": {
+      "objects": [
+        {
+          "x": 103.0,
+          "y": 142.0,
+          "radius": 34.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 114.0,
+          "y": 85.0,
+          "radius": 12.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 200.0,
+          "y": 215.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 35.0,
+          "y": 127.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "32a6815fc62752037fec0be987f8cd0c8e477f61065e18a61feea4ff5ed5db32",
+    "content_sha256": "8dcb82391d7bf90b480597ab96026cc9161203a8ac093431ba8276564c704d8e"
+  },
+  {
+    "task_id": "T15",
+    "image": "query/004.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 2286279153,
+    "scene": {
+      "objects": [
+        {
+          "x": 109.0,
+          "y": 159.0,
+          "radius": 39.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 108.0,
+          "y": 193.0,
+          "radius": 11.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 227.0,
+          "y": 184.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 188.0,
+          "y": 115.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "partial"
+    },
+    "pixel_sha256": "b38300314baa62c170083348b34af4e90e8b8f038e618c1999f3230cc4d201d8",
+    "content_sha256": "bc1ae9ece56fe43a47105da3aa5416acfd7ca4bb9c17e16edf8e41bc38f17ff4"
+  },
+  {
+    "task_id": "T15",
+    "image": "query/005.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 2963249706,
+    "scene": {
+      "objects": [
+        {
+          "x": 91.0,
+          "y": 105.0,
+          "radius": 33.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 31.0,
+          "y": 224.0,
+          "radius": 10.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 50.0,
+          "y": 23.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 101.0,
+          "y": 168.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "21bc161b1d76a1b1974ca6825930129639dbee6b7a15f9af678b58142ae50b2a",
+    "content_sha256": "0f9baebc293344d89c50343f7fde742e26562a570bfbe4b3ceb61392b944b0eb"
+  },
+  {
+    "task_id": "T15",
+    "image": "query/006.png",
+    "label": "nox",
+    "class_index": 1,
+    "render_seed": 2248287853,
+    "scene": {
+      "objects": [
+        {
+          "x": 157.0,
+          "y": 122.0,
+          "radius": 33.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 202.0,
+          "y": 68.0,
+          "radius": 14.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 137.0,
+          "y": 34.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 24.0,
+          "y": 83.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "b91d1f596799973735e48dddadcf1addbea8929b12a40d9b41ba65339775d18e",
+    "content_sha256": "aee2da7d5d70fbe34195364f9b0e7c2be4b5028430cb7530bff033d6d9660092"
+  },
+  {
+    "task_id": "T15",
+    "image": "query/007.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 1524547910,
+    "scene": {
+      "objects": [
+        {
+          "x": 120.0,
+          "y": 151.0,
+          "radius": 33.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 45.0,
+          "y": 228.0,
+          "radius": 10.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 90.0,
+          "y": 75.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 44.0,
+          "y": 80.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "0ed8491c16b13c67d073ce47d8ba8f5973a774f9d576c170aa80da5b369f3e67",
+    "content_sha256": "8fcceed5f01b773d9ceccb8e2528d9dcffeed2c5af600e8f1eff78e739dd67f6"
+  },
+  {
+    "task_id": "T15",
+    "image": "query/008.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 3896243785,
+    "scene": {
+      "objects": [
+        {
+          "x": 141.0,
+          "y": 94.0,
+          "radius": 33.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 56.0,
+          "y": 183.0,
+          "radius": 10.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 148.0,
+          "y": 179.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 111.0,
+          "y": 154.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "outside"
+    },
+    "pixel_sha256": "e8d29eeaf604625fd2a5ff0ac2a32c1935c9fabbd721ba7b4c92bd4e04b71732",
+    "content_sha256": "de8c945852a665f80c90814773ad310610c31bfc8c231eb88c346eb691bbda95"
+  },
+  {
+    "task_id": "T15",
+    "image": "query/009.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 761580132,
+    "scene": {
+      "objects": [
+        {
+          "x": 164.0,
+          "y": 99.0,
+          "radius": 39.0,
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "fill": "outline"
+        },
+        {
+          "x": 200.0,
+          "y": 127.0,
+          "radius": 11.0,
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 48.0,
+          "y": 55.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "fill": "solid"
+        },
+        {
+          "x": 200.0,
+          "y": 230.0,
+          "radius": 10.0,
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "fill": "solid"
+        }
+      ],
+      "relation": "partial"
+    },
+    "pixel_sha256": "cc8dea68a87a9d439afc88b7fe7c6863877239cd7304cea1a0c93b4aa072ba67",
+    "content_sha256": "1197a11e76fa2d74234ead9036eaaa2ffc3edf33dc687af38ea9489a2fb90634"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "tasks": 50,
+  "images": 2072,
+  "support_images": 1572,
+  "query_images": 500,
+  "exact_duplicate_images": 0,
+  "repeated_reduced_content_within_task": 0,
+  "label_and_rerender_checks": "passed",
+  "support_and_query_class_balance": "passed",
+  "seed": 2026,
+  "candidate_count": 140
+}

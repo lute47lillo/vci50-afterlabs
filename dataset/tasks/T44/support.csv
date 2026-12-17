@@ -1,0 +1,11 @@
+task_id,image,label
+T44,support/000.png,lud
+T44,support/001.png,bim
+T44,support/002.png,lud
+T44,support/003.png,tav
+T44,support/004.png,lud
+T44,support/005.png,tav
+T44,support/006.png,bim
+T44,support/007.png,bim
+T44,support/008.png,tav
+T44,support/009.png,bim

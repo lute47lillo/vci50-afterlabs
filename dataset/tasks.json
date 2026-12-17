@@ -1,0 +1,509 @@
+[
+  {
+    "task_id": "T01",
+    "classes": [
+      "bim",
+      "dax",
+      "lud",
+      "wug",
+      "zup"
+    ],
+    "n_support": 5,
+    "n_query": 10
+  },
+  {
+    "task_id": "T02",
+    "classes": [
+      "dax",
+      "fep",
+      "lud",
+      "mep",
+      "nox"
+    ],
+    "n_support": 5,
+    "n_query": 10
+  },
+  {
+    "task_id": "T03",
+    "classes": [
+      "bim",
+      "wug",
+      "zup"
+    ],
+    "n_support": 10,
+    "n_query": 10
+  },
+  {
+    "task_id": "T04",
+    "classes": [
+      "bim",
+      "dax",
+      "nox",
+      "tav"
+    ],
+    "n_support": 15,
+    "n_query": 10
+  },
+  {
+    "task_id": "T05",
+    "classes": [
+      "fep",
+      "kiv",
+      "lud",
+      "nox"
+    ],
+    "n_support": 20,
+    "n_query": 10
+  },
+  {
+    "task_id": "T06",
+    "classes": [
+      "dax",
+      "kiv",
+      "mep",
+      "tav",
+      "wug"
+    ],
+    "n_support": 5,
+    "n_query": 10
+  },
+  {
+    "task_id": "T07",
+    "classes": [
+      "fep",
+      "mep",
+      "nox",
+      "tav",
+      "wug"
+    ],
+    "n_support": 10,
+    "n_query": 10
+  },
+  {
+    "task_id": "T08",
+    "classes": [
+      "kiv",
+      "wug",
+      "zup"
+    ],
+    "n_support": 15,
+    "n_query": 10
+  },
+  {
+    "task_id": "T09",
+    "classes": [
+      "dax",
+      "nox",
+      "zup"
+    ],
+    "n_support": 20,
+    "n_query": 10
+  },
+  {
+    "task_id": "T10",
+    "classes": [
+      "bim",
+      "fep",
+      "mep"
+    ],
+    "n_support": 25,
+    "n_query": 10
+  },
+  {
+    "task_id": "T11",
+    "classes": [
+      "bim",
+      "nox"
+    ],
+    "n_support": 10,
+    "n_query": 10
+  },
+  {
+    "task_id": "T12",
+    "classes": [
+      "dax",
+      "wug"
+    ],
+    "n_support": 15,
+    "n_query": 10
+  },
+  {
+    "task_id": "T13",
+    "classes": [
+      "dax",
+      "tav"
+    ],
+    "n_support": 20,
+    "n_query": 10
+  },
+  {
+    "task_id": "T14",
+    "classes": [
+      "dax",
+      "lud",
+      "tav"
+    ],
+    "n_support": 25,
+    "n_query": 10
+  },
+  {
+    "task_id": "T15",
+    "classes": [
+      "fep",
+      "nox",
+      "zup"
+    ],
+    "n_support": 50,
+    "n_query": 10
+  },
+  {
+    "task_id": "T16",
+    "classes": [
+      "dax",
+      "mep",
+      "nox",
+      "zup"
+    ],
+    "n_support": 15,
+    "n_query": 10
+  },
+  {
+    "task_id": "T17",
+    "classes": [
+      "bim",
+      "kiv",
+      "tav"
+    ],
+    "n_support": 20,
+    "n_query": 10
+  },
+  {
+    "task_id": "T18",
+    "classes": [
+      "bim",
+      "nox"
+    ],
+    "n_support": 25,
+    "n_query": 10
+  },
+  {
+    "task_id": "T19",
+    "classes": [
+      "tav",
+      "zup"
+    ],
+    "n_support": 50,
+    "n_query": 10
+  },
+  {
+    "task_id": "T20",
+    "classes": [
+      "fep",
+      "lud"
+    ],
+    "n_support": 75,
+    "n_query": 10
+  },
+  {
+    "task_id": "T21",
+    "classes": [
+      "bim",
+      "fep",
+      "lud",
+      "tav"
+    ],
+    "n_support": 20,
+    "n_query": 10
+  },
+  {
+    "task_id": "T22",
+    "classes": [
+      "lud",
+      "mep",
+      "wug"
+    ],
+    "n_support": 25,
+    "n_query": 10
+  },
+  {
+    "task_id": "T23",
+    "classes": [
+      "lud",
+      "nox",
+      "tav",
+      "zup"
+    ],
+    "n_support": 50,
+    "n_query": 10
+  },
+  {
+    "task_id": "T24",
+    "classes": [
+      "nox",
+      "tav",
+      "zup"
+    ],
+    "n_support": 75,
+    "n_query": 10
+  },
+  {
+    "task_id": "T25",
+    "classes": [
+      "lud",
+      "mep",
+      "tav"
+    ],
+    "n_support": 100,
+    "n_query": 10
+  },
+  {
+    "task_id": "T26",
+    "classes": [
+      "fep",
+      "wug"
+    ],
+    "n_support": 25,
+    "n_query": 10
+  },
+  {
+    "task_id": "T27",
+    "classes": [
+      "dax",
+      "kiv"
+    ],
+    "n_support": 50,
+    "n_query": 10
+  },
+  {
+    "task_id": "T28",
+    "classes": [
+      "kiv",
+      "wug"
+    ],
+    "n_support": 75,
+    "n_query": 10
+  },
+  {
+    "task_id": "T29",
+    "classes": [
+      "fep",
+      "zup"
+    ],
+    "n_support": 100,
+    "n_query": 10
+  },
+  {
+    "task_id": "T30",
+    "classes": [
+      "bim",
+      "kiv",
+      "mep",
+      "wug"
+    ],
+    "n_support": 5,
+    "n_query": 10
+  },
+  {
+    "task_id": "T31",
+    "classes": [
+      "bim",
+      "tav"
+    ],
+    "n_support": 50,
+    "n_query": 10
+  },
+  {
+    "task_id": "T32",
+    "classes": [
+      "bim",
+      "dax",
+      "mep",
+      "nox",
+      "wug"
+    ],
+    "n_support": 75,
+    "n_query": 10
+  },
+  {
+    "task_id": "T33",
+    "classes": [
+      "bim",
+      "lud",
+      "mep",
+      "nox"
+    ],
+    "n_support": 100,
+    "n_query": 10
+  },
+  {
+    "task_id": "T34",
+    "classes": [
+      "lud",
+      "wug"
+    ],
+    "n_support": 3,
+    "n_query": 10
+  },
+  {
+    "task_id": "T35",
+    "classes": [
+      "dax",
+      "mep",
+      "tav",
+      "zup"
+    ],
+    "n_support": 5,
+    "n_query": 10
+  },
+  {
+    "task_id": "T36",
+    "classes": [
+      "bim",
+      "fep",
+      "kiv",
+      "lud"
+    ],
+    "n_support": 75,
+    "n_query": 10
+  },
+  {
+    "task_id": "T37",
+    "classes": [
+      "fep",
+      "lud",
+      "tav",
+      "zup"
+    ],
+    "n_support": 100,
+    "n_query": 10
+  },
+  {
+    "task_id": "T38",
+    "classes": [
+      "mep",
+      "tav",
+      "wug"
+    ],
+    "n_support": 3,
+    "n_query": 10
+  },
+  {
+    "task_id": "T39",
+    "classes": [
+      "bim",
+      "mep",
+      "nox"
+    ],
+    "n_support": 5,
+    "n_query": 10
+  },
+  {
+    "task_id": "T40",
+    "classes": [
+      "kiv",
+      "wug",
+      "zup"
+    ],
+    "n_support": 10,
+    "n_query": 10
+  },
+  {
+    "task_id": "T41",
+    "classes": [
+      "kiv",
+      "lud"
+    ],
+    "n_support": 100,
+    "n_query": 10
+  },
+  {
+    "task_id": "T42",
+    "classes": [
+      "mep",
+      "tav"
+    ],
+    "n_support": 3,
+    "n_query": 10
+  },
+  {
+    "task_id": "T43",
+    "classes": [
+      "dax",
+      "kiv",
+      "tav"
+    ],
+    "n_support": 5,
+    "n_query": 10
+  },
+  {
+    "task_id": "T44",
+    "classes": [
+      "bim",
+      "lud",
+      "tav"
+    ],
+    "n_support": 10,
+    "n_query": 10
+  },
+  {
+    "task_id": "T45",
+    "classes": [
+      "mep",
+      "nox",
+      "tav",
+      "wug"
+    ],
+    "n_support": 15,
+    "n_query": 10
+  },
+  {
+    "task_id": "T46",
+    "classes": [
+      "dax",
+      "tav"
+    ],
+    "n_support": 3,
+    "n_query": 10
+  },
+  {
+    "task_id": "T47",
+    "classes": [
+      "dax",
+      "fep",
+      "nox",
+      "zup"
+    ],
+    "n_support": 5,
+    "n_query": 10
+  },
+  {
+    "task_id": "T48",
+    "classes": [
+      "nox",
+      "tav"
+    ],
+    "n_support": 10,
+    "n_query": 10
+  },
+  {
+    "task_id": "T49",
+    "classes": [
+      "dax",
+      "fep",
+      "wug",
+      "zup"
+    ],
+    "n_support": 15,
+    "n_query": 10
+  },
+  {
+    "task_id": "T50",
+    "classes": [
+      "kiv",
+      "nox",
+      "zup"
+    ],
+    "n_support": 20,
+    "n_query": 10
+  }
+]

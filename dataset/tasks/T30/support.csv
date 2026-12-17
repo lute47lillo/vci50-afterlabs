@@ -1,0 +1,6 @@
+task_id,image,label
+T30,support/000.png,mep
+T30,support/001.png,kiv
+T30,support/002.png,bim
+T30,support/003.png,mep
+T30,support/004.png,wug

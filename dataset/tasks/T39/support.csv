@@ -1,0 +1,6 @@
+task_id,image,label
+T39,support/000.png,nox
+T39,support/001.png,bim
+T39,support/002.png,nox
+T39,support/003.png,bim
+T39,support/004.png,mep

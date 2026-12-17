@@ -1,0 +1,4 @@
+task_id,image,label
+T34,support/000.png,wug
+T34,support/001.png,lud
+T34,support/002.png,wug

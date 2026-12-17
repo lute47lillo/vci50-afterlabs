@@ -1,0 +1,6 @@
+task_id,image,label
+T02,support/000.png,fep
+T02,support/001.png,mep
+T02,support/002.png,lud
+T02,support/003.png,nox
+T02,support/004.png,dax

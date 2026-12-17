@@ -1,0 +1,11 @@
+task_id,image,label
+T40,support/000.png,kiv
+T40,support/001.png,wug
+T40,support/002.png,zup
+T40,support/003.png,kiv
+T40,support/004.png,zup
+T40,support/005.png,zup
+T40,support/006.png,wug
+T40,support/007.png,wug
+T40,support/008.png,wug
+T40,support/009.png,kiv

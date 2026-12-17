@@ -1,0 +1,16 @@
+task_id,image,label
+T16,support/000.png,zup
+T16,support/001.png,dax
+T16,support/002.png,zup
+T16,support/003.png,nox
+T16,support/004.png,dax
+T16,support/005.png,mep
+T16,support/006.png,mep
+T16,support/007.png,nox
+T16,support/008.png,mep
+T16,support/009.png,nox
+T16,support/010.png,mep
+T16,support/011.png,zup
+T16,support/012.png,zup
+T16,support/013.png,dax
+T16,support/014.png,nox

@@ -1,0 +1,2807 @@
+[
+  {
+    "task_id": "T32",
+    "image": "support/000.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 406311357,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        0,
+        3,
+        3,
+        3,
+        2,
+        0,
+        3
+      ],
+      "palette": [
+        "blue",
+        "purple",
+        "green",
+        "yellow"
+      ],
+      "shift": [
+        4,
+        0
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "960a13b228740c4062741f162df046a247e6611a9a75ce6cd5b73fa4d5e55bc9",
+    "content_sha256": "d3537223da8b177fb1889a6331f2a0509996451fb76bace8439456282081ab9a"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/001.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 1297294326,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "palette": [
+        "purple",
+        "yellow",
+        "red",
+        "blue"
+      ],
+      "shift": [
+        6,
+        -2
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "5b454e824eb54251263439d6806a53459829aea36e4ba7a12c439555d7582620",
+    "content_sha256": "06225f9aa0a732d353f5fa9eba71108607460394e049af689404c4f17af8eb2c"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/002.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 3481808563,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "palette": [
+        "green",
+        "yellow",
+        "blue",
+        "purple"
+      ],
+      "shift": [
+        -6,
+        -3
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "ab77c043aeadcedf5e6f4a4f65b930ab524b3361e426a8b0005b1c0b52e3f9ce",
+    "content_sha256": "eae20f7cacd9ad18a2ca342ea84072a7f1546f75dcf3226387497ed02335d77d"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/003.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 2615793672,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        0,
+        2,
+        3,
+        0,
+        2,
+        3,
+        0,
+        2
+      ],
+      "palette": [
+        "red",
+        "yellow",
+        "green",
+        "blue"
+      ],
+      "shift": [
+        -6,
+        2
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "b77434ae338ec76f3af6c317d3e7544763ff6f56f53f8458ac5670f2eef921f7",
+    "content_sha256": "e93bc9aba1f015e7258eb0b5ffaf518f4ead7bbc707e9aecdccfd652fef83d14"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/004.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 3316624518,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "palette": [
+        "blue",
+        "red",
+        "yellow",
+        "green"
+      ],
+      "shift": [
+        3,
+        1
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "f12599701c6e566ccf475ec3720222c916920915e7bc8f9250b223df77e1e375",
+    "content_sha256": "29a4d9492456474f1ef4af1963eebb9d4f29045422421911c7298f59421bb8b7"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/005.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 2046751576,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      "palette": [
+        "purple",
+        "red",
+        "yellow",
+        "green"
+      ],
+      "shift": [
+        -3,
+        -5
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "7c3248bbdd518cc72b0e12b2941ad6ff4e8b22ff61ed9ab1b1b9c848a3197df2",
+    "content_sha256": "2c4345234132da2fe82474195b0b2a42f3a4add7b05ab808ad97a990f3b64cd1"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/006.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 1839464198,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3
+      ],
+      "palette": [
+        "purple",
+        "red",
+        "green",
+        "blue"
+      ],
+      "shift": [
+        6,
+        -3
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "07e0c2eb31d7cfb8d11247aef9ba85c4d73a3cea68276836a3427e6a4e8ca6c6",
+    "content_sha256": "3f95b7aae3206abedfe497e10dbfab262aa597bc4eb3a32784bcbedb450ff92e"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/007.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 1847153952,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "palette": [
+        "green",
+        "purple",
+        "red",
+        "yellow"
+      ],
+      "shift": [
+        0,
+        -1
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "062931a8f0c1693611d793ff86b24e9c83a99edf9f9f08e5c1100e14bb2ac285",
+    "content_sha256": "5746c85f2f35df292917ff5fc266d2a8af7c647e2101ef3f828183dc700ae99d"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/008.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 2806552099,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        0,
+        3,
+        0,
+        0,
+        3,
+        0,
+        3
+      ],
+      "palette": [
+        "purple",
+        "yellow",
+        "blue",
+        "green"
+      ],
+      "shift": [
+        2,
+        1
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "2778af36e404c33383f69a4ad6efa11c21d0c83de19598074f6b5317c86a9d20",
+    "content_sha256": "eacda395cb4692ee53870cc5890a03defbbe7993aa22450b83a1751903d93a5e"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/009.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 3128447564,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        0,
+        2,
+        1,
+        3,
+        0,
+        2,
+        1
+      ],
+      "palette": [
+        "purple",
+        "yellow",
+        "red",
+        "blue"
+      ],
+      "shift": [
+        -4,
+        4
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "0a397bdd02109202ed30e91b4db014c6e2f54b18966d10b4cdfebd9d7d4726ac",
+    "content_sha256": "f626eae70f7957810ba46033c7a5b714dbd4342ce668101c5b41cd771bb0a9ca"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/010.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 127650464,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "palette": [
+        "green",
+        "yellow",
+        "purple",
+        "blue"
+      ],
+      "shift": [
+        -5,
+        -1
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "8af7ef7a93cdea81f8435a41b411a70e7a90c348e225ac29452f62934532259d",
+    "content_sha256": "7edd25ea4c90a67989534f1e3b05a2c3f7635f6ce1964fc7a52fd009afbd956b"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/011.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 4269645916,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "palette": [
+        "yellow",
+        "purple",
+        "red",
+        "green"
+      ],
+      "shift": [
+        5,
+        2
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "aa588a94c9e5c6087248f3366c7077c008c19826d45aba2d2bb8f60f9d5b04a3",
+    "content_sha256": "b30603d1f8748b2cc2a1fa6d95d8fb908a3af1e2bef0c9f1219f0f3ade1a165b"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/012.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 2216391891,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        1,
+        3,
+        2,
+        2,
+        3,
+        1,
+        3
+      ],
+      "palette": [
+        "red",
+        "blue",
+        "green",
+        "yellow"
+      ],
+      "shift": [
+        0,
+        4
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "1255bada5fed74907c81fbb4a3c5e1d941bbdccab384e9543608dfeaabe2d865",
+    "content_sha256": "5eda7c9b985d549d175528ff44418554573e965cad327e907f34c1aa41d590a9"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/013.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 1397931869,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "palette": [
+        "green",
+        "purple",
+        "red",
+        "blue"
+      ],
+      "shift": [
+        6,
+        -6
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "c6850c0a17af74a31581fc79d4ef65a4e964cef16db89336d12738886f860bbc",
+    "content_sha256": "7365d1ef3935d7f53306249140b931490b2266e2a431b193618827b77ac2c82b"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/014.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 1195457656,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3
+      ],
+      "palette": [
+        "purple",
+        "yellow",
+        "green",
+        "blue"
+      ],
+      "shift": [
+        -6,
+        5
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "5ca4b1f459a53ca8e9e7aee7c26bf8931de82f86eb0de784838122890617092e",
+    "content_sha256": "59ea5d2c390bf973cf8399f3a5a6f2fd45dd416ab8bd641f49d73195c861802b"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/015.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 925872545,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "palette": [
+        "blue",
+        "purple",
+        "green",
+        "yellow"
+      ],
+      "shift": [
+        -4,
+        4
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "74ffff020f7aa015f19982f87c08a058250cbc65cb3aad9750d7bc38c2b396b6",
+    "content_sha256": "a13f8fd5f4b8984767ab41692aaf50b2b7a050dd9496aec5f7fc3a52264b197a"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/016.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 3987995344,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        1,
+        2
+      ],
+      "palette": [
+        "green",
+        "blue",
+        "purple",
+        "red"
+      ],
+      "shift": [
+        5,
+        4
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "2684f67e6c173be0e393bb58e9dadecd07d661f03f51f5619855df296ef5de95",
+    "content_sha256": "ce11b9064ef7aba602836a0c0021284e3dd132e08b25a09b59de5c10a58c9937"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/017.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 3503066836,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        0,
+        2,
+        1,
+        3,
+        0,
+        2,
+        1,
+        3
+      ],
+      "palette": [
+        "green",
+        "blue",
+        "purple",
+        "red"
+      ],
+      "shift": [
+        4,
+        -4
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "28872dc7cc982f07e000b677009fdd1871205339c88f4ccef2f749267e8299f1",
+    "content_sha256": "0d9bab36fa64ff6f8f7e8538c45b22043b11e9d705ba2f45a45441c8b7edc063"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/018.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 2962080834,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "palette": [
+        "blue",
+        "yellow",
+        "purple",
+        "green"
+      ],
+      "shift": [
+        2,
+        -6
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "d7f3c0efc56fadc275898ceb5fa7f04fc279313e1fcaf84a8b016291e40072d2",
+    "content_sha256": "ba28bac0e2ba6ab53367f8f66aecd21fec19b30e1459fdd232d9d7d90d2a14ee"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/019.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 582384737,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "palette": [
+        "yellow",
+        "blue",
+        "purple",
+        "red"
+      ],
+      "shift": [
+        -2,
+        -3
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "f672623d8c4dc6d9815de050a82a291474e999a12f31d96a0d9cbc776fd28931",
+    "content_sha256": "840aa31dae980fe047494ad8285868ab44fd0e221b85802cb620fbab1952a2e1"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/020.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 2055089185,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        0,
+        1,
+        3,
+        0,
+        0,
+        3,
+        1,
+        0
+      ],
+      "palette": [
+        "red",
+        "blue",
+        "yellow",
+        "green"
+      ],
+      "shift": [
+        -4,
+        6
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "56b7cec13f68d9ef5b990fddd03cd4b0dfa8ed1954374db7b79878b8f07263d5",
+    "content_sha256": "77d2cb249658b3d1ffe1a307d4d47d591b96944cbd35714d6b7a6079df06edc6"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/021.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 2038252490,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ],
+      "palette": [
+        "green",
+        "red",
+        "yellow",
+        "blue"
+      ],
+      "shift": [
+        -5,
+        -5
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "097d78b9d63a2818759ee3066b1b5fbb7f589c796e2978f04fade88b93430091",
+    "content_sha256": "36af3d506cb81193d0f3cb51ea8737b8e1c9cc42cb10872d4f8986d59d87279b"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/022.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 2671486085,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "palette": [
+        "blue",
+        "green",
+        "purple",
+        "yellow"
+      ],
+      "shift": [
+        -6,
+        -6
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "7c04be26df39495e1f00984f6fb98ef34c2dc6e9cfa9e2989d30cc5ed6682485",
+    "content_sha256": "19e7e73b844daa2264fd1e195b401a4ee74d47c96548bf85b8aecd3fa55c74c7"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/023.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 2889760384,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "palette": [
+        "yellow",
+        "purple",
+        "red",
+        "blue"
+      ],
+      "shift": [
+        5,
+        0
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "5c9d45627b7853a3fc55872cfa842764f0b6416fce9c657e6aab87345d45af95",
+    "content_sha256": "255582f119b7591a9add55571a737e3839406c53be85522bef8217e91e387687"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/024.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 4220376912,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        0,
+        2,
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "palette": [
+        "blue",
+        "purple",
+        "red",
+        "yellow"
+      ],
+      "shift": [
+        1,
+        -5
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "16a4271d37ecdc75285dde387440a4db06badface7cd0227da3a036ae8288c07",
+    "content_sha256": "72ca902f55d70a089c5360c8f0e766b6d8723bcf1bf0bc45f47a0d3b9bf5629e"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/025.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 3249112466,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        1,
+        2
+      ],
+      "palette": [
+        "blue",
+        "purple",
+        "red",
+        "green"
+      ],
+      "shift": [
+        4,
+        -2
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "70653f908dc528325f8a50e2da9ca3dcdf2d9864d34a4f88b04e8dbad79a38e9",
+    "content_sha256": "96541410bf9d64e2a9af8f3a6f0539f20c35e62b2cf85eed3cf10c67d0710891"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/026.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 316887349,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "palette": [
+        "yellow",
+        "green",
+        "red",
+        "purple"
+      ],
+      "shift": [
+        3,
+        6
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "c834f8f878e8dce77384de1e85e4f51dc9dd8170f992c3cc76b68bfe93a7e064",
+    "content_sha256": "759ec2e95ab2d7d8923f092d958b4ee18c14ff2a87fdfdc4ea3343720298501d"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/027.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 2273532958,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        3,
+        0,
+        0,
+        3,
+        3,
+        0,
+        0
+      ],
+      "palette": [
+        "red",
+        "blue",
+        "purple",
+        "yellow"
+      ],
+      "shift": [
+        -1,
+        -6
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "3039855502e65e770bd01712767ec5dfa2af065bd3005dbe1ad479deb7d427ed",
+    "content_sha256": "193eb062aed3340037b6eb65146c73cc66d2badba2262f501e70d004e4f2a483"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/028.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 2982169850,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "palette": [
+        "blue",
+        "yellow",
+        "green",
+        "purple"
+      ],
+      "shift": [
+        2,
+        0
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "a42515f940b80e02dffbd245c82c798d087f0704d18792ebadcc9383f837cdf4",
+    "content_sha256": "d68ca0fab0b53d4ac63039402d368ac1a6482b311dbec118fe84f580c538599f"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/029.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 428434986,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "palette": [
+        "blue",
+        "green",
+        "purple",
+        "red"
+      ],
+      "shift": [
+        3,
+        -4
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "14e41bb367a12923aa70dbfaf0554dc1b2b537509ae921e22a0f58230c46179a",
+    "content_sha256": "27327ce38f9c9ad4bd1d775abd3c46c894bf1ff797afc60f596eb49f29d1526f"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/030.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 2165635005,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3
+      ],
+      "palette": [
+        "green",
+        "blue",
+        "red",
+        "yellow"
+      ],
+      "shift": [
+        4,
+        6
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "eff083b93cdb033e4363aa1fd55c097860faff39194eba733d49c9c17d88eb76",
+    "content_sha256": "bdb2c9d1598d5529b359d272c14137ed15111d50b0fd61fec52e953cac765e5c"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/031.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 2707549615,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        3,
+        1,
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "palette": [
+        "red",
+        "green",
+        "yellow",
+        "blue"
+      ],
+      "shift": [
+        -1,
+        6
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "abde4116b2b7087ae277e76e304a4e6f4c1a9b8c344cd928888b93f1daa6e8ee",
+    "content_sha256": "a13d8e4e17f0868ef70bb18e9801f421740f6f72cfe3d102a22f53ea5eff3972"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/032.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 1722207465,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "palette": [
+        "red",
+        "green",
+        "yellow",
+        "purple"
+      ],
+      "shift": [
+        -2,
+        -6
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "a2dd59830cba7e8ea2224c87a7d50b224929807c9f313c9fac4107e57dca59cd",
+    "content_sha256": "b8600ee539eb56036b9a2fdd4a345ed294aff777484e8ceb07823c017b8fbf9d"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/033.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 4064931546,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "palette": [
+        "red",
+        "purple",
+        "green",
+        "blue"
+      ],
+      "shift": [
+        -6,
+        5
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "9a92f2fb3e45877ae946f71dbea71f64061e7192a8d72565a57f6775507a57ef",
+    "content_sha256": "76f420828a7ceedc583bbd386412e8a24ebf64d57b1e6fccb5ff94c37feb75dc"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/034.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 1320424350,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        0
+      ],
+      "palette": [
+        "green",
+        "red",
+        "purple",
+        "yellow"
+      ],
+      "shift": [
+        -3,
+        -3
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "2dc526d9ba6964495e181b5571ae92a83ffac57dc1c77562dde63ee328267144",
+    "content_sha256": "18b3df247ca00add7c2acb9d11c1e2b2d0d8361b8cfe6e871a17cf52920062db"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/035.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 2157057217,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        1,
+        0,
+        3,
+        3,
+        0,
+        1,
+        2
+      ],
+      "palette": [
+        "yellow",
+        "green",
+        "purple",
+        "blue"
+      ],
+      "shift": [
+        -5,
+        3
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "10c06e0b27f82247bac277ed3c7319fee6eee274df31c250e26640a3a5835994",
+    "content_sha256": "c190841c6d92261a7888a62ebd7cbd69ac9add980a688b05568dba806cfef4ce"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/036.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 1771087327,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        2,
+        3,
+        1,
+        2,
+        3,
+        3,
+        1
+      ],
+      "palette": [
+        "red",
+        "green",
+        "blue",
+        "yellow"
+      ],
+      "shift": [
+        -3,
+        2
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "e594c994d918645ecb762890b29c91b9ff31abb3f293304195292ec8ae31e55f",
+    "content_sha256": "d8beaa19a8c91cc3947f878639f247dc368c9e4570b87bfd695b614334a554dd"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/037.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 444906626,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        0,
+        3,
+        1,
+        0,
+        3,
+        1,
+        0
+      ],
+      "palette": [
+        "blue",
+        "green",
+        "purple",
+        "yellow"
+      ],
+      "shift": [
+        1,
+        -2
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "ab591a9269255dbd240f6f1b5210ec52f5f134f630b487a3eb5e355a761525ae",
+    "content_sha256": "0d11e9e117b106607ba9ace44ef30b60a9d3812f944a3c5c1c2373864f791822"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/038.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 713524903,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "palette": [
+        "green",
+        "red",
+        "purple",
+        "yellow"
+      ],
+      "shift": [
+        -1,
+        -6
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "e4d0b07a367b99a44c099b465ed4a46b332250600df79b3eb84ea0454bb8b3b6",
+    "content_sha256": "fd9ef40b1e3546ef6cf65c48eef7b0c50a9355d5df1f87542fa054f87ba7033a"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/039.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 3438666608,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0
+      ],
+      "palette": [
+        "green",
+        "purple",
+        "red",
+        "yellow"
+      ],
+      "shift": [
+        -3,
+        5
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "ef4211f5d9a1283cb35d976d72118f63615e29ab4bfd47580ccd0f9cbb0300bd",
+    "content_sha256": "d4518aae24c65537d32fd99569768b7bc43fa6a9b1b663009c00b37fbb0973a0"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/040.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 2808161549,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "palette": [
+        "purple",
+        "yellow",
+        "green",
+        "red"
+      ],
+      "shift": [
+        0,
+        -3
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "2b5589eab3b5ab4585459e9c5cb2f394e5a11d24f828ba8f53e56601abd4f531",
+    "content_sha256": "d914b6272d849602a0905b3b825c8f701b53a702faa275dba5bb72087bf8199f"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/041.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 3597295701,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "palette": [
+        "yellow",
+        "purple",
+        "blue",
+        "red"
+      ],
+      "shift": [
+        -4,
+        -4
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "df3b7ab4ce2fc993d866c245a478b7e98bbaa456d2d4d6d83aef3e49f2528884",
+    "content_sha256": "2d82ad8339e390fe75df1c82fb7c74e6cc1b5a1d69da40e9ceec788807fb799c"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/042.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 3250618051,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "palette": [
+        "purple",
+        "red",
+        "blue",
+        "green"
+      ],
+      "shift": [
+        3,
+        3
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "4aef114b8a8bf20d312a7c4d990cdc5410f3f01b756264c2337eded882f160f0",
+    "content_sha256": "32606c786612ca4441fabf116edd45f80189f3b9ebef96bb135edbadb07273cb"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/043.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 615833836,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      "palette": [
+        "yellow",
+        "green",
+        "red",
+        "blue"
+      ],
+      "shift": [
+        2,
+        -5
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "e5729bbc1fa68000c564666e96f4e965ef490ae4fa63ab5d2ce78084557ba8c3",
+    "content_sha256": "5e8a9971c5b683699ae02f1f71afa1a4fc95273411cb6cfdb183d81f47efe8d1"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/044.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 2417399932,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        2,
+        0,
+        3,
+        3,
+        0,
+        2,
+        3
+      ],
+      "palette": [
+        "yellow",
+        "red",
+        "purple",
+        "green"
+      ],
+      "shift": [
+        -3,
+        3
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "b6a73e916e1ed882020fe8e1d722b951d9876ab57652f1a37ede49b1b3050bb8",
+    "content_sha256": "48c1a8ef11c7888c3d317714965d36d45b3758c4cd99db7e5ddc6c277d802a4f"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/045.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 252966533,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "palette": [
+        "green",
+        "purple",
+        "red",
+        "blue"
+      ],
+      "shift": [
+        4,
+        0
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "f25e7bf0b115e01bb4b3f4923dbf0f9c74806ae13870a3a0f714ead6b8b49a52",
+    "content_sha256": "44d9965dbd1a34d19aa406457fd70f13b76e79bb443d06c7472416a7ca2c603f"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/046.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 2104284167,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        1,
+        0,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "palette": [
+        "yellow",
+        "blue",
+        "red",
+        "green"
+      ],
+      "shift": [
+        -2,
+        -1
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "e8e1762a15b3f529228f7ad5cb1ca0edea04576f89c58b73c32c0192da397f4c",
+    "content_sha256": "edee26137c4583e59420df128d9d222aeb41ed98f297abe4e4b687eb1cc85482"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/047.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 915250764,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        1,
+        3,
+        3,
+        1,
+        1,
+        3,
+        3
+      ],
+      "palette": [
+        "yellow",
+        "red",
+        "green",
+        "blue"
+      ],
+      "shift": [
+        -1,
+        -3
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "add4e17430586f436f66dd72eef1ee24ac905bcddd27d17edf44c14b44b844ae",
+    "content_sha256": "69cfd3073e72f0901fac79f0098fef966ab6a640df2e21ed8a76fb8975a581a4"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/048.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 1419421091,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3
+      ],
+      "palette": [
+        "green",
+        "purple",
+        "red",
+        "blue"
+      ],
+      "shift": [
+        1,
+        -2
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "784dd8a9c47178a85d486fdf1db79bc57c72c00dc27f8dad9189ae3892d60047",
+    "content_sha256": "d0abdca53b8d0df030c3118fe3df79937e7a3abcd64199845dd63019bbd7b13a"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/049.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 2514224663,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "palette": [
+        "blue",
+        "red",
+        "green",
+        "purple"
+      ],
+      "shift": [
+        0,
+        3
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "f63f7e3d59c00e21562005865a33cca65f69961d517376ebf52c316bd9711424",
+    "content_sha256": "2b8e77ac1e72fe6fcb75a312f799a6dc25c232ea58f07a2906d1ee4d84c98378"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/050.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 382631764,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "palette": [
+        "purple",
+        "green",
+        "yellow",
+        "blue"
+      ],
+      "shift": [
+        -3,
+        4
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "6b307c9fa7357e57bf77a619d603ce9e5b1ba67ec9895de5550db30bf5b16d95",
+    "content_sha256": "2e575311e9f9bd09ded268bec1f1c7e5e2fdfe82658735e2afe508b791d40517"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/051.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 717365884,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3
+      ],
+      "palette": [
+        "yellow",
+        "green",
+        "purple",
+        "red"
+      ],
+      "shift": [
+        5,
+        1
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "13ade11be92ec7a633ea42ae4e3e126284502bbeb35f789fc22c2f62132161c1",
+    "content_sha256": "8061bb379097031915ec16dfcb2be93f3df524dca3140e3a0cde79a3a2af2655"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/052.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 4145874641,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        1
+      ],
+      "palette": [
+        "green",
+        "blue",
+        "red",
+        "yellow"
+      ],
+      "shift": [
+        -3,
+        -6
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "f564b86de395c9b3ee4d09c23428b244a6232b8dc87c6da3b83951fe1cef01a0",
+    "content_sha256": "52a9e06ce03b2d86e94fa9daa56cfc7d60accfea8f8380b31b7dee946c48bf07"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/053.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 1471270123,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        0
+      ],
+      "palette": [
+        "red",
+        "purple",
+        "green",
+        "blue"
+      ],
+      "shift": [
+        0,
+        6
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "e1f82a021dbdf7cfbbbfb0696a7ded6cca822199a61eb30826d3718759e92dc3",
+    "content_sha256": "5b3ea46dcd91f0b06018b620e49933c03362d58f4bd547e3348d4f140f505849"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/054.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 230948168,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        0,
+        2,
+        3,
+        0,
+        2,
+        3,
+        0
+      ],
+      "palette": [
+        "blue",
+        "yellow",
+        "red",
+        "green"
+      ],
+      "shift": [
+        -4,
+        5
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "328c4660c62ac816ed2eae9b446dff84274b77d2ce2c3eb0ee2e42043b94149f",
+    "content_sha256": "85d9a11d6b25e5fc0b2c4606bc0745ffa2a75d9bfbfba39ef1002095296fd5d5"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/055.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 3968920224,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        3,
+        1,
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "palette": [
+        "red",
+        "blue",
+        "purple",
+        "green"
+      ],
+      "shift": [
+        3,
+        -3
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "a9a82b8233403df27c3ce7d25ebe17e3b0550e2f26654bd0f4b71c66752924e7",
+    "content_sha256": "e72c37b7a7838d8a46bc3365ea30dcd0800d9ff2d07acb0593e23498dd427fed"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/056.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 2407554316,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "palette": [
+        "purple",
+        "red",
+        "green",
+        "blue"
+      ],
+      "shift": [
+        0,
+        -5
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "a654407c78fb5d697966ce420fdc3b933f0091f59f325c89eb37d209a7ecbf47",
+    "content_sha256": "0e96580710837ecd3d4263af283ba58c2e6f3d2ea55f9ecc4f56e49b1a986ab4"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/057.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 42071544,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0
+      ],
+      "palette": [
+        "purple",
+        "yellow",
+        "red",
+        "blue"
+      ],
+      "shift": [
+        -1,
+        -1
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "d0244ee0af0f84d9c4ff365889c9ffa64c11be08e3822c292cdc6f3acbd198ae",
+    "content_sha256": "f96117ac74a8db21133f35592ff3295c2ac24ee1d6e3e84bf36a9389f1873a50"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/058.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 2582477820,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        2
+      ],
+      "palette": [
+        "red",
+        "purple",
+        "green",
+        "blue"
+      ],
+      "shift": [
+        2,
+        2
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "5888680d944fb701dad6e04bbfcecfd5930328c6800af835c56a241e40f50ce7",
+    "content_sha256": "c5c4e87c6899e15fd59a95c7652468ca3c11d12ab4610c3c10ec7ab25847ef3b"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/059.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 454211303,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "palette": [
+        "purple",
+        "green",
+        "blue",
+        "red"
+      ],
+      "shift": [
+        2,
+        -5
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "4e6bd9ebbeec1a75101cd032993734ce2022d9413e47e5dff91599018d518c73",
+    "content_sha256": "5c56ba4030a522cc970ea7a5e3c6b7574e1779351c5d74763df9faf45ec7d0bc"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/060.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 2799636760,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "palette": [
+        "red",
+        "green",
+        "blue",
+        "yellow"
+      ],
+      "shift": [
+        6,
+        5
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "3cac703aeb65201561223bcadb23497bf76ca7e840bea96ee55d69cd8da0d664",
+    "content_sha256": "cc142a0720ce584cb8930303d04153bb9ff08aef27e9575984aa9c9fe1c42299"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/061.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 618631559,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "palette": [
+        "blue",
+        "yellow",
+        "green",
+        "purple"
+      ],
+      "shift": [
+        4,
+        -4
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "2bddb8cd98a4446b09045f0261d8b0449bc3c76d448792a3180341eddd374ed1",
+    "content_sha256": "abdd85671ad0adb127375c7bc42ea31feec6c30787aae0466572846b1fa6a503"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/062.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 1236954804,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2
+      ],
+      "palette": [
+        "green",
+        "yellow",
+        "blue",
+        "red"
+      ],
+      "shift": [
+        -2,
+        -5
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "73a837dae56f48dd624b15131e2d0c1074bc86a313c8d3937cdd374d7fdfd23e",
+    "content_sha256": "5dc2baec38377324f5ce5a26757932f22c096bf2f52e5d4f110fa5c2ab498f4f"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/063.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 2711394099,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        1,
+        2
+      ],
+      "palette": [
+        "red",
+        "yellow",
+        "purple",
+        "blue"
+      ],
+      "shift": [
+        -1,
+        3
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "f2f65f0e394e4544e4d50de902bc0376e64c534d6f997804db6ca03957b47321",
+    "content_sha256": "f761d564b45119193aa0aece17c1d2135d011af59cd98360514be31a41172b44"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/064.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 4235499562,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        0,
+        1,
+        3,
+        0,
+        1,
+        3,
+        0
+      ],
+      "palette": [
+        "red",
+        "blue",
+        "yellow",
+        "purple"
+      ],
+      "shift": [
+        2,
+        -2
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "6a265a1b15ffc1247e6afbfa6d538bca9583a773b7249d6abbec84abab1dc895",
+    "content_sha256": "3ba8b8faa08bff2d2bd2dbfd598e621a96492668dee7fa3924918205f2b7ad7d"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/065.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 3905446901,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        3,
+        3,
+        0,
+        0,
+        3,
+        3,
+        2
+      ],
+      "palette": [
+        "purple",
+        "green",
+        "red",
+        "blue"
+      ],
+      "shift": [
+        -1,
+        0
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "9c615ffec316764657876d5ceed9d3a009b7d2304f13af36ec3f491b0c4bd5e1",
+    "content_sha256": "365bc90927089a83fa104340513b676f01fb438b0a1b36d19eb8d672a7ab9d2c"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/066.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 2940558508,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3
+      ],
+      "palette": [
+        "blue",
+        "green",
+        "purple",
+        "red"
+      ],
+      "shift": [
+        -5,
+        -6
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "d7544cd6007d6144243129cffc4d3d224ef070c63e891db62d2e5db701a223b6",
+    "content_sha256": "8bfd5746ee664ff44e3e36fda7161beab99c1f27339628f0cf3100adda5459b7"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/067.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 2892937090,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        3,
+        1,
+        0,
+        2,
+        3,
+        1,
+        0
+      ],
+      "palette": [
+        "red",
+        "blue",
+        "green",
+        "purple"
+      ],
+      "shift": [
+        6,
+        4
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "5229be305e68a7ed74066115b23feef32579f307a2cfadefd0421ed03dc8da83",
+    "content_sha256": "69456ed13048dc0fd3b57a3b68db8e3d16b7df098e4697bd2b796f03ee2aa1d9"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/068.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 757079743,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        0,
+        2,
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "palette": [
+        "green",
+        "purple",
+        "blue",
+        "red"
+      ],
+      "shift": [
+        6,
+        0
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "84802eec860830f9c5c329eaeb4f291eb8d45100252d2ecb44550a8fa2837307",
+    "content_sha256": "c4496f8835b7a9fc2a1145351e8325f5015a0014c65077ef44ab7415c3384edd"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/069.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 402774525,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "palette": [
+        "blue",
+        "red",
+        "purple",
+        "yellow"
+      ],
+      "shift": [
+        -3,
+        -5
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "d6e64d0f2be8b1b0fd5487addc19d859063acd5c9f1b9e27890abaa80357b9fd",
+    "content_sha256": "cf6999ee68333349c9154ca0e9afba38bdbb607b247e7254f5b3cb57386ba369"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/070.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 2979251383,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        0,
+        3,
+        1,
+        0,
+        3,
+        1,
+        0,
+        3
+      ],
+      "palette": [
+        "purple",
+        "blue",
+        "green",
+        "yellow"
+      ],
+      "shift": [
+        -2,
+        -1
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "7a076643eff8ec49564300da051e2bcf797b0bf72dec09ab0bdcfd67efcb5f6b",
+    "content_sha256": "e03f6018904dfe9454e2440b52ab8e54fa461c90ea35565aa45daa1c7b284901"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/071.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 1677481449,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        3,
+        1,
+        3,
+        1,
+        3,
+        1,
+        3
+      ],
+      "palette": [
+        "purple",
+        "yellow",
+        "green",
+        "blue"
+      ],
+      "shift": [
+        3,
+        -1
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "e7cef0b434bc6b68a5c87be9204f906c30b4abe39b4cb0b780e60d8e3ae8706e",
+    "content_sha256": "90add3acc1225ece4f5b9eea7f81d5062247d3299e417d9d7b2f432e3bef328e"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/072.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 783804193,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "palette": [
+        "purple",
+        "yellow",
+        "red",
+        "green"
+      ],
+      "shift": [
+        2,
+        3
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "33b1f83ccc8909d789f3057aed9782cf0cec2bd7642a92e20d06968c1657f8d1",
+    "content_sha256": "58a74c4546ab1055d381ec4afcb5e008e1336cc30b377991dbfc62615f33cbea"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/073.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 902009474,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0
+      ],
+      "palette": [
+        "green",
+        "red",
+        "blue",
+        "purple"
+      ],
+      "shift": [
+        -1,
+        0
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "a9ca6da23c23e602ae1419efdfcbf9b7265aa82683d4c41243ebaae53547b060",
+    "content_sha256": "11a5e9dfc5bcf9a0f8eb9e9f8784f493f18eb5fd82c354be5f11da1f799cb0ff"
+  },
+  {
+    "task_id": "T32",
+    "image": "support/074.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 480987724,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        2,
+        0,
+        1,
+        3,
+        2,
+        0,
+        1
+      ],
+      "palette": [
+        "green",
+        "blue",
+        "red",
+        "yellow"
+      ],
+      "shift": [
+        -2,
+        1
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "1cbc6f8056b1db5ef46d511591f0255d4ea6573fa3d0506e4afa4c258ab604d3",
+    "content_sha256": "921673baa83f15a0571c6b4faf70cc057569ff98101448a078f4a9da4740fd60"
+  },
+  {
+    "task_id": "T32",
+    "image": "query/000.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 4201626186,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "palette": [
+        "blue",
+        "purple",
+        "yellow",
+        "green"
+      ],
+      "shift": [
+        6,
+        -3
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "9f5c5bfa7ef5f06885f81f5602ec37ad3022e703754837215c90b6f822e4d936",
+    "content_sha256": "fb0e17e5b57e7e0c221fea4af915643bf2ef4e0ee132474bfd0772b430906c62"
+  },
+  {
+    "task_id": "T32",
+    "image": "query/001.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 1072119153,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        0,
+        2,
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "palette": [
+        "red",
+        "green",
+        "blue",
+        "purple"
+      ],
+      "shift": [
+        -5,
+        1
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "ac9f92b692874f57920bb0ae1ee3c43cf03c272d213668474e8b34d4a5f19128",
+    "content_sha256": "3e64fb070c10944d4ff9bab7968b8ab94bf7fc29eb59a986c20de52f8f271a1e"
+  },
+  {
+    "task_id": "T32",
+    "image": "query/002.png",
+    "label": "bim",
+    "class_index": 0,
+    "render_seed": 2094624300,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "palette": [
+        "blue",
+        "green",
+        "purple",
+        "red"
+      ],
+      "shift": [
+        -5,
+        -4
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "18da37776a24f0660bf40f34d6559ce0255376d6d287ad5816cf761cd1e48508",
+    "content_sha256": "1801d5b34fadbc51dbfdcc85d94e514e36a8465a5eb7c3cd7868fef72dd85055"
+  },
+  {
+    "task_id": "T32",
+    "image": "query/003.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 444972737,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        0,
+        2,
+        3,
+        0,
+        2,
+        3,
+        0,
+        2
+      ],
+      "palette": [
+        "yellow",
+        "blue",
+        "green",
+        "purple"
+      ],
+      "shift": [
+        1,
+        -3
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "692c1f921a3e02c50869df17e0af16e45f10a0e1c41a4e419143bbcf01a4ba75",
+    "content_sha256": "6157357ffd83561d030c83a9ff99b47c8f8ce6f0836af0c7d2b76271a02d7133"
+  },
+  {
+    "task_id": "T32",
+    "image": "query/004.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 1615904793,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "palette": [
+        "yellow",
+        "purple",
+        "green",
+        "red"
+      ],
+      "shift": [
+        1,
+        4
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "e34f13e8244fac30c48d3dfb32ea8c2d3255263d05b16007e42fe6bf7d9cb7ae",
+    "content_sha256": "dcb2f55c9c7e1b1a6ed0a4c8ff9bfec67b3a54d916e1245ac689325c7730ca3e"
+  },
+  {
+    "task_id": "T32",
+    "image": "query/005.png",
+    "label": "dax",
+    "class_index": 1,
+    "render_seed": 1830507651,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        0,
+        2,
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "palette": [
+        "yellow",
+        "red",
+        "blue",
+        "green"
+      ],
+      "shift": [
+        -4,
+        -6
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "24514b49b21a24c94d6199df3fb8752225dbae9b556892451d33c8e63472b4e6",
+    "content_sha256": "08b371a813692b40bcf0da90dc8a12f0a9f5b7b908b5ca6a94ba796238ea12c6"
+  },
+  {
+    "task_id": "T32",
+    "image": "query/006.png",
+    "label": "wug",
+    "class_index": 2,
+    "render_seed": 4130651116,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        1,
+        0,
+        3,
+        1,
+        0,
+        3,
+        1
+      ],
+      "palette": [
+        "blue",
+        "green",
+        "purple",
+        "red"
+      ],
+      "shift": [
+        1,
+        5
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "4c354546cc539a43b2d58f2faf0f6c1daffa4b4a15e10ea83eda615a1189ad61",
+    "content_sha256": "f15af03aabfcf89e95df19f402156c7c76a495c1f0ec21b5f5be2d7425f1a877"
+  },
+  {
+    "task_id": "T32",
+    "image": "query/007.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 2118669202,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "palette": [
+        "red",
+        "purple",
+        "green",
+        "blue"
+      ],
+      "shift": [
+        2,
+        -6
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "bc61fc69befeb5ef7e4ed0bb0314885f4b61578c111b9d4f7be9db0c4da19458",
+    "content_sha256": "5d852c4abc303a755d932c8b7fda9ed02f7961f0daa27e23bcff240d0ba5af3f"
+  },
+  {
+    "task_id": "T32",
+    "image": "query/008.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 3186374885,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        1,
+        3,
+        2,
+        1,
+        3,
+        3,
+        1
+      ],
+      "palette": [
+        "green",
+        "red",
+        "purple",
+        "blue"
+      ],
+      "shift": [
+        -3,
+        6
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "18973d3f80c1b20fc34042686aeb4705c071084796e0fe6468b03730b65bde71",
+    "content_sha256": "d7fcf3b8bb2ae61f826e853a5f570a098060b802ef98b0a549109dc130abce89"
+  },
+  {
+    "task_id": "T32",
+    "image": "query/009.png",
+    "label": "nox",
+    "class_index": 4,
+    "render_seed": 2441300334,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        0,
+        2,
+        3,
+        3,
+        2,
+        0,
+        2
+      ],
+      "palette": [
+        "red",
+        "purple",
+        "yellow",
+        "green"
+      ],
+      "shift": [
+        6,
+        6
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "6ee17e15f656ce828879f816bddf39552791835af5becca6968d89003a5f2bf4",
+    "content_sha256": "2ca107b3a0bbfd9b098049e6d26e5e5523b1567eb17896dfe0467b97619b4645"
+  }
+]

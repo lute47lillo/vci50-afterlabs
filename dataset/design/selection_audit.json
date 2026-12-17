@@ -1,0 +1,559 @@
+[
+  {
+    "family": "recognition",
+    "group": "shape",
+    "selected": "shape identity",
+    "candidates": 1,
+    "reference_counts": [
+      461,
+      468,
+      496,
+      503,
+      472
+    ]
+  },
+  {
+    "family": "recognition",
+    "group": "color",
+    "selected": "color identity",
+    "candidates": 1,
+    "reference_counts": [
+      485,
+      504,
+      442,
+      484,
+      485
+    ]
+  },
+  {
+    "family": "recognition",
+    "group": "size",
+    "selected": "size identity",
+    "candidates": 1,
+    "reference_counts": [
+      845,
+      766,
+      789
+    ]
+  },
+  {
+    "family": "recognition",
+    "group": "angle",
+    "selected": "angle identity",
+    "candidates": 1,
+    "reference_counts": [
+      594,
+      618,
+      591,
+      597
+    ]
+  },
+  {
+    "family": "recognition",
+    "group": "fill",
+    "selected": "fill identity",
+    "candidates": 1,
+    "reference_counts": [
+      593,
+      605,
+      597,
+      605
+    ]
+  },
+  {
+    "family": "numerical",
+    "group": "total",
+    "selected": "total object count (1\u20135)",
+    "candidates": 1,
+    "reference_counts": [
+      235,
+      260,
+      232,
+      245,
+      228
+    ]
+  },
+  {
+    "family": "numerical",
+    "group": "filtered",
+    "selected": "count square objects",
+    "candidates": 8,
+    "reference_counts": [
+      485,
+      676,
+      588,
+      346,
+      187
+    ]
+  },
+  {
+    "family": "numerical",
+    "group": "parity",
+    "selected": "object count modulo 3",
+    "candidates": 2,
+    "reference_counts": [
+      717,
+      954,
+      729
+    ]
+  },
+  {
+    "family": "numerical",
+    "group": "majority",
+    "selected": "most frequent shape",
+    "candidates": 2,
+    "reference_counts": [
+      612,
+      567,
+      627
+    ]
+  },
+  {
+    "family": "numerical",
+    "group": "comparison",
+    "selected": "compare blue and yellow counts",
+    "candidates": 13,
+    "reference_counts": [
+      864,
+      742,
+      794
+    ]
+  },
+  {
+    "family": "spatial",
+    "group": "horizontal",
+    "selected": "blue circle relative to red square (x)",
+    "candidates": 1,
+    "reference_counts": [
+      911,
+      892
+    ]
+  },
+  {
+    "family": "spatial",
+    "group": "vertical",
+    "selected": "blue circle relative to red square (y)",
+    "candidates": 1,
+    "reference_counts": [
+      908,
+      903
+    ]
+  },
+  {
+    "family": "spatial",
+    "group": "containment",
+    "selected": "circle fully contained by red square",
+    "candidates": 1,
+    "reference_counts": [
+      1780,
+      620
+    ]
+  },
+  {
+    "family": "spatial",
+    "group": "intersection",
+    "selected": "circle-square intersection type",
+    "candidates": 1,
+    "reference_counts": [
+      620,
+      607,
+      1173
+    ]
+  },
+  {
+    "family": "spatial",
+    "group": "nearest",
+    "selected": "nearest object to green",
+    "candidates": 4,
+    "reference_counts": [
+      595,
+      495,
+      636
+    ]
+  },
+  {
+    "family": "geometry",
+    "group": "reflection",
+    "selected": "reflection symmetry axes",
+    "candidates": 1,
+    "reference_counts": [
+      330,
+      110,
+      114,
+      266
+    ]
+  },
+  {
+    "family": "geometry",
+    "group": "rotation",
+    "selected": "rotational symmetry order",
+    "candidates": 1,
+    "reference_counts": [
+      330,
+      255,
+      235
+    ]
+  },
+  {
+    "family": "geometry",
+    "group": "convexity",
+    "selected": "polygon convexity",
+    "candidates": 1,
+    "reference_counts": [
+      325,
+      494
+    ]
+  },
+  {
+    "family": "geometry",
+    "group": "alignment",
+    "selected": "collinearity of point centers",
+    "candidates": 1,
+    "reference_counts": [
+      384,
+      377
+    ]
+  },
+  {
+    "family": "geometry",
+    "group": "spacing",
+    "selected": "equal spacing along a line",
+    "candidates": 1,
+    "reference_counts": [
+      188,
+      189
+    ]
+  },
+  {
+    "family": "texture",
+    "group": "pattern",
+    "selected": "texture pattern identity",
+    "candidates": 1,
+    "reference_counts": [
+      311,
+      310,
+      304,
+      282
+    ]
+  },
+  {
+    "family": "texture",
+    "group": "frequency",
+    "selected": "spatial frequency band",
+    "candidates": 1,
+    "reference_counts": [
+      402,
+      408,
+      397
+    ]
+  },
+  {
+    "family": "texture",
+    "group": "orientation",
+    "selected": "dominant stripe orientation",
+    "candidates": 1,
+    "reference_counts": [
+      66,
+      77,
+      88,
+      80
+    ]
+  },
+  {
+    "family": "texture",
+    "group": "density",
+    "selected": "foreground coverage band",
+    "candidates": 1,
+    "reference_counts": [
+      194,
+      208,
+      195
+    ]
+  },
+  {
+    "family": "texture",
+    "group": "correlation",
+    "selected": "noise spatial correlation scale",
+    "candidates": 1,
+    "reference_counts": [
+      205,
+      207,
+      184
+    ]
+  },
+  {
+    "family": "logic",
+    "group": "and",
+    "selected": "and: green triangle / yellow circle",
+    "candidates": 10,
+    "reference_counts": [
+      2097,
+      303
+    ]
+  },
+  {
+    "family": "logic",
+    "group": "or",
+    "selected": "or: red circle / green triangle",
+    "candidates": 10,
+    "reference_counts": [
+      977,
+      1423
+    ]
+  },
+  {
+    "family": "logic",
+    "group": "xor",
+    "selected": "xor: blue square / yellow circle",
+    "candidates": 10,
+    "reference_counts": [
+      1284,
+      1116
+    ]
+  },
+  {
+    "family": "logic",
+    "group": "implies",
+    "selected": "implies: red circle / blue square",
+    "candidates": 10,
+    "reference_counts": [
+      548,
+      1852
+    ]
+  },
+  {
+    "family": "logic",
+    "group": "combination",
+    "selected": "combination: red circle / purple square",
+    "candidates": 10,
+    "reference_counts": [
+      959,
+      555,
+      588,
+      298
+    ]
+  },
+  {
+    "family": "sequence",
+    "group": "alternation",
+    "selected": "two-symbol alternation",
+    "candidates": 1,
+    "reference_counts": [
+      397,
+      86
+    ]
+  },
+  {
+    "family": "sequence",
+    "group": "period",
+    "selected": "fundamental repetition period",
+    "candidates": 1,
+    "reference_counts": [
+      98,
+      86,
+      93,
+      283,
+      632
+    ]
+  },
+  {
+    "family": "sequence",
+    "group": "progression",
+    "selected": "size progression",
+    "candidates": 1,
+    "reference_counts": [
+      152,
+      160,
+      156,
+      169
+    ]
+  },
+  {
+    "family": "sequence",
+    "group": "palindrome",
+    "selected": "palindrome detection",
+    "candidates": 1,
+    "reference_counts": [
+      684,
+      277
+    ]
+  },
+  {
+    "family": "sequence",
+    "group": "missing",
+    "selected": "missing periodic symbol (legend position)",
+    "candidates": 1,
+    "reference_counts": [
+      144,
+      142,
+      146,
+      139
+    ]
+  },
+  {
+    "family": "transformation",
+    "group": "rotation",
+    "selected": "rotation between panels",
+    "candidates": 1,
+    "reference_counts": [
+      120,
+      137,
+      127,
+      141
+    ]
+  },
+  {
+    "family": "transformation",
+    "group": "translation",
+    "selected": "translation between panels",
+    "candidates": 1,
+    "reference_counts": [
+      105,
+      115,
+      120,
+      120
+    ]
+  },
+  {
+    "family": "transformation",
+    "group": "scale",
+    "selected": "scale between panels",
+    "candidates": 1,
+    "reference_counts": [
+      150,
+      153,
+      166
+    ]
+  },
+  {
+    "family": "transformation",
+    "group": "color",
+    "selected": "color between panels",
+    "candidates": 1,
+    "reference_counts": [
+      161,
+      164,
+      148
+    ]
+  },
+  {
+    "family": "transformation",
+    "group": "reflection",
+    "selected": "reflection between panels",
+    "candidates": 1,
+    "reference_counts": [
+      172,
+      152,
+      149
+    ]
+  },
+  {
+    "family": "anomaly",
+    "group": "shape",
+    "selected": "shape inconsistency",
+    "candidates": 1,
+    "reference_counts": [
+      267,
+      233
+    ]
+  },
+  {
+    "family": "anomaly",
+    "group": "color",
+    "selected": "color inconsistency",
+    "candidates": 1,
+    "reference_counts": [
+      218,
+      234
+    ]
+  },
+  {
+    "family": "anomaly",
+    "group": "orientation",
+    "selected": "orientation outlier direction",
+    "candidates": 1,
+    "reference_counts": [
+      141,
+      166,
+      180
+    ]
+  },
+  {
+    "family": "anomaly",
+    "group": "missing",
+    "selected": "number of missing grid elements",
+    "candidates": 1,
+    "reference_counts": [
+      179,
+      167,
+      137
+    ]
+  },
+  {
+    "family": "anomaly",
+    "group": "displaced",
+    "selected": "displaced element quadrant",
+    "candidates": 1,
+    "reference_counts": [
+      104,
+      146,
+      117,
+      111
+    ]
+  },
+  {
+    "family": "topology",
+    "group": "reachability",
+    "selected": "marked endpoints connected",
+    "candidates": 1,
+    "reference_counts": [
+      410,
+      1018
+    ]
+  },
+  {
+    "family": "topology",
+    "group": "components",
+    "selected": "number of graph components",
+    "candidates": 1,
+    "reference_counts": [
+      670,
+      271,
+      213,
+      130
+    ]
+  },
+  {
+    "family": "topology",
+    "group": "closure",
+    "selected": "path closure",
+    "candidates": 1,
+    "reference_counts": [
+      235,
+      243
+    ]
+  },
+  {
+    "family": "topology",
+    "group": "holes",
+    "selected": "number of enclosed holes",
+    "candidates": 1,
+    "reference_counts": [
+      106,
+      122,
+      128,
+      138
+    ]
+  },
+  {
+    "family": "topology",
+    "group": "degree",
+    "selected": "maximum graph node degree",
+    "candidates": 1,
+    "reference_counts": [
+      283,
+      727,
+      386
+    ]
+  }
+]

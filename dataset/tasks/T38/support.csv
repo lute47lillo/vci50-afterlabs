@@ -1,0 +1,4 @@
+task_id,image,label
+T38,support/000.png,wug
+T38,support/001.png,tav
+T38,support/002.png,mep

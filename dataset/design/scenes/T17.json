@@ -1,0 +1,1652 @@
+[
+  {
+    "task_id": "T17",
+    "image": "support/000.png",
+    "label": "bim",
+    "class_index": 1,
+    "render_seed": 1016196336,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        4,
+        5
+      ],
+      "radius": 14
+    },
+    "pixel_sha256": "3dc00758345e330fd745af5ede6cef040c24ecc8223b2c9bf8d25779fa2f1d4e",
+    "content_sha256": "1f5962efdb0392de44e6db1e5cf253a8a05fc0be73f3fc48b365c097d0b25498"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/001.png",
+    "label": "kiv",
+    "class_index": 2,
+    "render_seed": 903905016,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          false,
+          false,
+          true
+        ]
+      ],
+      "color": "green",
+      "shift": [
+        -10,
+        9
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "4c253cbff553abd2608dbd189c1f3ff14a356ecb129103461ff3e625d0b5b87c",
+    "content_sha256": "170d496a4bb379f0c783bad1846a047ffa80d17b5ed10a1434c6a172404a1e6d"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/002.png",
+    "label": "bim",
+    "class_index": 1,
+    "render_seed": 436960975,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          false,
+          true,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          false,
+          true,
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ]
+      ],
+      "color": "purple",
+      "shift": [
+        -7,
+        12
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "bc13150da606c9dbf2e0d901e8cc4af80c0302bb66cfcfbc9bcbdc540ac1d5a6",
+    "content_sha256": "00caccb2e5299167cc4d4dac892318643eb3302b76c428881ec65d311853b53b"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/003.png",
+    "label": "kiv",
+    "class_index": 2,
+    "render_seed": 4159354303,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          false,
+          false,
+          true
+        ]
+      ],
+      "color": "purple",
+      "shift": [
+        -5,
+        -12
+      ],
+      "radius": 13
+    },
+    "pixel_sha256": "411531da34c7002e54293d96a001d42e8e405dccb749bbe2912a6c60a3e629b6",
+    "content_sha256": "cd0e4be802135e4db02acee86e4c647ee1288dc3e59600bf226bb416d32bd73a"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/004.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 3635198662,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        3,
+        12
+      ],
+      "radius": 14
+    },
+    "pixel_sha256": "7568d564d271907f7045a9862a95b404de103d10617e4768efa02241eeead2cf",
+    "content_sha256": "0ade0f4ec99b263012a30b91935f7a8465ce7cd27d7af8af690e2a30fb54f815"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/005.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 1220962641,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          true,
+          false
+        ]
+      ],
+      "color": "red",
+      "shift": [
+        2,
+        6
+      ],
+      "radius": 13
+    },
+    "pixel_sha256": "0b79607dc4ec4bc7cb559e4f39690a8aed0b13ef81859fe997bd4e838952ae53",
+    "content_sha256": "73b4b836cf49c65c5b9c4af219401742f53ae3cd8c942ec5c5ec2fee0fe9ddf4"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/006.png",
+    "label": "kiv",
+    "class_index": 2,
+    "render_seed": 3119272371,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          true,
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          false,
+          true,
+          false
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        11,
+        5
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "90ca0c7f9d2d350c8587e5a3c97c5a011287924b53ab2245aee1942b11361586",
+    "content_sha256": "b6c279c74c0d96074c7bde9f94077fa7848da218d7595ecbb15dcdb2d9713cf2"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/007.png",
+    "label": "bim",
+    "class_index": 1,
+    "render_seed": 3597465164,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      ],
+      "color": "blue",
+      "shift": [
+        10,
+        1
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "3ddfd880994440b7c605125e5c8287870e9486b3670bc92e5f11648d91d4aea8",
+    "content_sha256": "8a922faa37f7a87fab3ff62ef1f9d0c99f7ae65cff83dbecc29e8d90c701188c"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/008.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 1954922475,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          false,
+          false,
+          true
+        ]
+      ],
+      "color": "blue",
+      "shift": [
+        4,
+        -9
+      ],
+      "radius": 14
+    },
+    "pixel_sha256": "4172bbf952385f34a454de1cd051eec5c18064d2d98e81da784f9f8e593429bd",
+    "content_sha256": "6ec8f92834c8a1771c4fd5b7791002a414aadb64219ef5ac94fd2fe314fbd5a4"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/009.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 1119871347,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          true
+        ]
+      ],
+      "color": "green",
+      "shift": [
+        -1,
+        -4
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "e6511e4557a4d74e47b8507c7f366303574157181e3f39afc3fa7e5275f28f76",
+    "content_sha256": "1c6b2ad8be4e50b1a447ef8a93d2996b62c3208ba8b25a2bb6c18ec975309bf3"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/010.png",
+    "label": "bim",
+    "class_index": 1,
+    "render_seed": 3353432350,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      ],
+      "color": "green",
+      "shift": [
+        -9,
+        6
+      ],
+      "radius": 14
+    },
+    "pixel_sha256": "85831e52ce5c842f9b50483c68cabf4a308974ce8b9f064a0b133d6459b6f5f4",
+    "content_sha256": "618d630585072610b6ba36b8c872dca3f6b0bf333a00fcc2ad727d01e8af520c"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/011.png",
+    "label": "kiv",
+    "class_index": 2,
+    "render_seed": 2082660548,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          true,
+          true,
+          false
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        7,
+        -6
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "c356ee292db38612f5a5e7cb8961e404e2be4216c2d5f186e1fdd3649c6ed39f",
+    "content_sha256": "5417dc6aed5095a8284a8aaabe93b227d312787e977cf2443d42a74f9c6f9f0b"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/012.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 2250351194,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "color": "purple",
+      "shift": [
+        2,
+        7
+      ],
+      "radius": 13
+    },
+    "pixel_sha256": "94e4822f58a2df5b8f92f61c2816c16995ef58ff349d7f55f1de8508d336cab3",
+    "content_sha256": "5a27b18950e777d4c8ff1b1594c6db47cb0ec07517e4c8665d98910cf93f9b3e"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/013.png",
+    "label": "bim",
+    "class_index": 1,
+    "render_seed": 1234027045,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        -8,
+        -2
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "870cf858c26930277195e729917df287d86cd55e1bf7155b29a3dd7a727f90ac",
+    "content_sha256": "731ea69b67f9c356e0d37f362ac11f30f96205ff38d6e7daa2bf318b44916bdf"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/014.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 1541436843,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          false,
+          false,
+          true
+        ]
+      ],
+      "color": "purple",
+      "shift": [
+        0,
+        -12
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "413266e69dab89a5cd652100f3f8a5eb7ba04e4d0a25bf394ac911cf10dffcb1",
+    "content_sha256": "cd78cfe9143409a9ea1794c8b56a9c104b302bc5f761be7c516d3d1f7ade27a2"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/015.png",
+    "label": "kiv",
+    "class_index": 2,
+    "render_seed": 1160451432,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          false,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          true,
+          false,
+          false
+        ]
+      ],
+      "color": "blue",
+      "shift": [
+        7,
+        -11
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "0b6f65d56e19ef985b0e54b39f8d704b4f64083598467600ee3d4f4662a9048a",
+    "content_sha256": "9cded437d87c30efb3583c05e68c34d5db014b49f063bcf7d3c787b1dbc5a341"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/016.png",
+    "label": "bim",
+    "class_index": 1,
+    "render_seed": 2901972276,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        -11,
+        6
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "2b28faafd01fc485a5f803277597143f87be2f4f9f133943271754e19c07b246",
+    "content_sha256": "6820f20f236522643dddc27af1e88fdc10b0adeaf3f33e398ee578aad3a090f6"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/017.png",
+    "label": "kiv",
+    "class_index": 2,
+    "render_seed": 323228150,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          false,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          true,
+          false,
+          false
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        -2,
+        10
+      ],
+      "radius": 13
+    },
+    "pixel_sha256": "7c76d80c46f0a313055b8eea91b0d76212f96c1708ee661bfae4d0c69f32a363",
+    "content_sha256": "5d643b494681a135cbd5a83bd0a62d29bbdcd90a504f7ed8f58ff8ab9ab1016b"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/018.png",
+    "label": "kiv",
+    "class_index": 2,
+    "render_seed": 3199569473,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          false,
+          true
+        ]
+      ],
+      "color": "purple",
+      "shift": [
+        0,
+        -2
+      ],
+      "radius": 13
+    },
+    "pixel_sha256": "3393a83fa482c60e90f36f331b1cadb9a2588eba1d213c0ffbc8a752f6e71969",
+    "content_sha256": "7b868f0fd8083f2b1ced1c8891ea72d3c2919a41457c2667bf1e1692dd1c3bf2"
+  },
+  {
+    "task_id": "T17",
+    "image": "support/019.png",
+    "label": "bim",
+    "class_index": 1,
+    "render_seed": 3558964645,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        -10,
+        -4
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "7b06e439590a65251b20d5eded66a49e498ff3b2e6fe370419f84fa5e80c9131",
+    "content_sha256": "34c9db4fb30d590089b1a02fab4d6766585488051a87bb9355880b312d9ed156"
+  },
+  {
+    "task_id": "T17",
+    "image": "query/000.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 4250589760,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          true
+        ]
+      ],
+      "color": "blue",
+      "shift": [
+        -4,
+        11
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "b653c345b6b0cc398655f8dc9712480dba2bd3f39647b36f5aebc3876a9ba25a",
+    "content_sha256": "2ed3a45edaa20cd74204d155a3bcac51e50dbdbe7dd0e15a43b41fd5e95a388b"
+  },
+  {
+    "task_id": "T17",
+    "image": "query/001.png",
+    "label": "kiv",
+    "class_index": 2,
+    "render_seed": 3233491246,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true
+        ]
+      ],
+      "color": "green",
+      "shift": [
+        3,
+        -3
+      ],
+      "radius": 13
+    },
+    "pixel_sha256": "d4b25d473e1a9c2510390eb1bf284a392cd9b69eb7328bf065dc4063cc6852a6",
+    "content_sha256": "bfd3f3d1055ca10a6444c2355e103bce8ff574c5055ab27635cf65bca3ec80df"
+  },
+  {
+    "task_id": "T17",
+    "image": "query/002.png",
+    "label": "bim",
+    "class_index": 1,
+    "render_seed": 2874035505,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ]
+      ],
+      "color": "blue",
+      "shift": [
+        4,
+        -4
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "03d064918e8a3f38602e38224ba46a16df290eb204b941be6b1c57f719096835",
+    "content_sha256": "20568e7e06b5b5c10d34294651910dce64eb6f9ec16bd8d2a3648ac7619f0c0a"
+  },
+  {
+    "task_id": "T17",
+    "image": "query/003.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 804608868,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        -6,
+        9
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "54f4ef10a7bd36fd79485fd815e6548d453cddbd311f904922eb66e8a36d6c75",
+    "content_sha256": "92a7d8a0387fbf899ac1669d3fa3ec373747b5e76669d9fa1cc2b815506adb70"
+  },
+  {
+    "task_id": "T17",
+    "image": "query/004.png",
+    "label": "kiv",
+    "class_index": 2,
+    "render_seed": 3464996509,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          true,
+          false
+        ]
+      ],
+      "color": "purple",
+      "shift": [
+        12,
+        -8
+      ],
+      "radius": 13
+    },
+    "pixel_sha256": "df355686d0a05d933a86b98a41d746df74a9c09e3751283f0c1e7bbfa51acdc3",
+    "content_sha256": "f71405005058a0421899bef06fb01e914d8f3ac8b826efa5e89e0335154d639f"
+  },
+  {
+    "task_id": "T17",
+    "image": "query/005.png",
+    "label": "kiv",
+    "class_index": 2,
+    "render_seed": 774722755,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          true,
+          true,
+          false
+        ]
+      ],
+      "color": "green",
+      "shift": [
+        3,
+        1
+      ],
+      "radius": 14
+    },
+    "pixel_sha256": "a73a72226af96ad23bedf7ff45fdf7b976baa2aacddf4fc4f91707c3d3f7dfd5",
+    "content_sha256": "449f39a3ef851bcd1af6d23ddc219fd030f4ac40d8a1fe949072832de1885ebc"
+  },
+  {
+    "task_id": "T17",
+    "image": "query/006.png",
+    "label": "kiv",
+    "class_index": 2,
+    "render_seed": 3130064277,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          true,
+          false,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          true,
+          true,
+          false
+        ]
+      ],
+      "color": "yellow",
+      "shift": [
+        5,
+        0
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "9df69a07a56868a87e9bef91a3b2ff2827c73d318f12a7091288f7f68ffaaf2d",
+    "content_sha256": "93f3ca30cd6deb55a1c2794c458f9ac84904bc48d4f1d34a1492091425aba14b"
+  },
+  {
+    "task_id": "T17",
+    "image": "query/007.png",
+    "label": "bim",
+    "class_index": 1,
+    "render_seed": 1174362227,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          true,
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          false,
+          true,
+          true
+        ]
+      ],
+      "color": "purple",
+      "shift": [
+        8,
+        10
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "07fbdbb52213e203c4f6ff1a57967ddf504e3cad1928a4ee55de0fc033b42573",
+    "content_sha256": "407ca38adab542bea06b18d3211dabf5ba6f39be8813c266551101d0d3b89d08"
+  },
+  {
+    "task_id": "T17",
+    "image": "query/008.png",
+    "label": "bim",
+    "class_index": 1,
+    "render_seed": 1469952470,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false,
+          true,
+          true
+        ]
+      ],
+      "color": "blue",
+      "shift": [
+        -1,
+        8
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "97a8f89f5bb3854c2cb055e08b681ec7b4fca3bc7444b7086f8deb504df42284",
+    "content_sha256": "d24ca48a8fb70b931a80456ec404ea4cfe2a617aedc6e3bb783115ff9c785c55"
+  },
+  {
+    "task_id": "T17",
+    "image": "query/009.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 2833685392,
+    "scene": {
+      "kind": "symmetry",
+      "grid": [
+        [
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          true,
+          false
+        ],
+        [
+          true,
+          false,
+          true,
+          true,
+          true
+        ]
+      ],
+      "color": "purple",
+      "shift": [
+        1,
+        -12
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "d967ee93f86f3f6d13fb64eebcf8d7caa35cffdb84d1a81b421a35f9842d5d5c",
+    "content_sha256": "4ecedf8c4f4abc65ec30f3c000740325cc8c464fd1f4006f7debe73861256782"
+  }
+]

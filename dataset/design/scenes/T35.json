@@ -1,0 +1,512 @@
+[
+  {
+    "task_id": "T35",
+    "image": "support/000.png",
+    "label": "zup",
+    "class_index": 3,
+    "render_seed": 1618092243,
+    "scene": {
+      "kind": "missing",
+      "seq": [
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        -1
+      ],
+      "target": 3,
+      "palette": [
+        "yellow",
+        "blue",
+        "green",
+        "purple"
+      ],
+      "shift": [
+        0,
+        1
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "1fc41fd8d3150671b5bf1c0e107e7e055b9dd01a5bfae8816d49965ac83aabca",
+    "content_sha256": "c94d457a63ac839fa2d26d9be0ac66822881f7b750a1d9025f4e81cddd524ec5"
+  },
+  {
+    "task_id": "T35",
+    "image": "support/001.png",
+    "label": "tav",
+    "class_index": 2,
+    "render_seed": 1368726317,
+    "scene": {
+      "kind": "missing",
+      "seq": [
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        -1,
+        3
+      ],
+      "target": 2,
+      "palette": [
+        "green",
+        "blue",
+        "purple",
+        "yellow"
+      ],
+      "shift": [
+        -4,
+        -3
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "d72fe0d8f9ce07828d6b36a43d78740ede733c3fa4dbf964eb86098abde80f96",
+    "content_sha256": "1a28b051c61e718a9b57154d9c63aa5ef947cb5ff5aafe9d2a76dc002676cd0c"
+  },
+  {
+    "task_id": "T35",
+    "image": "support/002.png",
+    "label": "mep",
+    "class_index": 1,
+    "render_seed": 2669216163,
+    "scene": {
+      "kind": "missing",
+      "seq": [
+        3,
+        2,
+        0,
+        1,
+        3,
+        2,
+        0,
+        -1
+      ],
+      "target": 1,
+      "palette": [
+        "purple",
+        "blue",
+        "yellow",
+        "green"
+      ],
+      "shift": [
+        3,
+        -4
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "4d6f374c4cd2f251acf075a07dd9d565cfeb02c8f4e44125292cd20ed9e23ce7",
+    "content_sha256": "7dce7f35d5f8c66ad3a2506549f98c5b08bf9f6dd3e05968ca6f60989e57351a"
+  },
+  {
+    "task_id": "T35",
+    "image": "support/003.png",
+    "label": "mep",
+    "class_index": 1,
+    "render_seed": 955169363,
+    "scene": {
+      "kind": "missing",
+      "seq": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        -1,
+        2
+      ],
+      "target": 1,
+      "palette": [
+        "green",
+        "red",
+        "blue",
+        "yellow"
+      ],
+      "shift": [
+        5,
+        -5
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "6942f89702aaf4e8f8a097b314708e416aee163d6249e6b8941faf9d160cd5d8",
+    "content_sha256": "d0a036634c46b88e233a5f4ace1e972a54f7d57acd80f9b6ee26ce5f84c6cfb6"
+  },
+  {
+    "task_id": "T35",
+    "image": "support/004.png",
+    "label": "dax",
+    "class_index": 0,
+    "render_seed": 3788792317,
+    "scene": {
+      "kind": "missing",
+      "seq": [
+        1,
+        -1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "target": 0,
+      "palette": [
+        "blue",
+        "green",
+        "yellow",
+        "purple"
+      ],
+      "shift": [
+        4,
+        -2
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "5fbb3256cad76972db0094eb536c7e7711606725c01a3ef2bb7d760330906c95",
+    "content_sha256": "c4114f9abe2a851a15ae1aa0eb5cd072c8ffbc3dba8a1617d5b001d44d810f66"
+  },
+  {
+    "task_id": "T35",
+    "image": "query/000.png",
+    "label": "zup",
+    "class_index": 3,
+    "render_seed": 1431614721,
+    "scene": {
+      "kind": "missing",
+      "seq": [
+        2,
+        -1,
+        1,
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "target": 3,
+      "palette": [
+        "green",
+        "purple",
+        "red",
+        "yellow"
+      ],
+      "shift": [
+        -2,
+        1
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "c084ff018590b2ca3ea8bfce7c4b0e89c3db3f48ee08ed41450aecff802753c9",
+    "content_sha256": "902a989850b3ffedd2e0a49dfe8b3b5a67565a3de20fedf6c85dd009d7c7f3a9"
+  },
+  {
+    "task_id": "T35",
+    "image": "query/001.png",
+    "label": "tav",
+    "class_index": 2,
+    "render_seed": 2498796322,
+    "scene": {
+      "kind": "missing",
+      "seq": [
+        3,
+        -1,
+        1,
+        0,
+        3,
+        2,
+        1,
+        0
+      ],
+      "target": 2,
+      "palette": [
+        "blue",
+        "yellow",
+        "red",
+        "purple"
+      ],
+      "shift": [
+        -5,
+        -4
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "0dab554a79154ab6eccc820d42c4caedd4c1c782fe0ed970688814674f71e2aa",
+    "content_sha256": "15a67212307367605dbd00bb15b58195a6342053f756cdac014745a39c8a979c"
+  },
+  {
+    "task_id": "T35",
+    "image": "query/002.png",
+    "label": "mep",
+    "class_index": 1,
+    "render_seed": 2843332720,
+    "scene": {
+      "kind": "missing",
+      "seq": [
+        1,
+        3,
+        2,
+        0,
+        -1,
+        3,
+        2,
+        0
+      ],
+      "target": 1,
+      "palette": [
+        "purple",
+        "yellow",
+        "red",
+        "green"
+      ],
+      "shift": [
+        -5,
+        4
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "a8eac71f698b9757211a761211cf6dc880bd343bd572f8f11cf1126b2ade7000",
+    "content_sha256": "17e745c8189232f67bde4582ec6c43299b8b9e801e11adb6da602b7299e077e7"
+  },
+  {
+    "task_id": "T35",
+    "image": "query/003.png",
+    "label": "dax",
+    "class_index": 0,
+    "render_seed": 1505805068,
+    "scene": {
+      "kind": "missing",
+      "seq": [
+        1,
+        -1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "target": 0,
+      "palette": [
+        "yellow",
+        "blue",
+        "green",
+        "purple"
+      ],
+      "shift": [
+        -1,
+        6
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "6954ef53655e8fc4c47e7d688453cec52b344acc6390f625ad2de53e66ae07bd",
+    "content_sha256": "b15e7586ec5dc41d16f75d123215470736a021c0f83bda2b83e353252dd88cb7"
+  },
+  {
+    "task_id": "T35",
+    "image": "query/004.png",
+    "label": "zup",
+    "class_index": 3,
+    "render_seed": 1167690548,
+    "scene": {
+      "kind": "missing",
+      "seq": [
+        -1,
+        1,
+        0,
+        3,
+        1,
+        0,
+        3,
+        1
+      ],
+      "target": 3,
+      "palette": [
+        "green",
+        "purple",
+        "red",
+        "yellow"
+      ],
+      "shift": [
+        5,
+        -4
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "42233f9f8a265623f1d9090f086b4a8bd9fbd7e05addf8e0180b83d9a9ba6620",
+    "content_sha256": "28768d02d7b1d63c492bf3c201800e67aef54efcc51a06dedbd09b686b217659"
+  },
+  {
+    "task_id": "T35",
+    "image": "query/005.png",
+    "label": "dax",
+    "class_index": 0,
+    "render_seed": 402013196,
+    "scene": {
+      "kind": "missing",
+      "seq": [
+        2,
+        -1,
+        2,
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "target": 0,
+      "palette": [
+        "purple",
+        "blue",
+        "yellow",
+        "green"
+      ],
+      "shift": [
+        -2,
+        5
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "3258dbe510ac20a45906a904bc7ba8d21681ef6080027dfcc1248c50bb2650f8",
+    "content_sha256": "d6b5e51aaf18451f2292ae78b48f90dbacdd5ad64ef07bc7735976e1349486b6"
+  },
+  {
+    "task_id": "T35",
+    "image": "query/006.png",
+    "label": "zup",
+    "class_index": 3,
+    "render_seed": 1779549943,
+    "scene": {
+      "kind": "missing",
+      "seq": [
+        1,
+        0,
+        -1,
+        1,
+        0,
+        3,
+        1,
+        0
+      ],
+      "target": 3,
+      "palette": [
+        "yellow",
+        "blue",
+        "purple",
+        "red"
+      ],
+      "shift": [
+        2,
+        0
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "d385e9020ed22a3e3d1803a9e2138b7a3a727f4db4eac8a53d584218cbc6ff0f",
+    "content_sha256": "eb0fbcbbcb00ef9bd520106847b797d681137191cfd815ebe718c585a3aa84e9"
+  },
+  {
+    "task_id": "T35",
+    "image": "query/007.png",
+    "label": "tav",
+    "class_index": 2,
+    "render_seed": 2007549035,
+    "scene": {
+      "kind": "missing",
+      "seq": [
+        2,
+        1,
+        0,
+        -1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "target": 2,
+      "palette": [
+        "yellow",
+        "red",
+        "blue",
+        "green"
+      ],
+      "shift": [
+        6,
+        -6
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "2fdb3a7672f7a23774795471756b2dd9cda2f5575fd2c67aeaa97e80c0b5ff78",
+    "content_sha256": "35cbf1ba235811645748df08a0d3bad03fd7b4c2e17bbba022d10c7e1cc3265b"
+  },
+  {
+    "task_id": "T35",
+    "image": "query/008.png",
+    "label": "mep",
+    "class_index": 1,
+    "render_seed": 1014752853,
+    "scene": {
+      "kind": "missing",
+      "seq": [
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        -1
+      ],
+      "target": 1,
+      "palette": [
+        "purple",
+        "blue",
+        "red",
+        "yellow"
+      ],
+      "shift": [
+        -5,
+        -3
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "9fbdfb1ee0dd6639652ca8885d5c415b1a377b893c12a3e732f5a046f61a4711",
+    "content_sha256": "7ad43aa74692b576fd1c99dc9f9b4fe40e7c8b587afcfe9ed1a7030ac79fa3da"
+  },
+  {
+    "task_id": "T35",
+    "image": "query/009.png",
+    "label": "mep",
+    "class_index": 1,
+    "render_seed": 531773551,
+    "scene": {
+      "kind": "missing",
+      "seq": [
+        3,
+        2,
+        0,
+        -1,
+        3,
+        2,
+        0,
+        1
+      ],
+      "target": 1,
+      "palette": [
+        "green",
+        "yellow",
+        "blue",
+        "purple"
+      ],
+      "shift": [
+        2,
+        0
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "e683d42e279303367a61376463d880c506393a140e295e954e51963afa22c6ec",
+    "content_sha256": "8794b1e5cd0ad734464e0b983bd3b3593fb35595b485e33284592cf89b3ad5b3"
+  }
+]

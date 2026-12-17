@@ -1,0 +1,1542 @@
+[
+  {
+    "task_id": "T01",
+    "classes": [
+      "bim",
+      "dax",
+      "lud",
+      "wug",
+      "zup"
+    ],
+    "n_support": 5,
+    "n_query": 10,
+    "family": "recognition",
+    "name": "shape identity",
+    "program": "QUERY(shape)",
+    "complexity": 1,
+    "class_meanings": {
+      "zup": "circle",
+      "lud": "square",
+      "wug": "triangle",
+      "bim": "pentagon",
+      "dax": "arrow"
+    },
+    "support_counts": {
+      "dax": 1,
+      "wug": 1,
+      "bim": 1,
+      "lud": 1,
+      "zup": 1
+    },
+    "query_counts": {
+      "lud": 2,
+      "wug": 2,
+      "bim": 2,
+      "dax": 2,
+      "zup": 2
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T02",
+    "classes": [
+      "dax",
+      "fep",
+      "lud",
+      "mep",
+      "nox"
+    ],
+    "n_support": 5,
+    "n_query": 10,
+    "family": "recognition",
+    "name": "color identity",
+    "program": "QUERY(color)",
+    "complexity": 1,
+    "class_meanings": {
+      "nox": "red",
+      "lud": "blue",
+      "mep": "green",
+      "fep": "yellow",
+      "dax": "purple"
+    },
+    "support_counts": {
+      "fep": 1,
+      "mep": 1,
+      "lud": 1,
+      "nox": 1,
+      "dax": 1
+    },
+    "query_counts": {
+      "dax": 2,
+      "nox": 2,
+      "lud": 2,
+      "mep": 2,
+      "fep": 2
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T03",
+    "classes": [
+      "bim",
+      "wug",
+      "zup"
+    ],
+    "n_support": 10,
+    "n_query": 10,
+    "family": "recognition",
+    "name": "size identity",
+    "program": "QUERY(size)",
+    "complexity": 1,
+    "class_meanings": {
+      "zup": 0,
+      "wug": 1,
+      "bim": 2
+    },
+    "support_counts": {
+      "zup": 3,
+      "wug": 4,
+      "bim": 3
+    },
+    "query_counts": {
+      "zup": 4,
+      "wug": 3,
+      "bim": 3
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T04",
+    "classes": [
+      "bim",
+      "dax",
+      "nox",
+      "tav"
+    ],
+    "n_support": 15,
+    "n_query": 10,
+    "family": "recognition",
+    "name": "angle identity",
+    "program": "QUERY(angle)",
+    "complexity": 1,
+    "class_meanings": {
+      "dax": 0,
+      "bim": 90,
+      "tav": 180,
+      "nox": 270
+    },
+    "support_counts": {
+      "dax": 4,
+      "nox": 3,
+      "tav": 4,
+      "bim": 4
+    },
+    "query_counts": {
+      "nox": 3,
+      "tav": 2,
+      "bim": 3,
+      "dax": 2
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T05",
+    "classes": [
+      "fep",
+      "kiv",
+      "lud",
+      "nox"
+    ],
+    "n_support": 20,
+    "n_query": 10,
+    "family": "recognition",
+    "name": "fill identity",
+    "program": "QUERY(fill)",
+    "complexity": 1,
+    "class_meanings": {
+      "kiv": "solid",
+      "lud": "outline",
+      "nox": "stripes",
+      "fep": "dots"
+    },
+    "support_counts": {
+      "lud": 5,
+      "nox": 5,
+      "kiv": 5,
+      "fep": 5
+    },
+    "query_counts": {
+      "lud": 3,
+      "nox": 2,
+      "kiv": 3,
+      "fep": 2
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T06",
+    "classes": [
+      "dax",
+      "kiv",
+      "mep",
+      "tav",
+      "wug"
+    ],
+    "n_support": 5,
+    "n_query": 10,
+    "family": "numerical",
+    "name": "total object count (1\u20135)",
+    "program": "COUNT(objects)",
+    "complexity": 1,
+    "class_meanings": {
+      "kiv": 1,
+      "wug": 2,
+      "dax": 3,
+      "tav": 4,
+      "mep": 5
+    },
+    "support_counts": {
+      "kiv": 1,
+      "dax": 1,
+      "wug": 1,
+      "tav": 1,
+      "mep": 1
+    },
+    "query_counts": {
+      "tav": 2,
+      "kiv": 2,
+      "wug": 2,
+      "dax": 2,
+      "mep": 2
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T07",
+    "classes": [
+      "fep",
+      "mep",
+      "nox",
+      "tav",
+      "wug"
+    ],
+    "n_support": 10,
+    "n_query": 10,
+    "family": "numerical",
+    "name": "count square objects",
+    "program": "COUNT(FILTER(shape=square))",
+    "complexity": 2,
+    "class_meanings": {
+      "fep": 0,
+      "tav": 1,
+      "wug": 2,
+      "mep": 3,
+      "nox": 4
+    },
+    "support_counts": {
+      "fep": 2,
+      "nox": 2,
+      "wug": 2,
+      "tav": 2,
+      "mep": 2
+    },
+    "query_counts": {
+      "mep": 2,
+      "fep": 2,
+      "nox": 2,
+      "wug": 2,
+      "tav": 2
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T08",
+    "classes": [
+      "kiv",
+      "wug",
+      "zup"
+    ],
+    "n_support": 15,
+    "n_query": 10,
+    "family": "numerical",
+    "name": "object count modulo 3",
+    "program": "MOD(COUNT(objects), 3)",
+    "complexity": 2,
+    "class_meanings": {
+      "kiv": 0,
+      "zup": 1,
+      "wug": 2
+    },
+    "support_counts": {
+      "wug": 5,
+      "zup": 5,
+      "kiv": 5
+    },
+    "query_counts": {
+      "kiv": 3,
+      "zup": 4,
+      "wug": 3
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T09",
+    "classes": [
+      "dax",
+      "nox",
+      "zup"
+    ],
+    "n_support": 20,
+    "n_query": 10,
+    "family": "numerical",
+    "name": "most frequent shape",
+    "program": "MAJORITY(shape)",
+    "complexity": 2,
+    "class_meanings": {
+      "nox": "circle",
+      "dax": "square",
+      "zup": "triangle"
+    },
+    "support_counts": {
+      "dax": 7,
+      "zup": 6,
+      "nox": 7
+    },
+    "query_counts": {
+      "dax": 4,
+      "nox": 3,
+      "zup": 3
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T10",
+    "classes": [
+      "bim",
+      "fep",
+      "mep"
+    ],
+    "n_support": 25,
+    "n_query": 10,
+    "family": "numerical",
+    "name": "compare blue and yellow counts",
+    "program": "COMPARE(COUNT(FILTER(blue)), COUNT(FILTER(yellow)))",
+    "complexity": 5,
+    "class_meanings": {
+      "mep": -1,
+      "fep": 0,
+      "bim": 1
+    },
+    "support_counts": {
+      "fep": 8,
+      "mep": 9,
+      "bim": 8
+    },
+    "query_counts": {
+      "bim": 4,
+      "fep": 3,
+      "mep": 3
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T11",
+    "classes": [
+      "bim",
+      "nox"
+    ],
+    "n_support": 10,
+    "n_query": 10,
+    "family": "spatial",
+    "name": "blue circle relative to red square (x)",
+    "program": "SIGN(DELTA(x, blue, red))",
+    "complexity": 2,
+    "class_meanings": {
+      "nox": -1,
+      "bim": 1
+    },
+    "support_counts": {
+      "nox": 5,
+      "bim": 5
+    },
+    "query_counts": {
+      "bim": 5,
+      "nox": 5
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T12",
+    "classes": [
+      "dax",
+      "wug"
+    ],
+    "n_support": 15,
+    "n_query": 10,
+    "family": "spatial",
+    "name": "blue circle relative to red square (y)",
+    "program": "SIGN(DELTA(y, blue, red))",
+    "complexity": 2,
+    "class_meanings": {
+      "dax": -1,
+      "wug": 1
+    },
+    "support_counts": {
+      "dax": 7,
+      "wug": 8
+    },
+    "query_counts": {
+      "wug": 5,
+      "dax": 5
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T13",
+    "classes": [
+      "dax",
+      "tav"
+    ],
+    "n_support": 20,
+    "n_query": 10,
+    "family": "spatial",
+    "name": "circle fully contained by red square",
+    "program": "INSIDE(blue, red)",
+    "complexity": 1,
+    "class_meanings": {
+      "dax": false,
+      "tav": true
+    },
+    "support_counts": {
+      "tav": 10,
+      "dax": 10
+    },
+    "query_counts": {
+      "tav": 5,
+      "dax": 5
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T14",
+    "classes": [
+      "dax",
+      "lud",
+      "tav"
+    ],
+    "n_support": 25,
+    "n_query": 10,
+    "family": "spatial",
+    "name": "circle-square intersection type",
+    "program": "INTERSECTION_TYPE(blue, red)",
+    "complexity": 1,
+    "class_meanings": {
+      "tav": "inside",
+      "dax": "partial",
+      "lud": "outside"
+    },
+    "support_counts": {
+      "tav": 8,
+      "dax": 8,
+      "lud": 9
+    },
+    "query_counts": {
+      "dax": 3,
+      "lud": 3,
+      "tav": 4
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T15",
+    "classes": [
+      "fep",
+      "nox",
+      "zup"
+    ],
+    "n_support": 50,
+    "n_query": 10,
+    "family": "spatial",
+    "name": "nearest object to green",
+    "program": "ARGMIN(DISTANCE(green, others))",
+    "complexity": 2,
+    "class_meanings": {
+      "fep": "red",
+      "nox": "blue",
+      "zup": "yellow"
+    },
+    "support_counts": {
+      "fep": 16,
+      "nox": 17,
+      "zup": 17
+    },
+    "query_counts": {
+      "nox": 3,
+      "zup": 4,
+      "fep": 3
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T16",
+    "classes": [
+      "dax",
+      "mep",
+      "nox",
+      "zup"
+    ],
+    "n_support": 15,
+    "n_query": 10,
+    "family": "geometry",
+    "name": "reflection symmetry axes",
+    "program": "SYMMETRY_AXES(grid)",
+    "complexity": 1,
+    "class_meanings": {
+      "mep": [
+        false,
+        false
+      ],
+      "zup": [
+        true,
+        false
+      ],
+      "nox": [
+        false,
+        true
+      ],
+      "dax": [
+        true,
+        true
+      ]
+    },
+    "support_counts": {
+      "zup": 4,
+      "dax": 3,
+      "nox": 4,
+      "mep": 4
+    },
+    "query_counts": {
+      "nox": 3,
+      "mep": 3,
+      "zup": 2,
+      "dax": 2
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T17",
+    "classes": [
+      "bim",
+      "kiv",
+      "tav"
+    ],
+    "n_support": 20,
+    "n_query": 10,
+    "family": "geometry",
+    "name": "rotational symmetry order",
+    "program": "ROTATION_ORDER(grid)",
+    "complexity": 1,
+    "class_meanings": {
+      "tav": 1,
+      "bim": 2,
+      "kiv": 4
+    },
+    "support_counts": {
+      "bim": 7,
+      "kiv": 7,
+      "tav": 6
+    },
+    "query_counts": {
+      "tav": 3,
+      "kiv": 4,
+      "bim": 3
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T18",
+    "classes": [
+      "bim",
+      "nox"
+    ],
+    "n_support": 25,
+    "n_query": 10,
+    "family": "geometry",
+    "name": "polygon convexity",
+    "program": "CONVEX(polygon)",
+    "complexity": 1,
+    "class_meanings": {
+      "bim": false,
+      "nox": true
+    },
+    "support_counts": {
+      "bim": 13,
+      "nox": 12
+    },
+    "query_counts": {
+      "nox": 5,
+      "bim": 5
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T19",
+    "classes": [
+      "tav",
+      "zup"
+    ],
+    "n_support": 50,
+    "n_query": 10,
+    "family": "geometry",
+    "name": "collinearity of point centers",
+    "program": "COLLINEAR(points)",
+    "complexity": 1,
+    "class_meanings": {
+      "zup": false,
+      "tav": true
+    },
+    "support_counts": {
+      "zup": 25,
+      "tav": 25
+    },
+    "query_counts": {
+      "zup": 5,
+      "tav": 5
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T20",
+    "classes": [
+      "fep",
+      "lud"
+    ],
+    "n_support": 75,
+    "n_query": 10,
+    "family": "geometry",
+    "name": "equal spacing along a line",
+    "program": "UNIFORM(DISTANCES(points))",
+    "complexity": 2,
+    "class_meanings": {
+      "fep": false,
+      "lud": true
+    },
+    "support_counts": {
+      "fep": 37,
+      "lud": 38
+    },
+    "query_counts": {
+      "fep": 5,
+      "lud": 5
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T21",
+    "classes": [
+      "bim",
+      "fep",
+      "lud",
+      "tav"
+    ],
+    "n_support": 20,
+    "n_query": 10,
+    "family": "texture",
+    "name": "texture pattern identity",
+    "program": "QUERY(pattern)",
+    "complexity": 1,
+    "class_meanings": {
+      "tav": "stripes",
+      "fep": "checker",
+      "bim": "dots",
+      "lud": "waves"
+    },
+    "support_counts": {
+      "lud": 5,
+      "fep": 5,
+      "tav": 5,
+      "bim": 5
+    },
+    "query_counts": {
+      "tav": 3,
+      "lud": 3,
+      "bim": 2,
+      "fep": 2
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T22",
+    "classes": [
+      "lud",
+      "mep",
+      "wug"
+    ],
+    "n_support": 25,
+    "n_query": 10,
+    "family": "texture",
+    "name": "spatial frequency band",
+    "program": "BIN(FREQUENCY(texture))",
+    "complexity": 2,
+    "class_meanings": {
+      "lud": 0,
+      "mep": 1,
+      "wug": 2
+    },
+    "support_counts": {
+      "mep": 8,
+      "wug": 8,
+      "lud": 9
+    },
+    "query_counts": {
+      "lud": 3,
+      "wug": 4,
+      "mep": 3
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T23",
+    "classes": [
+      "lud",
+      "nox",
+      "tav",
+      "zup"
+    ],
+    "n_support": 50,
+    "n_query": 10,
+    "family": "texture",
+    "name": "dominant stripe orientation",
+    "program": "ORIENTATION(stripes)",
+    "complexity": 1,
+    "class_meanings": {
+      "lud": 0,
+      "tav": 45,
+      "nox": 90,
+      "zup": 135
+    },
+    "support_counts": {
+      "zup": 13,
+      "nox": 12,
+      "lud": 13,
+      "tav": 12
+    },
+    "query_counts": {
+      "tav": 3,
+      "lud": 3,
+      "zup": 2,
+      "nox": 2
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T24",
+    "classes": [
+      "nox",
+      "tav",
+      "zup"
+    ],
+    "n_support": 75,
+    "n_query": 10,
+    "family": "texture",
+    "name": "foreground coverage band",
+    "program": "BIN(COVERAGE(mask))",
+    "complexity": 2,
+    "class_meanings": {
+      "tav": 0,
+      "zup": 1,
+      "nox": 2
+    },
+    "support_counts": {
+      "nox": 25,
+      "zup": 25,
+      "tav": 25
+    },
+    "query_counts": {
+      "zup": 4,
+      "tav": 3,
+      "nox": 3
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T25",
+    "classes": [
+      "lud",
+      "mep",
+      "tav"
+    ],
+    "n_support": 100,
+    "n_query": 10,
+    "family": "texture",
+    "name": "noise spatial correlation scale",
+    "program": "QUERY(noise_sigma)",
+    "complexity": 1,
+    "class_meanings": {
+      "tav": 0,
+      "mep": 2,
+      "lud": 8
+    },
+    "support_counts": {
+      "mep": 33,
+      "tav": 34,
+      "lud": 33
+    },
+    "query_counts": {
+      "tav": 4,
+      "mep": 3,
+      "lud": 3
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T26",
+    "classes": [
+      "fep",
+      "wug"
+    ],
+    "n_support": 25,
+    "n_query": 10,
+    "family": "logic",
+    "name": "and: green triangle / yellow circle",
+    "program": "AND(EXISTS(FILTER(green triangle)), EXISTS(FILTER(yellow circle)))",
+    "complexity": 5,
+    "class_meanings": {
+      "fep": false,
+      "wug": true
+    },
+    "support_counts": {
+      "wug": 12,
+      "fep": 13
+    },
+    "query_counts": {
+      "wug": 5,
+      "fep": 5
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T27",
+    "classes": [
+      "dax",
+      "kiv"
+    ],
+    "n_support": 50,
+    "n_query": 10,
+    "family": "logic",
+    "name": "or: red circle / green triangle",
+    "program": "OR(EXISTS(FILTER(red circle)), EXISTS(FILTER(green triangle)))",
+    "complexity": 5,
+    "class_meanings": {
+      "dax": false,
+      "kiv": true
+    },
+    "support_counts": {
+      "dax": 25,
+      "kiv": 25
+    },
+    "query_counts": {
+      "dax": 5,
+      "kiv": 5
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T28",
+    "classes": [
+      "kiv",
+      "wug"
+    ],
+    "n_support": 75,
+    "n_query": 10,
+    "family": "logic",
+    "name": "xor: blue square / yellow circle",
+    "program": "XOR(EXISTS(FILTER(blue square)), EXISTS(FILTER(yellow circle)))",
+    "complexity": 5,
+    "class_meanings": {
+      "wug": false,
+      "kiv": true
+    },
+    "support_counts": {
+      "kiv": 38,
+      "wug": 37
+    },
+    "query_counts": {
+      "kiv": 5,
+      "wug": 5
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T29",
+    "classes": [
+      "fep",
+      "zup"
+    ],
+    "n_support": 100,
+    "n_query": 10,
+    "family": "logic",
+    "name": "implies: red circle / blue square",
+    "program": "IMPLIES(EXISTS(FILTER(red circle)), EXISTS(FILTER(blue square)))",
+    "complexity": 5,
+    "class_meanings": {
+      "zup": false,
+      "fep": true
+    },
+    "support_counts": {
+      "zup": 50,
+      "fep": 50
+    },
+    "query_counts": {
+      "fep": 5,
+      "zup": 5
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T30",
+    "classes": [
+      "bim",
+      "kiv",
+      "mep",
+      "wug"
+    ],
+    "n_support": 5,
+    "n_query": 10,
+    "family": "logic",
+    "name": "combination: red circle / purple square",
+    "program": "COMBINATION(EXISTS(FILTER(red circle)), EXISTS(FILTER(purple square)))",
+    "complexity": 5,
+    "class_meanings": {
+      "mep": 0,
+      "bim": 1,
+      "wug": 2,
+      "kiv": 3
+    },
+    "support_counts": {
+      "mep": 2,
+      "kiv": 1,
+      "bim": 1,
+      "wug": 1
+    },
+    "query_counts": {
+      "kiv": 2,
+      "mep": 3,
+      "bim": 2,
+      "wug": 3
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T31",
+    "classes": [
+      "bim",
+      "tav"
+    ],
+    "n_support": 50,
+    "n_query": 10,
+    "family": "sequence",
+    "name": "two-symbol alternation",
+    "program": "EQUAL(PERIOD(sequence), 2)",
+    "complexity": 2,
+    "class_meanings": {
+      "bim": false,
+      "tav": true
+    },
+    "support_counts": {
+      "bim": 25,
+      "tav": 25
+    },
+    "query_counts": {
+      "tav": 5,
+      "bim": 5
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T32",
+    "classes": [
+      "bim",
+      "dax",
+      "mep",
+      "nox",
+      "wug"
+    ],
+    "n_support": 75,
+    "n_query": 10,
+    "family": "sequence",
+    "name": "fundamental repetition period",
+    "program": "PERIOD(sequence)",
+    "complexity": 1,
+    "class_meanings": {
+      "bim": 1,
+      "dax": 2,
+      "wug": 3,
+      "mep": 4,
+      "nox": 0
+    },
+    "support_counts": {
+      "nox": 15,
+      "bim": 15,
+      "dax": 15,
+      "wug": 15,
+      "mep": 15
+    },
+    "query_counts": {
+      "bim": 2,
+      "dax": 2,
+      "wug": 2,
+      "mep": 2,
+      "nox": 2
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T33",
+    "classes": [
+      "bim",
+      "lud",
+      "mep",
+      "nox"
+    ],
+    "n_support": 100,
+    "n_query": 10,
+    "family": "sequence",
+    "name": "size progression",
+    "program": "PROGRESSION(sizes)",
+    "complexity": 1,
+    "class_meanings": {
+      "mep": "increasing",
+      "nox": "decreasing",
+      "bim": "constant",
+      "lud": "irregular"
+    },
+    "support_counts": {
+      "mep": 25,
+      "lud": 25,
+      "bim": 25,
+      "nox": 25
+    },
+    "query_counts": {
+      "nox": 3,
+      "mep": 2,
+      "lud": 2,
+      "bim": 3
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T34",
+    "classes": [
+      "lud",
+      "wug"
+    ],
+    "n_support": 3,
+    "n_query": 10,
+    "family": "sequence",
+    "name": "palindrome detection",
+    "program": "EQUAL(sequence, REVERSE(sequence))",
+    "complexity": 2,
+    "class_meanings": {
+      "wug": false,
+      "lud": true
+    },
+    "support_counts": {
+      "wug": 2,
+      "lud": 1
+    },
+    "query_counts": {
+      "wug": 5,
+      "lud": 5
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T35",
+    "classes": [
+      "dax",
+      "mep",
+      "tav",
+      "zup"
+    ],
+    "n_support": 5,
+    "n_query": 10,
+    "family": "sequence",
+    "name": "missing periodic symbol (legend position)",
+    "program": "COMPLETE_PERIOD(sequence)",
+    "complexity": 2,
+    "class_meanings": {
+      "dax": 0,
+      "mep": 1,
+      "tav": 2,
+      "zup": 3
+    },
+    "support_counts": {
+      "zup": 1,
+      "tav": 1,
+      "mep": 2,
+      "dax": 1
+    },
+    "query_counts": {
+      "zup": 3,
+      "tav": 2,
+      "mep": 3,
+      "dax": 2
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T36",
+    "classes": [
+      "bim",
+      "fep",
+      "kiv",
+      "lud"
+    ],
+    "n_support": 75,
+    "n_query": 10,
+    "family": "transformation",
+    "name": "rotation between panels",
+    "program": "COMPARE_TRANSFORM(rotation, before, after)",
+    "complexity": 2,
+    "class_meanings": {
+      "fep": 0,
+      "lud": 90,
+      "kiv": 180,
+      "bim": 270
+    },
+    "support_counts": {
+      "lud": 19,
+      "fep": 19,
+      "kiv": 19,
+      "bim": 18
+    },
+    "query_counts": {
+      "fep": 3,
+      "lud": 3,
+      "kiv": 2,
+      "bim": 2
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T37",
+    "classes": [
+      "fep",
+      "lud",
+      "tav",
+      "zup"
+    ],
+    "n_support": 100,
+    "n_query": 10,
+    "family": "transformation",
+    "name": "translation between panels",
+    "program": "COMPARE_TRANSFORM(translation, before, after)",
+    "complexity": 2,
+    "class_meanings": {
+      "tav": "left",
+      "zup": "right",
+      "fep": "up",
+      "lud": "down"
+    },
+    "support_counts": {
+      "fep": 25,
+      "lud": 25,
+      "zup": 25,
+      "tav": 25
+    },
+    "query_counts": {
+      "fep": 2,
+      "lud": 2,
+      "zup": 3,
+      "tav": 3
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T38",
+    "classes": [
+      "mep",
+      "tav",
+      "wug"
+    ],
+    "n_support": 3,
+    "n_query": 10,
+    "family": "transformation",
+    "name": "scale between panels",
+    "program": "COMPARE_TRANSFORM(scale, before, after)",
+    "complexity": 2,
+    "class_meanings": {
+      "mep": "smaller",
+      "wug": "same",
+      "tav": "larger"
+    },
+    "support_counts": {
+      "wug": 1,
+      "tav": 1,
+      "mep": 1
+    },
+    "query_counts": {
+      "mep": 3,
+      "tav": 4,
+      "wug": 3
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T39",
+    "classes": [
+      "bim",
+      "mep",
+      "nox"
+    ],
+    "n_support": 5,
+    "n_query": 10,
+    "family": "transformation",
+    "name": "color between panels",
+    "program": "COMPARE_TRANSFORM(color, before, after)",
+    "complexity": 2,
+    "class_meanings": {
+      "bim": "same",
+      "mep": "cycle",
+      "nox": "invert"
+    },
+    "support_counts": {
+      "nox": 2,
+      "bim": 2,
+      "mep": 1
+    },
+    "query_counts": {
+      "mep": 3,
+      "bim": 3,
+      "nox": 4
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T40",
+    "classes": [
+      "kiv",
+      "wug",
+      "zup"
+    ],
+    "n_support": 10,
+    "n_query": 10,
+    "family": "transformation",
+    "name": "reflection between panels",
+    "program": "COMPARE_TRANSFORM(reflection, before, after)",
+    "complexity": 2,
+    "class_meanings": {
+      "zup": "none",
+      "wug": "horizontal",
+      "kiv": "vertical"
+    },
+    "support_counts": {
+      "kiv": 3,
+      "wug": 4,
+      "zup": 3
+    },
+    "query_counts": {
+      "kiv": 4,
+      "wug": 3,
+      "zup": 3
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T41",
+    "classes": [
+      "kiv",
+      "lud"
+    ],
+    "n_support": 100,
+    "n_query": 10,
+    "family": "anomaly",
+    "name": "shape inconsistency",
+    "program": "GREATER(COUNT_UNIQUE(shape), 1)",
+    "complexity": 2,
+    "class_meanings": {
+      "kiv": false,
+      "lud": true
+    },
+    "support_counts": {
+      "kiv": 50,
+      "lud": 50
+    },
+    "query_counts": {
+      "kiv": 5,
+      "lud": 5
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T42",
+    "classes": [
+      "mep",
+      "tav"
+    ],
+    "n_support": 3,
+    "n_query": 10,
+    "family": "anomaly",
+    "name": "color inconsistency",
+    "program": "GREATER(COUNT_UNIQUE(color), 1)",
+    "complexity": 2,
+    "class_meanings": {
+      "tav": false,
+      "mep": true
+    },
+    "support_counts": {
+      "mep": 2,
+      "tav": 1
+    },
+    "query_counts": {
+      "mep": 5,
+      "tav": 5
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T43",
+    "classes": [
+      "dax",
+      "kiv",
+      "tav"
+    ],
+    "n_support": 5,
+    "n_query": 10,
+    "family": "anomaly",
+    "name": "orientation outlier direction",
+    "program": "OUTLIER(orientation)",
+    "complexity": 1,
+    "class_meanings": {
+      "kiv": "none",
+      "tav": 0,
+      "dax": 90
+    },
+    "support_counts": {
+      "tav": 2,
+      "dax": 1,
+      "kiv": 2
+    },
+    "query_counts": {
+      "tav": 3,
+      "dax": 3,
+      "kiv": 4
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T44",
+    "classes": [
+      "bim",
+      "lud",
+      "tav"
+    ],
+    "n_support": 10,
+    "n_query": 10,
+    "family": "anomaly",
+    "name": "number of missing grid elements",
+    "program": "COUNT(FILTER(missing))",
+    "complexity": 2,
+    "class_meanings": {
+      "bim": 0,
+      "tav": 1,
+      "lud": 2
+    },
+    "support_counts": {
+      "lud": 3,
+      "bim": 4,
+      "tav": 3
+    },
+    "query_counts": {
+      "bim": 3,
+      "lud": 3,
+      "tav": 4
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T45",
+    "classes": [
+      "mep",
+      "nox",
+      "tav",
+      "wug"
+    ],
+    "n_support": 15,
+    "n_query": 10,
+    "family": "anomaly",
+    "name": "displaced element quadrant",
+    "program": "QUADRANT(OUTLIER(position))",
+    "complexity": 2,
+    "class_meanings": {
+      "tav": 0,
+      "wug": 2,
+      "nox": 6,
+      "mep": 8
+    },
+    "support_counts": {
+      "nox": 4,
+      "tav": 4,
+      "mep": 4,
+      "wug": 3
+    },
+    "query_counts": {
+      "nox": 3,
+      "tav": 3,
+      "mep": 2,
+      "wug": 2
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T46",
+    "classes": [
+      "dax",
+      "tav"
+    ],
+    "n_support": 3,
+    "n_query": 10,
+    "family": "topology",
+    "name": "marked endpoints connected",
+    "program": "CONNECTED(red, green)",
+    "complexity": 1,
+    "class_meanings": {
+      "tav": false,
+      "dax": true
+    },
+    "support_counts": {
+      "tav": 2,
+      "dax": 1
+    },
+    "query_counts": {
+      "dax": 5,
+      "tav": 5
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T47",
+    "classes": [
+      "dax",
+      "fep",
+      "nox",
+      "zup"
+    ],
+    "n_support": 5,
+    "n_query": 10,
+    "family": "topology",
+    "name": "number of graph components",
+    "program": "COUNT(COMPONENTS(graph))",
+    "complexity": 2,
+    "class_meanings": {
+      "dax": 1,
+      "nox": 2,
+      "fep": 3,
+      "zup": 4
+    },
+    "support_counts": {
+      "fep": 1,
+      "dax": 2,
+      "zup": 1,
+      "nox": 1
+    },
+    "query_counts": {
+      "nox": 3,
+      "zup": 3,
+      "fep": 2,
+      "dax": 2
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T48",
+    "classes": [
+      "nox",
+      "tav"
+    ],
+    "n_support": 10,
+    "n_query": 10,
+    "family": "topology",
+    "name": "path closure",
+    "program": "CLOSED(path)",
+    "complexity": 1,
+    "class_meanings": {
+      "tav": false,
+      "nox": true
+    },
+    "support_counts": {
+      "nox": 5,
+      "tav": 5
+    },
+    "query_counts": {
+      "nox": 5,
+      "tav": 5
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T49",
+    "classes": [
+      "dax",
+      "fep",
+      "wug",
+      "zup"
+    ],
+    "n_support": 15,
+    "n_query": 10,
+    "family": "topology",
+    "name": "number of enclosed holes",
+    "program": "COUNT(HOLES(mask))",
+    "complexity": 2,
+    "class_meanings": {
+      "fep": 0,
+      "wug": 1,
+      "zup": 2,
+      "dax": 3
+    },
+    "support_counts": {
+      "wug": 4,
+      "fep": 4,
+      "dax": 4,
+      "zup": 3
+    },
+    "query_counts": {
+      "zup": 2,
+      "dax": 2,
+      "fep": 3,
+      "wug": 3
+    },
+    "duplicate_retries": 0
+  },
+  {
+    "task_id": "T50",
+    "classes": [
+      "kiv",
+      "nox",
+      "zup"
+    ],
+    "n_support": 20,
+    "n_query": 10,
+    "family": "topology",
+    "name": "maximum graph node degree",
+    "program": "MAX(DEGREE(nodes))",
+    "complexity": 2,
+    "class_meanings": {
+      "kiv": 2,
+      "zup": 3,
+      "nox": 4
+    },
+    "support_counts": {
+      "nox": 7,
+      "zup": 7,
+      "kiv": 6
+    },
+    "query_counts": {
+      "zup": 3,
+      "kiv": 3,
+      "nox": 4
+    },
+    "duplicate_retries": 0
+  }
+]

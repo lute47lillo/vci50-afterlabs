@@ -1,0 +1,11 @@
+task_id,image,label
+T07,support/000.png,fep
+T07,support/001.png,nox
+T07,support/002.png,wug
+T07,support/003.png,tav
+T07,support/004.png,mep
+T07,support/005.png,nox
+T07,support/006.png,mep
+T07,support/007.png,wug
+T07,support/008.png,tav
+T07,support/009.png,fep

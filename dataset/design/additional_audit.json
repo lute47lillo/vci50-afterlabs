@@ -1,0 +1,410 @@
+{
+  "manifest_consistency": "passed",
+  "corner_probe_tasks": 50,
+  "corner_probe_accuracy": 0.322,
+  "corner_probe_chance": 0.3516666666666666,
+  "near_duplicate_threshold": 0.025,
+  "query_images_flagged": 9,
+  "per_task": [
+    {
+      "task_id": "T01",
+      "family": "recognition",
+      "corner_accuracy": 0.2,
+      "uniform_chance": 0.2,
+      "min_content_distance": 0.12480547314598447,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T02",
+      "family": "recognition",
+      "corner_accuracy": 0.3,
+      "uniform_chance": 0.2,
+      "min_content_distance": 0.08587597056132991,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T03",
+      "family": "recognition",
+      "corner_accuracy": 0.1,
+      "uniform_chance": 0.3333333333333333,
+      "min_content_distance": 0.10574474669339363,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T04",
+      "family": "recognition",
+      "corner_accuracy": 0.1,
+      "uniform_chance": 0.25,
+      "min_content_distance": 0.11625124236284676,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T05",
+      "family": "recognition",
+      "corner_accuracy": 0.4,
+      "uniform_chance": 0.25,
+      "min_content_distance": 0.11022786836366395,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T06",
+      "family": "numerical",
+      "corner_accuracy": 0.2,
+      "uniform_chance": 0.2,
+      "min_content_distance": 0.21031224992540148,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T07",
+      "family": "numerical",
+      "corner_accuracy": 0.1,
+      "uniform_chance": 0.2,
+      "min_content_distance": 0.2510829252355239,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T08",
+      "family": "numerical",
+      "corner_accuracy": 0.5,
+      "uniform_chance": 0.3333333333333333,
+      "min_content_distance": 0.2612041070209286,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T09",
+      "family": "numerical",
+      "corner_accuracy": 0.1,
+      "uniform_chance": 0.3333333333333333,
+      "min_content_distance": 0.2321568489074707,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T10",
+      "family": "numerical",
+      "corner_accuracy": 0.5,
+      "uniform_chance": 0.3333333333333333,
+      "min_content_distance": 0.19875709346083345,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T11",
+      "family": "spatial",
+      "corner_accuracy": 0.5,
+      "uniform_chance": 0.5,
+      "min_content_distance": 0.19382560675871288,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T12",
+      "family": "spatial",
+      "corner_accuracy": 0.4,
+      "uniform_chance": 0.5,
+      "min_content_distance": 0.1879664346681419,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T13",
+      "family": "spatial",
+      "corner_accuracy": 0.8,
+      "uniform_chance": 0.5,
+      "min_content_distance": 0.18300653361588073,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T14",
+      "family": "spatial",
+      "corner_accuracy": 0.4,
+      "uniform_chance": 0.3333333333333333,
+      "min_content_distance": 0.17954524134246397,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T15",
+      "family": "spatial",
+      "corner_accuracy": 0.1,
+      "uniform_chance": 0.3333333333333333,
+      "min_content_distance": 0.18361473083496094,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T16",
+      "family": "geometry",
+      "corner_accuracy": 0.2,
+      "uniform_chance": 0.25,
+      "min_content_distance": 0.19869281150199272,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T17",
+      "family": "geometry",
+      "corner_accuracy": 0.2,
+      "uniform_chance": 0.3333333333333333,
+      "min_content_distance": 0.1828912005704992,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T18",
+      "family": "geometry",
+      "corner_accuracy": 0.6,
+      "uniform_chance": 0.5,
+      "min_content_distance": 0.09349737728343291,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T19",
+      "family": "geometry",
+      "corner_accuracy": 0.4,
+      "uniform_chance": 0.5,
+      "min_content_distance": 0.18254724708763329,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T20",
+      "family": "geometry",
+      "corner_accuracy": 0.3,
+      "uniform_chance": 0.5,
+      "min_content_distance": 0.17738914489746094,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T21",
+      "family": "texture",
+      "corner_accuracy": 0.3,
+      "uniform_chance": 0.25,
+      "min_content_distance": 0.0,
+      "query_near_duplicate_flags": 2
+    },
+    {
+      "task_id": "T22",
+      "family": "texture",
+      "corner_accuracy": 0.3,
+      "uniform_chance": 0.3333333333333333,
+      "min_content_distance": 0.019975780024947577,
+      "query_near_duplicate_flags": 1
+    },
+    {
+      "task_id": "T23",
+      "family": "texture",
+      "corner_accuracy": 0.2,
+      "uniform_chance": 0.25,
+      "min_content_distance": 0.030977297473598172,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T24",
+      "family": "texture",
+      "corner_accuracy": 0.5,
+      "uniform_chance": 0.3333333333333333,
+      "min_content_distance": 0.042075546694473484,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T25",
+      "family": "texture",
+      "corner_accuracy": 0.4,
+      "uniform_chance": 0.3333333333333333,
+      "min_content_distance": 0.01866959035396576,
+      "query_near_duplicate_flags": 4
+    },
+    {
+      "task_id": "T26",
+      "family": "logic",
+      "corner_accuracy": 0.6,
+      "uniform_chance": 0.5,
+      "min_content_distance": 0.2437441689627511,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T27",
+      "family": "logic",
+      "corner_accuracy": 0.5,
+      "uniform_chance": 0.5,
+      "min_content_distance": 0.24663662170031056,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T28",
+      "family": "logic",
+      "corner_accuracy": 0.6,
+      "uniform_chance": 0.5,
+      "min_content_distance": 0.19980193629409326,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T29",
+      "family": "logic",
+      "corner_accuracy": 0.4,
+      "uniform_chance": 0.5,
+      "min_content_distance": 0.24427873315945478,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T30",
+      "family": "logic",
+      "corner_accuracy": 0.4,
+      "uniform_chance": 0.25,
+      "min_content_distance": 0.2746934496666774,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T31",
+      "family": "sequence",
+      "corner_accuracy": 0.1,
+      "uniform_chance": 0.5,
+      "min_content_distance": 0.0705038962825652,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T32",
+      "family": "sequence",
+      "corner_accuracy": 0.1,
+      "uniform_chance": 0.2,
+      "min_content_distance": 0.08037907600402833,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T33",
+      "family": "sequence",
+      "corner_accuracy": 0.0,
+      "uniform_chance": 0.25,
+      "min_content_distance": 0.037327524215456036,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T34",
+      "family": "sequence",
+      "corner_accuracy": 0.4,
+      "uniform_chance": 0.5,
+      "min_content_distance": 0.10353927792243238,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T35",
+      "family": "sequence",
+      "corner_accuracy": 0.3,
+      "uniform_chance": 0.25,
+      "min_content_distance": 0.12816810607910156,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T36",
+      "family": "transformation",
+      "corner_accuracy": 0.4,
+      "uniform_chance": 0.25,
+      "min_content_distance": 0.11945006765168288,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T37",
+      "family": "transformation",
+      "corner_accuracy": 0.1,
+      "uniform_chance": 0.25,
+      "min_content_distance": 0.0749851486899636,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T38",
+      "family": "transformation",
+      "corner_accuracy": 0.1,
+      "uniform_chance": 0.3333333333333333,
+      "min_content_distance": 0.17158072083084672,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T39",
+      "family": "transformation",
+      "corner_accuracy": 0.2,
+      "uniform_chance": 0.3333333333333333,
+      "min_content_distance": 0.14417034579861548,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T40",
+      "family": "transformation",
+      "corner_accuracy": 0.1,
+      "uniform_chance": 0.3333333333333333,
+      "min_content_distance": 0.16252008031626217,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T41",
+      "family": "anomaly",
+      "corner_accuracy": 0.2,
+      "uniform_chance": 0.5,
+      "min_content_distance": 0.026810076630231248,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T42",
+      "family": "anomaly",
+      "corner_accuracy": 0.6,
+      "uniform_chance": 0.5,
+      "min_content_distance": 0.11469636380093769,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T43",
+      "family": "anomaly",
+      "corner_accuracy": 0.3,
+      "uniform_chance": 0.3333333333333333,
+      "min_content_distance": 0.13149508833885193,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T44",
+      "family": "anomaly",
+      "corner_accuracy": 0.5,
+      "uniform_chance": 0.3333333333333333,
+      "min_content_distance": 0.08062744140625,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T45",
+      "family": "anomaly",
+      "corner_accuracy": 0.3,
+      "uniform_chance": 0.25,
+      "min_content_distance": 0.12489105860392252,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T46",
+      "family": "topology",
+      "corner_accuracy": 0.4,
+      "uniform_chance": 0.5,
+      "min_content_distance": 0.2179078652825154,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T47",
+      "family": "topology",
+      "corner_accuracy": 0.2,
+      "uniform_chance": 0.25,
+      "min_content_distance": 0.1959264356036519,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T48",
+      "family": "topology",
+      "corner_accuracy": 0.4,
+      "uniform_chance": 0.5,
+      "min_content_distance": 0.1917833752102322,
+      "query_near_duplicate_flags": 0
+    },
+    {
+      "task_id": "T49",
+      "family": "topology",
+      "corner_accuracy": 0.2,
+      "uniform_chance": 0.25,
+      "min_content_distance": 0.018867277329967867,
+      "query_near_duplicate_flags": 2
+    },
+    {
+      "task_id": "T50",
+      "family": "topology",
+      "corner_accuracy": 0.6,
+      "uniform_chance": 0.3333333333333333,
+      "min_content_distance": 0.18226394295132775,
+      "query_near_duplicate_flags": 0
+    }
+  ]
+}

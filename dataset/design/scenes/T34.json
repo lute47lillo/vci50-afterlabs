@@ -1,0 +1,431 @@
+[
+  {
+    "task_id": "T34",
+    "image": "support/000.png",
+    "label": "wug",
+    "class_index": 0,
+    "render_seed": 837277703,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        0,
+        0,
+        1,
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      "palette": [
+        "blue",
+        "purple",
+        "red",
+        "green"
+      ],
+      "shift": [
+        0,
+        3
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "ebc4e508be69a3951e367d7f321b5d5f815aaab195a542a68af4ae3b4fe48549",
+    "content_sha256": "c3c3fce6f94b59b238750f87a8c7eaf1b50b41f257de6486918a898b507a552f"
+  },
+  {
+    "task_id": "T34",
+    "image": "support/001.png",
+    "label": "lud",
+    "class_index": 1,
+    "render_seed": 2800298490,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "palette": [
+        "green",
+        "yellow",
+        "blue",
+        "red"
+      ],
+      "shift": [
+        5,
+        -5
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "81eda3f9980beea888da728f75a5f74ee991d47b97c07cd5b14364ae909da3d8",
+    "content_sha256": "601707bca14181d5c115881bec30cb2c18d8ef644fd0c11817b1712eb413290f"
+  },
+  {
+    "task_id": "T34",
+    "image": "support/002.png",
+    "label": "wug",
+    "class_index": 0,
+    "render_seed": 2914823181,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "palette": [
+        "green",
+        "yellow",
+        "purple",
+        "red"
+      ],
+      "shift": [
+        -5,
+        0
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "856d1827563961f6f463ad23adb7c89827791840fb8883c6f0b4d7a438ccde86",
+    "content_sha256": "2d3e773f3170f43baee3062c9686de90b3b3b25a4a584e5ad6a103c61fd5c983"
+  },
+  {
+    "task_id": "T34",
+    "image": "query/000.png",
+    "label": "wug",
+    "class_index": 0,
+    "render_seed": 4291640238,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0,
+        0
+      ],
+      "palette": [
+        "red",
+        "yellow",
+        "blue",
+        "purple"
+      ],
+      "shift": [
+        -3,
+        -6
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "28bcb69c5d12fdacbfa8455b21dd28840061d65e5a2fc05ec41b9bd97f129715",
+    "content_sha256": "2e94a12b59495952036238c2f4771a995838204146c1acfeaca9e398639399d3"
+  },
+  {
+    "task_id": "T34",
+    "image": "query/001.png",
+    "label": "wug",
+    "class_index": 0,
+    "render_seed": 136517305,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        2,
+        0,
+        1,
+        3,
+        2,
+        0,
+        1
+      ],
+      "palette": [
+        "blue",
+        "red",
+        "yellow",
+        "purple"
+      ],
+      "shift": [
+        -4,
+        4
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "0cc13dc392fc168c29e961d95c2bfd0d2c07500012a7e0c703496a0c8fddc246",
+    "content_sha256": "eacc4c686befcb64f06c921c6f3980b04a988765214ac8362f5cd72584afa42c"
+  },
+  {
+    "task_id": "T34",
+    "image": "query/002.png",
+    "label": "lud",
+    "class_index": 1,
+    "render_seed": 2840662118,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        2,
+        3,
+        2,
+        2,
+        3,
+        2,
+        3
+      ],
+      "palette": [
+        "green",
+        "purple",
+        "yellow",
+        "blue"
+      ],
+      "shift": [
+        -5,
+        1
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "bd1c84f04568f34237da74ff470c620747e5278795c9ca9ce1ef1fdca9d4a026",
+    "content_sha256": "4ac51754266daf3e3cc1e6f90d9fa06542210eadbc8458658bdd5f487a894ac4"
+  },
+  {
+    "task_id": "T34",
+    "image": "query/003.png",
+    "label": "lud",
+    "class_index": 1,
+    "render_seed": 3732765594,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "palette": [
+        "blue",
+        "purple",
+        "red",
+        "yellow"
+      ],
+      "shift": [
+        6,
+        -5
+      ],
+      "radius": 8
+    },
+    "pixel_sha256": "792841aab602ff96d85e044b34dfb656fcdddf638f632793aff975588aac1aae",
+    "content_sha256": "3a27243d8e4bcdbfa3446fd098c2e47b0b152f01721d02cd5799b26e8d75ea85"
+  },
+  {
+    "task_id": "T34",
+    "image": "query/004.png",
+    "label": "wug",
+    "class_index": 0,
+    "render_seed": 1495222713,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "palette": [
+        "red",
+        "yellow",
+        "blue",
+        "green"
+      ],
+      "shift": [
+        -5,
+        -2
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "7e37ab83b694d7c4ace5b2efa9c9ed056f828814f516b09a95595f041b5e9f6e",
+    "content_sha256": "656910cbf8f8327f5ba71f6dd8e637be6bcd00de0c556fd2d725868335e76905"
+  },
+  {
+    "task_id": "T34",
+    "image": "query/005.png",
+    "label": "wug",
+    "class_index": 0,
+    "render_seed": 3943579046,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "palette": [
+        "blue",
+        "red",
+        "yellow",
+        "purple"
+      ],
+      "shift": [
+        6,
+        -3
+      ],
+      "radius": 12
+    },
+    "pixel_sha256": "a0de9d3e5737721db3f87a9bfefb4c8b51c533b310d23004e722f0887e24c740",
+    "content_sha256": "07a401a14d65a259d1688885548c427e1239cc0118069d35524499f406e905e6"
+  },
+  {
+    "task_id": "T34",
+    "image": "query/006.png",
+    "label": "lud",
+    "class_index": 1,
+    "render_seed": 2103486122,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        2,
+        3,
+        0,
+        3,
+        3,
+        0,
+        3,
+        2
+      ],
+      "palette": [
+        "red",
+        "green",
+        "blue",
+        "yellow"
+      ],
+      "shift": [
+        1,
+        1
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "26cb2d85833b93ecdcf1d4d2ad268de1936089e51e492f2138cf7ba667e14900",
+    "content_sha256": "3ebf63d96c2f8893aa535be6596baf4c309b34b0cea21dba7049954a3da2b323"
+  },
+  {
+    "task_id": "T34",
+    "image": "query/007.png",
+    "label": "wug",
+    "class_index": 0,
+    "render_seed": 3815766695,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "palette": [
+        "purple",
+        "blue",
+        "red",
+        "yellow"
+      ],
+      "shift": [
+        4,
+        -6
+      ],
+      "radius": 10
+    },
+    "pixel_sha256": "d228c879afe64236e6da85fffa62fd71394468fec7b5ab8a7acb357ca11fbfc8",
+    "content_sha256": "d38fe77627ae0a7c43fa4c1cb0f5306036eaf0e2081d1330f05e6297a18978c8"
+  },
+  {
+    "task_id": "T34",
+    "image": "query/008.png",
+    "label": "lud",
+    "class_index": 1,
+    "render_seed": 282162347,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        1,
+        2,
+        1,
+        3,
+        3,
+        1,
+        2,
+        1
+      ],
+      "palette": [
+        "blue",
+        "purple",
+        "yellow",
+        "red"
+      ],
+      "shift": [
+        -2,
+        2
+      ],
+      "radius": 9
+    },
+    "pixel_sha256": "daa4aa4910533981d0c900eac69b0d0d8a34158191a56d38778acf6e4158543c",
+    "content_sha256": "3f0a83529fe339ef06d4c74637efc8a857fff3e809eeddad917afa866b471d59"
+  },
+  {
+    "task_id": "T34",
+    "image": "query/009.png",
+    "label": "lud",
+    "class_index": 1,
+    "render_seed": 1825430951,
+    "scene": {
+      "kind": "symbols",
+      "seq": [
+        3,
+        0,
+        1,
+        2,
+        2,
+        1,
+        0,
+        3
+      ],
+      "palette": [
+        "red",
+        "purple",
+        "yellow",
+        "green"
+      ],
+      "shift": [
+        3,
+        -2
+      ],
+      "radius": 11
+    },
+    "pixel_sha256": "6c2327db7875800dcb8ee248991905deead57c4e72fbcaf159639ed2be676874",
+    "content_sha256": "9fec6e536ef4c65e8f9989cb8b1752d42b5947bcf282be0bda6875965b761bca"
+  }
+]

@@ -1,0 +1,2252 @@
+[
+  {
+    "task_id": "T45",
+    "image": "support/000.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 2792480467,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 16,
+          "dy": -12,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -9,
+        -6
+      ]
+    },
+    "pixel_sha256": "92da6d9ed2bf0050dfebc24b716a00b45b22152ab5de9d92c6db50ff1346c822",
+    "content_sha256": "cc24bdf265869527d67b2dc45a9e00a36e195184a0a7c686798ba29144e7d5b5"
+  },
+  {
+    "task_id": "T45",
+    "image": "support/001.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 3165112495,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 16,
+          "dy": -12,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        0,
+        -5
+      ]
+    },
+    "pixel_sha256": "8afd882f75a3bf19985d26dac4d67505c7bf9e04cb3972acf136858f7ed493dc",
+    "content_sha256": "5868fc941da70e06d599e5127b74387276b847dd8e780021945c8e1ffc3b1821"
+  },
+  {
+    "task_id": "T45",
+    "image": "support/002.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 195342378,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "green",
+          "angle": 0,
+          "dx": 16,
+          "dy": -12,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -5,
+        -5
+      ]
+    },
+    "pixel_sha256": "d0df52a21f0ee8c8cf329b0cfc93375cbf2fd5358fdd69fabe5fd7cc96812c16",
+    "content_sha256": "c0d633d2b41b24be087f857ea38a898cc422000fa57b5d87d6506130f7ea02e1"
+  },
+  {
+    "task_id": "T45",
+    "image": "support/003.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 1502942384,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "yellow",
+          "angle": 0,
+          "dx": -16,
+          "dy": -12,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -9,
+        2
+      ]
+    },
+    "pixel_sha256": "0862f9e1bf3ad4b4b16f3be9ff5253d62979c4b82ed4b7e531781d942128ec55",
+    "content_sha256": "41c7406a7a06cff2eb0f99fba4038c08b1a9e60b49ef7b2445457a2f9332b347"
+  },
+  {
+    "task_id": "T45",
+    "image": "support/004.png",
+    "label": "wug",
+    "class_index": 1,
+    "render_seed": 205582441,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 16,
+          "dy": 12,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        8,
+        5
+      ]
+    },
+    "pixel_sha256": "33bd69ebcf0109c88348503c81302abc66f2d3e05b8cf8dd2760a8ee2b156104",
+    "content_sha256": "3059970ec3c94783b29b1aa0fc69fd4e5f7980e5fea64def9738c8bb7538e280"
+  },
+  {
+    "task_id": "T45",
+    "image": "support/005.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 1037985522,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": -16,
+          "dy": -12,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        0,
+        -3
+      ]
+    },
+    "pixel_sha256": "de4c6f54028b79bc97eeec779d0751e1723c0c691c7263e13d98f39e883541ae",
+    "content_sha256": "01ae86e6b971752e4eac05526ecbb0ce6196ec852b2bf0b4ebf3c105398747ce"
+  },
+  {
+    "task_id": "T45",
+    "image": "support/006.png",
+    "label": "wug",
+    "class_index": 1,
+    "render_seed": 802978443,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 0,
+          "dx": 16,
+          "dy": -12,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        1,
+        3
+      ]
+    },
+    "pixel_sha256": "89e94b655018c6cedc7e50e2af95f568e1c901a9804a841670cd33876200f16a",
+    "content_sha256": "03febeef5546786bf1ac48211cfa0a2421af5ad68d6bc120a61e0d9884cd2217"
+  },
+  {
+    "task_id": "T45",
+    "image": "support/007.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 3833200522,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": -16,
+          "dy": 12,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -1,
+        4
+      ]
+    },
+    "pixel_sha256": "2592f2d189f939db1f2de31bd9a1836f24c6fafa5590c70b9aa3c16cad14d7c5",
+    "content_sha256": "caa7d0c1ab97563a63594552e4679d54d7a1717f14894065b662be6247ef90a2"
+  },
+  {
+    "task_id": "T45",
+    "image": "support/008.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 2323033355,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 16,
+          "dy": -12,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "yellow",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -5,
+        -2
+      ]
+    },
+    "pixel_sha256": "95719c45f58fc55b5e9787c0e674d8c50dc6052daf8fdb3b27cfd8ca0b203fc1",
+    "content_sha256": "95eb526aa0a1183bbdb99bc294f171b717476ccb8dbc1f12faf1e7f3ef677856"
+  },
+  {
+    "task_id": "T45",
+    "image": "support/009.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 3678671683,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": -16,
+          "dy": 12,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "red",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -8,
+        0
+      ]
+    },
+    "pixel_sha256": "be4d6c2e3b0c3d7fdbfa1fd2d3935985b57cae0d603622e2c306767ccddc6911",
+    "content_sha256": "2ac0606a1074e549dd3a56a626ed10ef685412ccd4182bcf053d3427c0885346"
+  },
+  {
+    "task_id": "T45",
+    "image": "support/010.png",
+    "label": "wug",
+    "class_index": 1,
+    "render_seed": 1730136043,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 16,
+          "dy": -12,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -2,
+        -3
+      ]
+    },
+    "pixel_sha256": "120c71b40a0703669d0b5398ed06e3a680e148d1d36a64eb14330380e7a80547",
+    "content_sha256": "06760b02fa5d409bac702e6bcccfed13d7ea0c61ba5251fc47409ce9c3c12346"
+  },
+  {
+    "task_id": "T45",
+    "image": "support/011.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 3843895907,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "dx": 16,
+          "dy": -12,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        9,
+        0
+      ]
+    },
+    "pixel_sha256": "d60ed36f2c30b4a2e7fdcac1eb2adb893458a3ca37d42cabb674460cad1842e7",
+    "content_sha256": "99b896ca493045ed71cc73a08fa42581b7b4699e10fc6499f4d051a23bfbe6e5"
+  },
+  {
+    "task_id": "T45",
+    "image": "support/012.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 1634716933,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 16,
+          "dy": -12,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        7,
+        -7
+      ]
+    },
+    "pixel_sha256": "91dea720762ff6d1459cc0f28508254496fd76f04c1b8d0f378ddea104410153",
+    "content_sha256": "7b73c361f5ffdb22f0365ef2da350a3ffa60c98249b8ee4ef122bb23f0ab8158"
+  },
+  {
+    "task_id": "T45",
+    "image": "support/013.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 4007517069,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "circle",
+          "color": "blue",
+          "angle": 90,
+          "dx": 16,
+          "dy": -12,
+          "missing": false
+        }
+      ],
+      "shift": [
+        3,
+        7
+      ]
+    },
+    "pixel_sha256": "ee504848084a4f67a2ae983f7e0f9d9d2796bfdbac678ecc9a19205f698de973",
+    "content_sha256": "3aaa93fc165e0ebab59deedf9913ef3f935eb7106d88ed5db7df92a3f34cfbdb"
+  },
+  {
+    "task_id": "T45",
+    "image": "support/014.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 3560574559,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 90,
+          "dx": 16,
+          "dy": -12,
+          "missing": false
+        }
+      ],
+      "shift": [
+        8,
+        2
+      ]
+    },
+    "pixel_sha256": "5d50369ad2c729ad2ec790d14a5fd675d1f7f122f19390ee8a4855c27cdf2f08",
+    "content_sha256": "b3ef6b1d3c979a1273b90a8ea204f8aa8fb302eb9bc3f654cb7aae8aebddec3d"
+  },
+  {
+    "task_id": "T45",
+    "image": "query/000.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 1679549536,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 16,
+          "dy": -12,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -9,
+        -3
+      ]
+    },
+    "pixel_sha256": "d68918da2e36cc976313553817142f3cf65c2033ea668ab8eb64d43eb8d0dafd",
+    "content_sha256": "d5cdc943e8a7f85de92c2484fc41689341b7462ebe0dd2b865cc46fa8a836125"
+  },
+  {
+    "task_id": "T45",
+    "image": "query/001.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 2294116607,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": -16,
+          "dy": -12,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -5,
+        -6
+      ]
+    },
+    "pixel_sha256": "c229cc4a977f9eb8134ef910912bb2580113cdc01b630ae1efce32ffe4fcb9cf",
+    "content_sha256": "896c22fcc7c6fafb68e879e5936d68bc33593bf6b893ffe55984ac445e9687a4"
+  },
+  {
+    "task_id": "T45",
+    "image": "query/002.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 3460137625,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": -16,
+          "dy": -12,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        2,
+        -3
+      ]
+    },
+    "pixel_sha256": "4fc7fea0cfa8b672952304c2719baad429fa163805bbd790433e70b18b1cd130",
+    "content_sha256": "2f02317757184a57b022ba1899c8099071d7ef5378bb48823dbc4d08cbfa948e"
+  },
+  {
+    "task_id": "T45",
+    "image": "query/003.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 3035494634,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": -16,
+          "dy": -12,
+          "missing": false
+        }
+      ],
+      "shift": [
+        0,
+        -6
+      ]
+    },
+    "pixel_sha256": "d147d7ae25a6d3af95c9f9899f48317eec51f6163891055e2e75c4f356e050f4",
+    "content_sha256": "803d691b898e0fae0d72e6c7d2cfe372f7ac75ecb9056da5a96fead754661661"
+  },
+  {
+    "task_id": "T45",
+    "image": "query/004.png",
+    "label": "mep",
+    "class_index": 3,
+    "render_seed": 104410561,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "red",
+          "angle": 0,
+          "dx": -16,
+          "dy": -12,
+          "missing": false
+        }
+      ],
+      "shift": [
+        7,
+        1
+      ]
+    },
+    "pixel_sha256": "2bbd892290e24c1795abbee7179db6b0f56c39b6074ecbc9c1339a3a2a16e841",
+    "content_sha256": "5589821d580ed07c1ae9b6f873e9901669b616acdf44eeb374d6781859df1b80"
+  },
+  {
+    "task_id": "T45",
+    "image": "query/005.png",
+    "label": "wug",
+    "class_index": 1,
+    "render_seed": 4039858418,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 16,
+          "dy": -12,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "purple",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        5,
+        1
+      ]
+    },
+    "pixel_sha256": "7ef7b502db5e30a690e7c66f21892cb8e16fec7c580c0fd04cffa910d914c0c3",
+    "content_sha256": "c250afd8091c2d96d1b31f26721c94faa04f7b44f2c0f6d33f461e61524db83e"
+  },
+  {
+    "task_id": "T45",
+    "image": "query/006.png",
+    "label": "wug",
+    "class_index": 1,
+    "render_seed": 326441617,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": -16,
+          "dy": -12,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        1,
+        1
+      ]
+    },
+    "pixel_sha256": "01fd9732ef17e6a67cd0599c0bd0f02f3b8268be47a0fbb2c9c9fdd679fcfe24",
+    "content_sha256": "5877f3c78be9e93ef00073458c9eaa4ffd7863028a520791b5d35a5e64eae95d"
+  },
+  {
+    "task_id": "T45",
+    "image": "query/007.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 487201040,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 16,
+          "dy": 12,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "green",
+          "angle": 0,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -5,
+        -9
+      ]
+    },
+    "pixel_sha256": "670dea90ee36527798c999d5b517344c947f2a99ecdb76797c5adea5cf0f0eff",
+    "content_sha256": "1ed016de39df2863a7e499b68ee24ed31b600aff528a5c8963cec5ed028dfc36"
+  },
+  {
+    "task_id": "T45",
+    "image": "query/008.png",
+    "label": "tav",
+    "class_index": 0,
+    "render_seed": 3459202073,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 90,
+          "dx": -16,
+          "dy": -12,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "triangle",
+          "color": "green",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -3,
+        3
+      ]
+    },
+    "pixel_sha256": "9dc0ac06e80bcc93161ed7a0c7a8ac162f025e85cfbf9ca680a320a587a4cd16",
+    "content_sha256": "4a081ef08f75677fa62ad8e727af3a1e5e5af7697f0923f60b314747a24d4269"
+  },
+  {
+    "task_id": "T45",
+    "image": "query/009.png",
+    "label": "nox",
+    "class_index": 2,
+    "render_seed": 2618096464,
+    "scene": {
+      "kind": "displaced",
+      "cells": [
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 16,
+          "dy": -12,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        },
+        {
+          "shape": "square",
+          "color": "blue",
+          "angle": 90,
+          "dx": 0,
+          "dy": 0,
+          "missing": false
+        }
+      ],
+      "shift": [
+        -1,
+        1
+      ]
+    },
+    "pixel_sha256": "adeda684ff3cc6021250cac0c11e32fc4859e417222d706a72c92120983c5853",
+    "content_sha256": "09d45be3811d87f3a2b35ef99d911b253761b71acf1e5494b7451e1d5d4a8517"
+  }
+]

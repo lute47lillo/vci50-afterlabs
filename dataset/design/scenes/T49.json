@@ -1,0 +1,505 @@
+[
+  {
+    "task_id": "T49",
+    "image": "support/000.png",
+    "label": "wug",
+    "class_index": 1,
+    "render_seed": 1554527543,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        2
+      ],
+      "color": "red",
+      "shift": [
+        -1,
+        -2
+      ]
+    },
+    "pixel_sha256": "04cc0eda00fe2c9e70544934485ff0f7e59eb2e3eb6a94ad359b7222f941b262",
+    "content_sha256": "1db24d450a453cc16215cd3110c52b2186fac91cab1fae631f5dc695760bb189"
+  },
+  {
+    "task_id": "T49",
+    "image": "support/001.png",
+    "label": "wug",
+    "class_index": 1,
+    "render_seed": 306388016,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        1
+      ],
+      "color": "purple",
+      "shift": [
+        -4,
+        4
+      ]
+    },
+    "pixel_sha256": "78bdc91c01d931378e17877a7215fc136392ae1e66cf13810ebab03b32f9073b",
+    "content_sha256": "7d83f9a136455e8e599cce195851dfae580ccbcf958dc4deae4631e178a645a0"
+  },
+  {
+    "task_id": "T49",
+    "image": "support/002.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 4230339231,
+    "scene": {
+      "kind": "holes",
+      "holes": [],
+      "color": "blue",
+      "shift": [
+        1,
+        -6
+      ]
+    },
+    "pixel_sha256": "bedeb4347beeed4c0ecdd95cc59b8a9a6a938f6f902d625ca5507deaa2c4ac20",
+    "content_sha256": "b7630c05538d75c0daaf8f2907e57dd8c9a9c55c8099ceee1252f1e8582be3da"
+  },
+  {
+    "task_id": "T49",
+    "image": "support/003.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 2054150737,
+    "scene": {
+      "kind": "holes",
+      "holes": [],
+      "color": "green",
+      "shift": [
+        -5,
+        3
+      ]
+    },
+    "pixel_sha256": "5a817ea17ff3a7d124373f87ff929f78c41956d23e6714a119d81ccf34d8c931",
+    "content_sha256": "9e629ccffabc90115d650b1feaa7ba21584aae79cb726ab330c6fc7832796c3d"
+  },
+  {
+    "task_id": "T49",
+    "image": "support/004.png",
+    "label": "dax",
+    "class_index": 3,
+    "render_seed": 3655641691,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        1,
+        2,
+        0
+      ],
+      "color": "green",
+      "shift": [
+        -7,
+        -4
+      ]
+    },
+    "pixel_sha256": "3ae5ed02ea441c2e248dd7af4925eb3221ab08c6a808d3e12e951701944b72a6",
+    "content_sha256": "a61e98b582da9d9464ff6830ead532d3fbc74bee3af9dba4f6845a023b2e11ad"
+  },
+  {
+    "task_id": "T49",
+    "image": "support/005.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 3858587151,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        1,
+        2
+      ],
+      "color": "purple",
+      "shift": [
+        2,
+        -5
+      ]
+    },
+    "pixel_sha256": "c311a3de818e2a298ba015d0ed7fee21d429ed2eab5fe9fa0dec4ff50bf4fa4c",
+    "content_sha256": "4c4bc1c094923d899bc2a18d21edeaad867bf20eeb2dc7d737f3d3b1f9bf5aa8"
+  },
+  {
+    "task_id": "T49",
+    "image": "support/006.png",
+    "label": "dax",
+    "class_index": 3,
+    "render_seed": 1754756930,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        3,
+        0,
+        2
+      ],
+      "color": "yellow",
+      "shift": [
+        4,
+        3
+      ]
+    },
+    "pixel_sha256": "b9bd0c59bbe6abc168902331701c6185c07b12642ea117b12d62a67aab48080a",
+    "content_sha256": "a2147a33e1018e231a509349fa71a7437deb78046220b93304fdd7adace64ca1"
+  },
+  {
+    "task_id": "T49",
+    "image": "support/007.png",
+    "label": "wug",
+    "class_index": 1,
+    "render_seed": 3449616625,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        0
+      ],
+      "color": "green",
+      "shift": [
+        2,
+        -3
+      ]
+    },
+    "pixel_sha256": "1a2ffbe359d7aac0fbd3c48ad09d5a2aed43c0effa63704086a7a591282bb591",
+    "content_sha256": "aac2bd2a311674c9e842ee30c090ff6f4eb44c7a84abc047c1183e15ec3ceac1"
+  },
+  {
+    "task_id": "T49",
+    "image": "support/008.png",
+    "label": "wug",
+    "class_index": 1,
+    "render_seed": 3463502798,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        2
+      ],
+      "color": "yellow",
+      "shift": [
+        -5,
+        -8
+      ]
+    },
+    "pixel_sha256": "28f39b2f4492c6d28edbac0540a648f6a6818651088ab825ecb3eafd721cf0eb",
+    "content_sha256": "c27be5abab5730898feddf9f3726c8f2419dadc42f9ad4113b569a27cf696a7b"
+  },
+  {
+    "task_id": "T49",
+    "image": "support/009.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 3356993459,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        3,
+        1
+      ],
+      "color": "green",
+      "shift": [
+        0,
+        2
+      ]
+    },
+    "pixel_sha256": "2e9c50abf29f43626ab24ab10562d0eaa171e5d852a558bc780d9569fa1ad448",
+    "content_sha256": "8423d9dd6550ab25ce42b9a20d3bfecf25e7fdaa60f2ad37fd274741c113b06d"
+  },
+  {
+    "task_id": "T49",
+    "image": "support/010.png",
+    "label": "dax",
+    "class_index": 3,
+    "render_seed": 3747691473,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        0,
+        1,
+        3
+      ],
+      "color": "green",
+      "shift": [
+        -4,
+        5
+      ]
+    },
+    "pixel_sha256": "109242ec9934d226c31375bad6e991ae0823ba2ee0e01f7e8c0f6bb76af44bc9",
+    "content_sha256": "9da27a850c840aba45077e699954e18de0a9e31e0a98c0c45c4dc234e810be86"
+  },
+  {
+    "task_id": "T49",
+    "image": "support/011.png",
+    "label": "dax",
+    "class_index": 3,
+    "render_seed": 2001598206,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        3,
+        0,
+        1
+      ],
+      "color": "red",
+      "shift": [
+        7,
+        -1
+      ]
+    },
+    "pixel_sha256": "797eaaa177bdc9e5d50ae371df285a83a8f19ae00d6dfe1bfcea77f5b5b9dcdd",
+    "content_sha256": "d415f0fa25a6890eee55f12711c35b01ca1a8b36361382017235f4f42a8a1401"
+  },
+  {
+    "task_id": "T49",
+    "image": "support/012.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 3454242928,
+    "scene": {
+      "kind": "holes",
+      "holes": [],
+      "color": "blue",
+      "shift": [
+        -2,
+        -4
+      ]
+    },
+    "pixel_sha256": "4bb83efa259b9b7ab214b854d4e2dc8815cbc4b0456a214db7f4d0c4ef6c94e9",
+    "content_sha256": "7fe64c855b264b667475b777dd88d5e2282ec4ca0f85751940e372672c92a8c6"
+  },
+  {
+    "task_id": "T49",
+    "image": "support/013.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 88710826,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        2,
+        3
+      ],
+      "color": "yellow",
+      "shift": [
+        8,
+        8
+      ]
+    },
+    "pixel_sha256": "da8c3571410c7b0ebc8fca0e2a311868db10c541aa4ba6f1ced6d57d5db62c76",
+    "content_sha256": "2b6178a45fd62da00992ed7fbabcc133b6ca31e2dff50a9bbee24d674aae51f6"
+  },
+  {
+    "task_id": "T49",
+    "image": "support/014.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 1362201652,
+    "scene": {
+      "kind": "holes",
+      "holes": [],
+      "color": "red",
+      "shift": [
+        7,
+        1
+      ]
+    },
+    "pixel_sha256": "2bbe10d9783d45c90f29a1bc9f40e4f7ffd1cd1354562f5765f79736a5c1c8a7",
+    "content_sha256": "22bb01c9c98a0c5486d3a9044d877580c1583049a6b207f698a1d89ed011d407"
+  },
+  {
+    "task_id": "T49",
+    "image": "query/000.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 1745865309,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        1,
+        2
+      ],
+      "color": "green",
+      "shift": [
+        -3,
+        5
+      ]
+    },
+    "pixel_sha256": "42996f66802ef095c9246351a88c08421a998539a96fffaaec5722fcaed506c5",
+    "content_sha256": "6dcd181863ed256b7d17916dfa12cb2242d5a2b1e2f15480d1b69f2316433584"
+  },
+  {
+    "task_id": "T49",
+    "image": "query/001.png",
+    "label": "zup",
+    "class_index": 2,
+    "render_seed": 308086560,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        1,
+        2
+      ],
+      "color": "red",
+      "shift": [
+        1,
+        6
+      ]
+    },
+    "pixel_sha256": "6dba7cd63ddd3f9369d5cba5b253f3ce433a9ce141a0a56d6c5d45789f6191cd",
+    "content_sha256": "0d61d9ef69c0baf47dc0c6497ebedac58477bb98944fbdb591a64bec57cfa992"
+  },
+  {
+    "task_id": "T49",
+    "image": "query/002.png",
+    "label": "dax",
+    "class_index": 3,
+    "render_seed": 826712807,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        0,
+        3,
+        2
+      ],
+      "color": "yellow",
+      "shift": [
+        4,
+        5
+      ]
+    },
+    "pixel_sha256": "9775fd5ff258759b6de428f2650125b89f397bc192e5505f301feaf10a111e1b",
+    "content_sha256": "2249c243a06ffaeeb3e09d8667c56b342901f607bcf613a6859ba29ee9f5fac4"
+  },
+  {
+    "task_id": "T49",
+    "image": "query/003.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 927600435,
+    "scene": {
+      "kind": "holes",
+      "holes": [],
+      "color": "green",
+      "shift": [
+        -6,
+        7
+      ]
+    },
+    "pixel_sha256": "210fe992033ea458c75aa775d70c04f47cd4b506e239a10143ca7289bd6e431e",
+    "content_sha256": "f601b879a5716761dcc9bab1f1897be202ae38e230a7c4d2e4915f03b7e4b3fb"
+  },
+  {
+    "task_id": "T49",
+    "image": "query/004.png",
+    "label": "wug",
+    "class_index": 1,
+    "render_seed": 3741633139,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        2
+      ],
+      "color": "purple",
+      "shift": [
+        -4,
+        7
+      ]
+    },
+    "pixel_sha256": "6e5eb6f61d9969a9a3ed23622beddb717ad0055492b79233eb7eb235e629f9cb",
+    "content_sha256": "36fa08439450a8b70190a74dc146fdd625bd8e45fd7c0e82cb51329734f7eda1"
+  },
+  {
+    "task_id": "T49",
+    "image": "query/005.png",
+    "label": "wug",
+    "class_index": 1,
+    "render_seed": 226397293,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        0
+      ],
+      "color": "red",
+      "shift": [
+        4,
+        -7
+      ]
+    },
+    "pixel_sha256": "e7495ed43315df6cb3e055995d0174da4f724532585b73d136dc65a67224b2b0",
+    "content_sha256": "73ee0939f95c07d85f69ff9ae41643843dae4a9d94ab56881e1af799583ef65c"
+  },
+  {
+    "task_id": "T49",
+    "image": "query/006.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 3111158664,
+    "scene": {
+      "kind": "holes",
+      "holes": [],
+      "color": "green",
+      "shift": [
+        8,
+        -3
+      ]
+    },
+    "pixel_sha256": "7910820e3c35a9fd28d371211a7da22b91af6f7d48d9bde7fcff289d56fb5180",
+    "content_sha256": "b5e74bd6a1cc4577780bfad23c6d1a65d24a7b2f9a759f9fa3929b68a982c81a"
+  },
+  {
+    "task_id": "T49",
+    "image": "query/007.png",
+    "label": "dax",
+    "class_index": 3,
+    "render_seed": 2477431051,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        1,
+        2,
+        3
+      ],
+      "color": "yellow",
+      "shift": [
+        2,
+        3
+      ]
+    },
+    "pixel_sha256": "3d132ef0cc013a152fa155de1f611fb25c3e32bc1a0682f129b0a59684a489f3",
+    "content_sha256": "96574b335fe3b7426237a5824b95627f0d40d995df90d102877ded3636a99d06"
+  },
+  {
+    "task_id": "T49",
+    "image": "query/008.png",
+    "label": "fep",
+    "class_index": 0,
+    "render_seed": 604152782,
+    "scene": {
+      "kind": "holes",
+      "holes": [],
+      "color": "green",
+      "shift": [
+        -7,
+        4
+      ]
+    },
+    "pixel_sha256": "ec185f15e4e607c5cc9d4763032a33e84f3c3f3317b3c44352eb818822293c7b",
+    "content_sha256": "479b8293ce0d46fd33e7da2eaf26084b5bd4c3b86336d6547718d55dc684e4a0"
+  },
+  {
+    "task_id": "T49",
+    "image": "query/009.png",
+    "label": "wug",
+    "class_index": 1,
+    "render_seed": 2301965202,
+    "scene": {
+      "kind": "holes",
+      "holes": [
+        1
+      ],
+      "color": "green",
+      "shift": [
+        -6,
+        -8
+      ]
+    },
+    "pixel_sha256": "04a6eaa065d420baccb3ce0995b46b19f5e372252a3f0785e45726cb73d7be3f",
+    "content_sha256": "23251cc52a811f3e71283cf8c6fb674ce4b51f734fbec67bb8f18d7ffcb0c8fd"
+  }
+]
