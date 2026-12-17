@@ -1,0 +1,283 @@
+{
+  "learners": [
+    "cnn",
+    "features",
+    "retrieval",
+    "finetune",
+    "meta_icl"
+  ],
+  "budgets": [
+    3,
+    5,
+    10,
+    15,
+    20,
+    25,
+    50,
+    75,
+    100
+  ],
+  "runs": 20,
+  "seed": 2026,
+  "n_tasks": 50,
+  "n_query": 10,
+  "bootstrap": 10000,
+  "bootstrap_seed": 2026,
+  "dataset_sha256": "0333aa3e9f4109f2ac5c4423e1aef180f860ed7eb301248af9e4e584cf27f20d",
+  "scoring_sha256": "cf3897f0efdec6206c792fe8b0b4653c83606064d4c841c9c1789795bc2a6442",
+  "design_sha256": "5aebd377c5f8a87488e715c1cca61e9b8b15b2d677f66c19ee5f32691376f1a1",
+  "learner_configs": {
+    "cnn": {
+      "learner": "cnn",
+      "dataset_sha256": "0333aa3e9f4109f2ac5c4423e1aef180f860ed7eb301248af9e4e584cf27f20d",
+      "budgets": [
+        3,
+        5,
+        10,
+        15,
+        20,
+        25,
+        50,
+        75,
+        100
+      ],
+      "runs": 20,
+      "seed": 2026,
+      "task_count": 50,
+      "query_count": 10,
+      "device": "cuda",
+      "cpu_threads": 1,
+      "platform": "Linux-5.14.0-687.25.1.el9_8.x86_64-x86_64-with-glibc2.34",
+      "python": "3.11.18",
+      "versions": {
+        "torch": "2.7.1+cu128",
+        "torchvision": "0.22.1+cu128",
+        "numpy": "2.4.6",
+        "Pillow": "13.0.0",
+        "scikit-learn": "1.9.1",
+        "requests": "2.34.2"
+      },
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "steps": 25,
+      "lr": 0.003,
+      "image_size": 64
+    },
+    "features": {
+      "learner": "features",
+      "dataset_sha256": "0333aa3e9f4109f2ac5c4423e1aef180f860ed7eb301248af9e4e584cf27f20d",
+      "budgets": [
+        3,
+        5,
+        10,
+        15,
+        20,
+        25,
+        50,
+        75,
+        100
+      ],
+      "runs": 20,
+      "seed": 2026,
+      "task_count": 50,
+      "query_count": 10,
+      "device": "cuda",
+      "cpu_threads": 1,
+      "platform": "Linux-5.14.0-687.25.1.el9_8.x86_64-x86_64-with-glibc2.34",
+      "python": "3.11.18",
+      "versions": {
+        "torch": "2.7.1+cu128",
+        "torchvision": "0.22.1+cu128",
+        "numpy": "2.4.6",
+        "Pillow": "13.0.0",
+        "scikit-learn": "1.9.1",
+        "requests": "2.34.2"
+      },
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "backbone": "resnet18",
+      "weights": "IMAGENET1K_V1",
+      "image_size": 224,
+      "logreg_c": 1.0
+    },
+    "retrieval": {
+      "learner": "retrieval",
+      "dataset_sha256": "0333aa3e9f4109f2ac5c4423e1aef180f860ed7eb301248af9e4e584cf27f20d",
+      "budgets": [
+        3,
+        5,
+        10,
+        15,
+        20,
+        25,
+        50,
+        75,
+        100
+      ],
+      "runs": 20,
+      "seed": 2026,
+      "task_count": 50,
+      "query_count": 10,
+      "device": "cuda",
+      "cpu_threads": 1,
+      "platform": "Linux-5.14.0-687.25.1.el9_8.x86_64-x86_64-with-glibc2.34",
+      "python": "3.11.18",
+      "versions": {
+        "torch": "2.7.1+cu128",
+        "torchvision": "0.22.1+cu128",
+        "numpy": "2.4.6",
+        "Pillow": "13.0.0",
+        "scikit-learn": "1.9.1",
+        "requests": "2.34.2"
+      },
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "backbone": "resnet18",
+      "weights": "IMAGENET1K_V1",
+      "image_size": 224
+    },
+    "finetune": {
+      "learner": "finetune",
+      "dataset_sha256": "0333aa3e9f4109f2ac5c4423e1aef180f860ed7eb301248af9e4e584cf27f20d",
+      "budgets": [
+        3,
+        5,
+        10,
+        15,
+        20,
+        25,
+        50,
+        75,
+        100
+      ],
+      "runs": 20,
+      "seed": 2026,
+      "task_count": 50,
+      "query_count": 10,
+      "device": "cuda",
+      "cpu_threads": 1,
+      "platform": "Linux-5.14.0-687.25.1.el9_8.x86_64-x86_64-with-glibc2.34",
+      "python": "3.11.18",
+      "versions": {
+        "torch": "2.7.1+cu128",
+        "torchvision": "0.22.1+cu128",
+        "numpy": "2.4.6",
+        "Pillow": "13.0.0",
+        "scikit-learn": "1.9.1",
+        "requests": "2.34.2"
+      },
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "backbone": "resnet18",
+      "weights": "IMAGENET1K_V1",
+      "image_size": 224,
+      "steps": 10,
+      "lr": 0.0001,
+      "trainable": "layer4+head"
+    },
+    "meta_icl": {
+      "learner": "meta_icl",
+      "dataset_sha256": "0333aa3e9f4109f2ac5c4423e1aef180f860ed7eb301248af9e4e584cf27f20d",
+      "budgets": [
+        3,
+        5,
+        10,
+        15,
+        20,
+        25,
+        50,
+        75,
+        100
+      ],
+      "runs": 20,
+      "seed": 2026,
+      "task_count": 50,
+      "query_count": 10,
+      "device": "cuda",
+      "cpu_threads": 1,
+      "platform": "Linux-5.14.0-687.25.1.el9_8.x86_64-x86_64-with-glibc2.34",
+      "python": "3.11.18",
+      "versions": {
+        "torch": "2.7.1+cu128",
+        "torchvision": "0.22.1+cu128",
+        "numpy": "2.4.6",
+        "Pillow": "13.0.0",
+        "scikit-learn": "1.9.1",
+        "requests": "2.34.2"
+      },
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "backbone": "resnet18",
+      "weights": "IMAGENET1K_V1",
+      "image_size": 224,
+      "meta_checkpoint_sha256": "59d772937d9ac361274c8540bc1a74dfb33068bfaa00b85c8f303a62769d3d09",
+      "meta_architecture": {
+        "feature_dim": 512,
+        "hidden_dim": 128,
+        "layers": 2,
+        "heads": 4,
+        "max_classes": 5
+      },
+      "meta_training": {
+        "seed": 2026,
+        "steps": 1000,
+        "batch_size": 16,
+        "queries": 4,
+        "budgets": [
+          3,
+          5,
+          10,
+          15,
+          20,
+          25,
+          50,
+          75,
+          100
+        ],
+        "latent_dim": 8,
+        "lr": 0.0003,
+        "weight_decay": 0.01,
+        "task_types": [
+          "linear",
+          "clusters",
+          "nonlinear"
+        ],
+        "synthetic_tasks": 16000,
+        "training_s": 72.45170555915684,
+        "device": "cpu",
+        "torch_version": "2.6.0+cpu",
+        "validation_seed": 2027,
+        "val_batches_per_type": 30,
+        "synthetic_validation": {
+          "linear": {
+            "accuracy": 0.615625,
+            "chance": 0.3294444444444445,
+            "loss": 0.9163455704847971,
+            "predictions": 1920
+          },
+          "clusters": {
+            "accuracy": 0.9588541666666667,
+            "chance": 0.29500000000000004,
+            "loss": 0.17856185392787058,
+            "predictions": 1920
+          },
+          "nonlinear": {
+            "accuracy": 0.4078125,
+            "chance": 0.3355555555555555,
+            "loss": 1.2618662277857462,
+            "predictions": 1920
+          }
+        }
+      },
+      "query_mode": "independent contextual predictions"
+    }
+  },
+  "aulc_available": true,
+  "aulc_n_tasks": 40,
+  "tasks_per_budget": {
+    "3": 32,
+    "5": 46,
+    "10": 38,
+    "15": 32,
+    "20": 26,
+    "25": 20,
+    "50": 15,
+    "75": 10,
+    "100": 5
+  }
+}

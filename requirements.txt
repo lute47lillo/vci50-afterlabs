@@ -1,0 +1,9 @@
+numpy>=1.24
+Pillow>=9.3
+scipy>=1.10
+matplotlib>=3.7
+# Install matching torch/torchvision builds for your CPU, CUDA, or MPS environment.
+torch>=2.0
+torchvision>=0.15
+scikit-learn>=1.3
+requests>=2.28
