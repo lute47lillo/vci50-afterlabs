@@ -6,7 +6,7 @@ import json
 from itertools import combinations
 from pathlib import Path
 import numpy as np
-from protocol import load_tasks, episodes, read_csv
+from src.protocol import load_tasks, episodes, read_csv
 
 SCORES           = ('accuracy', 'normalized_accuracy', 'adaptation_s', 'inference_s', 'total_s')
 DEFAULT_LEARNERS = ('cnn', 'features', 'finetune', 'retrieval', 'meta_icl')

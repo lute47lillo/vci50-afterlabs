@@ -7,8 +7,8 @@ import platform
 from importlib.metadata import version
 from pathlib import Path
 import torch
-from vci50.src.learners import CNNLearner, ResNetBackbone, FeatureLearner, FineTuneLearner, RetrievalLearner, MetaICLLearner
-from vci50.src.protocol import load_tasks, episodes
+from learners import CNNLearner, ResNetBackbone, FeatureLearner, FineTuneLearner, RetrievalLearner, MetaICLLearner
+from protocol import load_tasks, episodes
 
 METHODS = ('cnn', 'features', 'finetune', 'retrieval', 'meta_icl')
 

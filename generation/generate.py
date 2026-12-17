@@ -10,8 +10,8 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw
 
-from vci50.generation.primitives import COLORS, SHAPES, SAMPLERS, object_scene, render
-from vci50.generation.rules import select_rules
+from primitives import COLORS, SHAPES, SAMPLERS, object_scene, render
+from rules import select_rules
 
 CLASS_NAMES   = ('dax', 'wug', 'zup', 'kiv', 'mep', 'fep', 'tav', 'bim', 'nox', 'lud')
 SUPPORT_SIZES = (3, 5, 10, 15, 20, 25, 50, 75, 100)

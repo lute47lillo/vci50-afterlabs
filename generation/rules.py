@@ -3,7 +3,7 @@ from collections import Counter
 from dataclasses import dataclass
 from itertools import combinations
 import numpy as np
-from vci50.generation.primitives import ANGLES, COLORS, FILLS, SHAPES, SAMPLERS
+from primitives import ANGLES, COLORS, FILLS, SHAPES, SAMPLERS
 
 @dataclass(frozen=True)
 class Rule:

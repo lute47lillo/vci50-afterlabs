@@ -24,7 +24,7 @@ def features(path):
     return bg.astype(float)/255, small
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser  = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--data',type=Path,default=Path('data'))
     args    = parser.parse_args()
     

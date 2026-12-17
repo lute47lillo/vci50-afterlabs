@@ -7,8 +7,8 @@ import torch
 
 from pathlib import Path
 from torch.nn import functional as F
-from vci50.src.benchmark import get_device
-from vci50.src.learners import clock, ContextTransformer, synthetic_episode, TASK_TYPES, CHECKPOINT_VERSION
+from src.benchmark import get_device
+from src.learners import clock, ContextTransformer, synthetic_episode, TASK_TYPES, CHECKPOINT_VERSION
 
 def sample_batch(args, rng, device, kind):
     budget    = rng.choice(args.budgets)
