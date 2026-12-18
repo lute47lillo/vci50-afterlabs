@@ -7,10 +7,12 @@ import platform
 from importlib.metadata import version
 from pathlib import Path
 import torch
-from learners import CNNLearner, ResNetBackbone, FeatureLearner, FineTuneLearner, RetrievalLearner, MetaICLLearner
+from learners import CNNLearner, ResNetBackbone, FeatureLearner, FineTuneLearner, RetrievalLearner, MetaICLLearner, CueAverageLearner, CUES, SIDE
 from protocol import load_tasks, episodes
 
-METHODS = ('cnn', 'features', 'finetune', 'retrieval', 'meta_icl')
+CUE_LEARNERS   = {'cue_average': CueAverageLearner}
+RESNET_METHODS = ('features', 'finetune', 'retrieval', 'meta_icl', 'spatial_prototypes', *CUE_LEARNERS)
+METHODS        = ('cnn',) + RESNET_METHODS
 
 def atomic_json(path, data):
     temporary = path.with_suffix('.tmp')
@@ -37,6 +39,8 @@ def build_learner(name, args, device, backbone=None):
         return RetrievalLearner(backbone)
     if name == 'meta_icl':
         return MetaICLLearner(backbone, args.meta_checkpoint)
+    if name in CUE_LEARNERS:
+        return CUE_LEARNERS[name](backbone)
 
 def configuration(name, args, device, fingerprint):
     """Record the settings that affect predictions or measured latency."""
@@ -49,7 +53,7 @@ def configuration(name, args, device, fingerprint):
         settings['gpu'] = torch.cuda.get_device_name(device)
     if name == 'cnn':
         settings.update(steps=args.cnn_steps, lr=args.cnn_lr, image_size=64)
-    if name in ('features', 'finetune', 'retrieval', 'meta_icl'):
+    if name in RESNET_METHODS:
         settings.update(backbone='resnet18', weights='IMAGENET1K_V1', image_size=args.resnet_size)
     if name == 'features':
         settings.update(logreg_c=args.logreg_c)
@@ -60,6 +64,11 @@ def configuration(name, args, device, fingerprint):
         settings.update(meta_checkpoint_sha256=hashlib.sha256(args.meta_checkpoint.read_bytes()).hexdigest(),
                         meta_architecture=checkpoint['architecture'], meta_training=checkpoint['training'],
                         query_mode='independent contextual predictions')
+    if name in CUE_LEARNERS:
+        settings.update(cues=list(CUES), cue_image_size=SIDE)
+    if name == 'cue_average':
+        settings.update(selection='uniform_cosine_average')
+    
     return settings
 
 def relative_paths(paths, folder):
@@ -170,7 +179,7 @@ def parse_args():
     parser.add_argument('--finetune-lr', type=float, default=.0001)
     parser.add_argument('--meta-checkpoint', type=Path, default=Path('meta_icl_prior/meta_icl.pt'))
 
-    args = parser.parse_args()
+    args          = parser.parse_args()
     args.budgets  = sorted(set(args.budgets))
     args.learners = list(dict.fromkeys(args.learners))
 
@@ -203,7 +212,7 @@ def main():
     backbone = None
     for name in args.learners:
         config = configuration(name, args, device, fingerprint)
-        if name in ('features', 'finetune', 'retrieval', 'meta_icl') and backbone is None:
+        if name in RESNET_METHODS and backbone is None:
             backbone = ResNetBackbone(device, args.resnet_size)
         learner = build_learner(name, args, device, backbone)
         run_method(name, learner, tasks, args, config)

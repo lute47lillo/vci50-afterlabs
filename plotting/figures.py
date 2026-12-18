@@ -2,7 +2,6 @@ import argparse
 import csv
 import json
 from pathlib import Path
-
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -14,12 +13,12 @@ from matplotlib.ticker import MaxNLocator, LogLocator, NullFormatter, FuncFormat
 # =================
 # Style Helpers
 # =================
-NAMES   = {'cnn': 'Tiny-CNN', 'features': 'ResNet18 + Log. Regression', 'finetune': 'ResNet18 Fine-Tuning',
-           'retrieval': 'ResNet18 + Prototypes', 'meta_icl': 'ResNet18 + Meta-ICL'}
-COLORS  = {'cnn': '#626B78', 'features': '#0072B2', 'finetune': '#D55E00',
-           'retrieval': '#009E73', 'meta_icl': '#8B4BA5'}
-MARKERS   = ('o', 's', '^', 'D', 'P')
-INK, GRID = '#202A36', '#DCE2E9'
+NAMES = {'cnn': 'Tiny-CNN', 'features': 'ResNet18 + Log. Regression', 'finetune': 'ResNet18 Fine-Tuning',
+         'retrieval': 'ResNet18 + Prototypes', 'meta_icl': 'ResNet18 + Meta-ICL', 'cue_average': 'Cue Average'}
+COLORS       = {'cnn': '#626B78', 'features': '#0072B2', 'finetune': '#D55E00', 
+                'retrieval': '#009E73', 'meta_icl': '#8B4BA5', 'cue_average': '#AD7B05'}
+MARKERS      = {'cnn': 'o', 'features': 's', 'finetune': '^', 'retrieval': 'D', 'meta_icl': 'P', 'cue_average': 'v'}
+INK, GRID    = '#202A36', '#DCE2E9'
 PHASE_COLORS = ('#365C86', '#E3AD58')
 FAMILY_NAMES = {'recognition': 'Recognition', 'numerical': 'Numerical reasoning', 'spatial': 'Spatial relationships',
                 'geometry': 'Geometry', 'texture': 'Textures', 'logic': 'Logical composition', 'sequence': 'Sequential patterns',
@@ -30,7 +29,15 @@ def color(learner, index): return COLORS.get(learner, plt.get_cmap('tab10')(inde
 
 def short_name(learner):
     return {'features': 'ResNet18\n+ Log. Regression', 'finetune': 'ResNet18\nFine-Tuning',
-            'retrieval': 'ResNet18\n+ Prototypes', 'meta_icl': 'ResNet18\n+ Meta-ICL'}.get(learner, name(learner))
+            'retrieval': 'ResNet18\n+ Prototypes', 'meta_icl': 'ResNet18\n+ Meta-ICL',
+            'cue_average': 'Cue\nAverage'}.get(learner, name(learner))
+
+def line_style(learner, index):
+    # Keep symbols and colours consistent when showing a subset of methods.
+    marker = MARKERS.get(learner, ('o', 's', '^', 'D', 'P', 'X')[index % 6])
+    return dict(color=color(learner, index), marker=marker, linewidth=2.2,
+                linestyle='--' if learner == 'cue_selection' else '-',
+                markersize=10 if marker == '*' else 6.5, markeredgecolor='white', markeredgewidth=.7)
 
 def set_style():
     """One shared style for every figure; no external fonts or TeX required."""
@@ -69,9 +76,7 @@ def log_ticks(axis):
 def panel_title(ax, letter, title): ax.set_title(f'({letter})  {title}', loc='left')
 
 def learner_handles(learners, chance=False):
-    handles = [Line2D([0], [0], color=color(l, i), marker=MARKERS[i % len(MARKERS)], 
-                      linewidth=2.2, markersize=6.5, markeredgecolor='white',
-                      markeredgewidth=.7, label=name(l)) for i, l in enumerate(learners)]
+    handles = [Line2D([0], [0], label=name(l), **line_style(l, i)) for i, l in enumerate(learners)]
     if chance:
         handles.append(Line2D([0], [0], color=INK, linestyle='--', linewidth=1.3, label='Uniform chance'))
     return handles
@@ -134,8 +139,7 @@ def plot_band(ax, budgets, selected, metric, learner, index, scale=1):
     mean, low, high = [scale*np.array([float(r[k]) for r in selected]) for k in (metric, f'{metric}_ci_low', f'{metric}_ci_high')]
     c = color(learner, index)
     ax.fill_between(budgets, low, high, color=c, alpha=.13, linewidth=0, zorder=2)
-    ax.plot(budgets, mean, marker=MARKERS[index % len(MARKERS)], color=c, linewidth=2.2,
-            markersize=6.5, markeredgecolor='white', markeredgewidth=.7, zorder=3)
+    ax.plot(budgets, mean, zorder=3, **line_style(learner, index))
 
 def learning_curves(rows, config, out, *, show_ci=False, log_x=True):
     """Plot eligible-task means with optional confidence intervals."""
@@ -168,9 +172,7 @@ def learning_curves(rows, config, out, *, show_ci=False, log_x=True):
                 plot_band(ax, budgets, selected, metric, learner, i, scale=100)
             else:
                 means = [100 * float(r[metric]) for r in selected]
-                ax.plot(budgets, means, marker=MARKERS[i % len(MARKERS)],
-                        color=color(learner, i), linewidth=2.2, markersize=6.5,
-                        markeredgecolor='white', markeredgewidth=.7, zorder=3)
+                ax.plot(budgets, means, zorder=3, **line_style(learner, i))
 
         # Chance varies with the class composition of eligible tasks.
         baseline = dict(color=INK, linestyle='--', linewidth=1.3, alpha=.85, zorder=1)
@@ -292,69 +294,70 @@ def family_heatmap(rows, config, budget, out, normalized=False):
     cbar.ax.tick_params(labelsize=10)
     save(fig, out, 'fig2_family_heatmap')
 
-def efficiency(rows, curves, task_rows, config, out):
+def task_means(rows, config):
+    """Average scored budgets within each task, then give every task equal weight."""
     learners, budgets = config['learners'], config['budgets']
-    lookup            = {r['learner']: r for r in rows}
+    scores = {learner: {} for learner in learners}
+    for row in rows:
+        learner, budget = row['learner'], int(row['budget'])
+        if learner not in scores or budget not in budgets:
+            continue
+        key = (row['task_id'], budget)
+        if key in scores[learner]:
+            raise ValueError(f'Duplicate score for {learner}, {key}.')
+        scores[learner][key] = (float(row['accuracy']), float(row['adaptation_s']), float(row['inference_s']))
+
+    # Each learner must face the same tasks at the same budgets.
+    keys = scores[learners[0]].keys()
+    if not keys or any(values.keys() != keys for values in scores.values()):
+        raise ValueError('Learners must have matching task and budget pairs in per_task.csv.')
+    by_task = {}
+    for task, budget in keys:
+        by_task.setdefault(task, []).append((task, budget))
+
+    for budget in budgets:
+        expected = config.get('tasks_per_budget', {}).get(str(budget))
+        if expected is not None and sum(b == budget for _, b in keys) != int(expected):
+            raise ValueError(f'Inconsistent task counts at budget {budget}.')
+
+    means = []
+    for learner in learners:
+        task_values = [np.mean([scores[learner][key] for key in group], axis=0) for group in by_task.values()]
+        means.append(np.mean(task_values, axis=0))
+    return np.array(means), len(by_task)
+
+def efficiency(task_rows, curves, config, out):
+    learners, budgets = config['learners'], config['budgets']
     curve_lookup      = {(r['learner'], int(r['budget'])): r for r in curves}
-    task_lookup       = {(r['learner'], r['task_id']): float(r['total_s']) for r in task_rows}
+    means, n_tasks    = task_means(task_rows, config)
     
-    tasks     = sorted({r['task_id'] for r in task_rows})
-    reference = 'cnn' if 'cnn' in learners else learners[0]
-    costs     = {l: np.array([task_lookup[l, t] for t in tasks]) for l in learners}
-   
-    if any(not np.isfinite(v).all() or (v <= 0).any() for v in costs.values()):
-        raise ValueError('Relative log-cost requires positive finite task-solving times.')
-    rng   = np.random.default_rng(config['bootstrap_seed'])
-    draws = rng.integers(len(tasks), size=(config['bootstrap'], len(tasks)))
-    
-    reference_draws = costs[reference][draws].mean(axis=1)
-    legend_rows     = int(np.ceil(len(learners)/3))
-    
-    fig  = plt.figure(figsize=(max(16.2, 1.25*len(learners)+10.5), 5.3+.33*legend_rows), layout='constrained')
-    grid = fig.add_gridspec(3, 3, height_ratios=[.10, 1, .10*legend_rows], width_ratios=[1, 1.15, 1])
-    ax, timing, scaling = [fig.add_subplot(grid[1, i]) for i in range(3)]
+    accuracy              = 100 * means[:, 0]
+    adaptation, inference = 1000 * means[:, 1:].T
 
-    # (a) Preserve the paired bootstrap of the relative mean task-solving cost.
-    for i, learner in enumerate(learners):
-        r = lookup[learner]
-        x = costs[learner].mean() / costs[reference].mean()
-        lo, hi   = np.quantile(costs[learner][draws].mean(axis=1) / reference_draws, [.025, .975])
-        y        = 100*float(r['aulc'])
-        ylo, yhi = 100*float(r['aulc_ci_low']), 100*float(r['aulc_ci_high'])
-        ax.errorbar(x, y, xerr=[[max(0, x-lo)], [max(0, hi-x)]],
-                    yerr=[[max(0, y-ylo)], [max(0, yhi-y)]], color=color(learner, i),
-                    marker=MARKERS[i % len(MARKERS)], markersize=8, linestyle='none',
-                    capsize=3.5, elinewidth=1.5, markeredgecolor='white', markeredgewidth=.7, zorder=3)
-    
-    ax.axvline(1, linestyle='--', color='#707C89', linewidth=1.2)
-    ax.set(xscale='log', xlabel=f'Relative task-solving cost (× {name(reference)})', ylabel='AULC (%)', ylim=(0, 100))
-    
-    ax.yaxis.set_major_locator(MaxNLocator(nbins=5))
-    ax.margins(x=.15)
-    log_ticks(ax.xaxis)
-    style_axis(ax, grid='both')
-    panel_title(ax, 'a', 'Sample efficiency vs. cost')
+    legend_rows = int(np.ceil(len(learners) / 3))
+    fig         = plt.figure(figsize=(max(13.8, 1.3 * len(learners) + 7.5), 5.3 + .33 * legend_rows), layout='constrained')
+    grid        = fig.add_gridspec(3, 2, height_ratios=[.10, 1, .10 * legend_rows], width_ratios=[1.18, 1])
+    timing, scaling = [fig.add_subplot(grid[1, i]) for i in range(2)]
 
-    # (b) Phase colors are fixed across all learners; bars retain a zero baseline.
-    x          = np.arange(len(learners))
-    adaptation = np.array([float(lookup[l]['adaptation_s']) for l in learners])
-    inference  = np.array([float(lookup[l]['inference_s']) for l in learners])
-    timing.bar(x, adaptation, width=.66, color=PHASE_COLORS[0], edgecolor='white', linewidth=.7, label='Adaptation', zorder=3)
-    timing.bar(x, inference, bottom=adaptation, width=.66, color=PHASE_COLORS[1], edgecolor='white', linewidth=.7, label='Inference (10 queries)', zorder=3)
-    
-    totals  = adaptation+inference
-    maximum = max(totals.max(), 1e-12)
+    # (a) Bar height is total time in milliseconds. Labels show mean test accuracy.
+    x    = np.arange(len(learners))
+    bars = dict(width=.64, edgecolor='white', linewidth=.7, zorder=3)
+    timing.bar(x, adaptation, color=PHASE_COLORS[0], label='Adaptation', **bars)
+    timing.bar(x, inference, bottom=adaptation, color=PHASE_COLORS[1], label='Inference (10 queries)', **bars)
+
+    totals = adaptation + inference
     for i, total in enumerate(totals):
-        timing.text(i, total+.018*maximum, f'{total:.3g}', ha='center', va='bottom', fontsize=9, fontweight='bold', color=INK)
-    
-    timing.set_xticks(x, [short_name(l) for l in learners], fontsize=9)
-    timing.set(xlabel='Learning approach', ylabel='Mean task-solving time (s)', ylim=(0, 1.38*maximum))
-    timing.yaxis.set_major_locator(MaxNLocator(nbins=5))
-    timing.legend(loc='upper left', fontsize=9, frameon=False, handlelength=1.3)
-    style_axis(timing)
-    panel_title(timing, 'b', 'Adaptation and inference')
+        timing.annotate(f'{accuracy[i]:.1f}%', (i, total), xytext=(0, 5), textcoords='offset points',
+                        ha='center', va='bottom', fontsize=11, fontweight='bold', color=INK)
 
-    # (c) Keep uncertainty bands and use log scaling only for positive intervals.
+    timing.set_xticks(x, [short_name(l) for l in learners], fontsize=9)
+    timing.set(xlabel='Learning approach', ylabel='Mean time per task (ms)', ylim=(0, 1.28 * max(totals.max(), 1e-12)))
+    timing.yaxis.set_major_locator(MaxNLocator(nbins=6))
+    timing.legend(loc='upper center', ncol=2, fontsize=10, frameon=False, handlelength=1.4)
+    style_axis(timing)
+    panel_title(timing, 'a', 'Time per task and test accuracy')
+
+    # (b) Keep uncertainty bands and use log scaling only for positive intervals.
     use_log = all(float(r['adaptation_s_ci_low']) > 0 for r in curves)
     for i, learner in enumerate(learners):
         selected = [curve_lookup[learner, n] for n in budgets]
@@ -371,18 +374,84 @@ def efficiency(rows, curves, task_rows, config, out):
     scaling.margins(x=.04)
     style_axis(scaling)
     separate_first_ticks(scaling)
-    panel_title(scaling, 'c', 'Test-time adaptation scaling')
-    coverage = f'{min(budgets)}-{max(budgets)} labelled examples'
-    if any(int(r['n_tasks']) != config.get('n_tasks', 50) for r in curves):
-        coverage = f'(a–b) {len(tasks)} tasks, each over its available budgets  ·  (c) {coverage}'
+    panel_title(scaling, 'b', 'Test-time adaptation scaling')
     heading(fig, grid, 'Sample efficiency and computational cost',
-            f"VCI-50  |  {coverage}  ·  Error bars and bands: 95% task-bootstrap CI")
+            f'VCI-50  |  (a) {n_tasks} equally weighted tasks  ·  Percentages show mean test accuracy  ·  '
+            '(b) Shading shows 95% task-bootstrap CIs')
     shared_legend(fig.add_subplot(grid[2, :]), learners)
     save(fig, out, 'fig3_efficiency')
+    
+def cue_average_curve(rows, config, out):
+    """Compare three learners on the same tasks at every label budget."""
+    methods = ('retrieval', 'finetune', 'cue_average')
+    budgets = (5, 10, 15, 20)
 
-def make_figures(analysis, out, budget=None, normalized=False):
+    if not set(methods) <= set(config['learners']) or not set(budgets) <= set(config['budgets']):
+        return
+
+    # Each row already averages the runs for one learner, task and budget.
+    by_task = {}
+    for row in rows:
+        method, n = row['learner'], int(row['budget'])
+        if method in methods and n in budgets:
+            by_task.setdefault(row['task_id'], {})[method, n] = 100 * float(row['accuracy'])
+
+    # Keep only tasks evaluated under every condition.
+    matched = [t for t in by_task.values() if len(t) == len(methods) * len(budgets)]
+
+    if not matched:
+        raise ValueError('No tasks are shared by all three learners at all four budgets.')
+
+    fig, ax = plt.subplots(figsize=(12, 6.75))
+    fig.subplots_adjust(left=.10, right=.68, bottom=.15, top=.77)
+
+    fig.text(.05, .90, 'Does averaging visual cues improve accuracy?',
+             fontsize=23, weight='bold')
+
+    fig.text(.05, .83, f"The same {len(matched)} tasks at every budget  ·  "
+             f"{config['runs']} runs per task and budget", fontsize=14, color='#435671')
+
+    for i, method in enumerate(methods):
+        means = [np.mean([t[method, n] for t in matched]) for n in budgets]
+
+        style = line_style(method, i)
+        style.update(linewidth=3.5 if method == 'cue_average' else 2.5, markersize=9)
+
+        ax.plot(budgets, means, **style)
+
+        # Label each curve directly instead of using a separate legend.
+        ax.annotate(f'{means[-1]:.1f}%   {name(method)}', (budgets[-1], means[-1]),
+                    xytext=(16, 0), textcoords='offset points', va='center',
+                    color=style['color'], fontsize=12, weight='bold')
+
+    ax.set_xticks(budgets)
+    ax.set_xlabel('Labelled examples per task', fontsize=14, labelpad=10)
+    ax.set_ylabel('Mean test accuracy (%)', fontsize=14, labelpad=10)
+
+    ax.yaxis.set_major_locator(MaxNLocator(nbins=5, integer=True))
+    ax.margins(x=.03, y=.13)
+    ax.grid(axis='y')
+    ax.tick_params(length=0, pad=8, labelsize=12)
+
+    ax.spines[['top', 'left', 'right']].set_visible(False)
+    ax.spines['bottom'].set_color(GRID)
+
+    save(fig, out, 'fig4_cue_average')
+
+def make_figures(analysis, out, budget=None, normalized=False, learners=None):
     config = json.loads((analysis/'analysis_config.json').read_text())
-    curves = read_csv(analysis/'learning_curve.csv')
+    if learners is not None:
+        missing = [key for key in learners if key not in config['learners']]
+        if missing:
+            raise ValueError(f"Unscored learners: {', '.join(missing)}. Include them when running metrics.py.")
+        if not learners or len(set(learners)) != len(learners):
+            raise ValueError('Provide a nonempty list of unique learner names.')
+        config['learners'] = list(learners)
+
+    def selected_rows(filename):
+        return [r for r in read_csv(analysis / filename) if r['learner'] in config['learners']]
+
+    curves = selected_rows('learning_curve.csv')
     config['budgets'] = scored_budgets(curves, config)
     budget = max(config['budgets']) if budget is None else budget
     
@@ -392,15 +461,10 @@ def make_figures(analysis, out, budget=None, normalized=False):
     out.mkdir(parents=True, exist_ok=True)
     set_style()
     learning_curves(curves, config, out)
-    family_heatmap(read_csv(analysis/'per_family.csv'), config, budget, out, normalized)
-    
-    if config['aulc_available']:
-        efficiency(read_csv(analysis/'learner_summary.csv'), curves, read_csv(analysis/'task_aulc.csv'), config, out)
-    else:
-        print('Figure 3 omitted because no task has two scored budgets.')
-    if 'icl' in config['learners']:
-        print('ICL latency includes remote context processing and transport; compare as system-level latency, not matched-hardware compute.')
-    
+    family_heatmap(selected_rows('per_family.csv'), config, budget, out, normalized)
+    efficiency(selected_rows('per_task.csv'), curves, config, out)
+    cue_average_curve(selected_rows('per_task.csv'), config, out)
+
     print(f'Figures saved to {out}')
 
 def main():
@@ -408,9 +472,10 @@ def main():
     parser.add_argument('--analysis', type=Path, default=Path('analysis/test'))
     parser.add_argument('--out', type=Path, default=None)
     parser.add_argument('--budget', type=int, default=None, help='Heatmap budget; default is largest evaluated budget.')
+    parser.add_argument('--learners', nargs='+', help='Show only these scored learners, in this order.')
     parser.add_argument('--normalized-heatmap', action='store_true')
     args = parser.parse_args()
-    make_figures(args.analysis, args.out or args.analysis/'figures', args.budget, args.normalized_heatmap)
+    make_figures(args.analysis, args.out or args.analysis/'figures', args.budget, args.normalized_heatmap, args.learners)
 
 if __name__ == '__main__':
     main()

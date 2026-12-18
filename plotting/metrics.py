@@ -9,7 +9,7 @@ import numpy as np
 from src.protocol import load_tasks, episodes, read_csv
 
 SCORES           = ('accuracy', 'normalized_accuracy', 'adaptation_s', 'inference_s', 'total_s')
-DEFAULT_LEARNERS = ('cnn', 'features', 'finetune', 'retrieval', 'meta_icl')
+DEFAULT_LEARNERS = ('cnn', 'features', 'finetune', 'retrieval', 'meta_icl', 'cue_average')
 
 # =================
 # I/O
@@ -48,6 +48,9 @@ def load_metadata(data, tasks):
     return families, truth
 
 def load_configs(results, learners):
+    missing = [name for name in learners if not (results / name / 'config.json').is_file()]
+    require(not missing, f"Missing results for {', '.join(missing)} in {results}. "
+            "Run those learners or use --learners to select the available results.")
     configs = {name: read_json(results / name / 'config.json') for name in learners}
     first   = configs[learners[0]]
     fields  = ('dataset_sha256', 'budgets', 'runs', 'seed', 'task_count', 'query_count')
@@ -277,7 +280,7 @@ def main():
     parser.add_argument('--data', type=Path, default=Path('data'))
     parser.add_argument('--results', type=Path, default=Path('stage2_results'))
     parser.add_argument('--out', type=Path, default=Path('stage2_analysis'))
-    parser.add_argument('--learners', nargs='+', default=list(DEFAULT_LEARNERS))
+    parser.add_argument('--learners', nargs='+', default=list(DEFAULT_LEARNERS), help='Learners to score. Default: ' + ', '.join(DEFAULT_LEARNERS))
     parser.add_argument('--bootstrap', type=int, default=10000)
     parser.add_argument('--bootstrap-seed', type=int, default=2026)
     args = parser.parse_args()

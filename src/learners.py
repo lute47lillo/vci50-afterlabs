@@ -140,16 +140,19 @@ class FeatureLearner:
 class RetrievalLearner:
     def __init__(self, backbone):
         self.backbone = backbone
+        
+    def embed(self, paths):
+        return self.backbone.embeddings(paths)
 
     def run(self, episode):
         start = clock(self.backbone.device)
-        z     = self.backbone.embeddings(episode['support'])
+        z     = self.embed(episode['support'])
         
         prototypes = np.stack([z[episode['labels'] == c].mean(0) for c in range(len(episode['classes']))])
         prototypes /= np.maximum(np.linalg.norm(prototypes, axis=1, keepdims=True), 1e-12)
        
         middle = clock(self.backbone.device)
-        query  = self.backbone.embeddings(episode['query'])
+        query  = self.embed(episode['query'])
         labels = (query @ prototypes.T).argmax(1).tolist()
         end    = clock(self.backbone.device)
         return Result(labels, middle - start, end - middle, {'trainable_parameters': 0})
@@ -299,3 +302,69 @@ class MetaICLLearner:
         return Result(predictions, middle - start, end - middle,
                       {'trainable_parameters': 0, 'context_parameters': sum(p.numel() for p in self.model.parameters()), 
                        'meta_training_seed': self.training['seed']})
+   
+# ================
+# Stage 3 - Follow-Up 
+# ================
+CUES   = ('resnet', 'colour', 'coverage', 'orientation', 'frequency')
+SIDE   = 128
+freq   = np.fft.fftfreq(SIDE) * SIDE
+RADIUS = np.rint(np.hypot(freq[:, None], freq[None, :])).astype(int).ravel()
+
+def unit(x): return x / np.maximum(np.linalg.norm(x, axis=-1, keepdims=True), 1e-12)
+
+def describe(path):
+    """Four generic descriptors, computed independently for each image."""
+    with Image.open(path) as image:
+        rgb = np.asarray(image.convert('RGB').resize((SIDE, SIDE), Image.Resampling.BILINEAR))
+
+    # Four bins on each RGB axis. Square roots give smaller colour regions some weight.
+    r, g, b = (rgb // 64).transpose(2, 0, 1)
+    colour  = np.bincount((16 * r + 4 * g + b).ravel(), minlength=64)
+
+    x          = rgb.astype(np.float64) / 255
+    border     = np.concatenate((x[0], x[-1], x[1:-1, 0], x[1:-1, -1]))
+    background = np.median(border, axis=0)
+    fraction   = (np.max(np.abs(x - background), axis=2) > 0.1).mean()
+    coverage   = np.array([fraction, 1 - fraction])
+
+    grey   = x @ np.array([0.299, 0.587, 0.114])
+    dy, dx = np.gradient(grey)
+    angle  = np.arctan2(dy, dx) % np.pi
+    bins   = np.floor(angle * 12 / np.pi).astype(int) % 12
+    orientation = np.bincount(bins.ravel(), weights=np.hypot(dx, dy).ravel(), minlength=12)
+
+    # Ignore average brightness and pool spectral energy by radial frequency.
+    energy    = np.abs(np.fft.fft2(grey - grey.mean())) ** 2
+    frequency = np.bincount(RADIUS, weights=energy.ravel())[1:]
+    return tuple(unit(np.sqrt(v)) for v in (colour, coverage, orientation, frequency))
+
+def simple_features(paths):
+    rows = [describe(p) for p in paths]
+    return {key: np.stack(col) for key, col in zip(CUES[1:], zip(*rows))}
+
+def prototypes(x, y, n_classes):
+    means = np.stack([x[y == c].mean(0) for c in range(n_classes)])
+    return unit(means)
+
+class CueAverageLearner:
+    """Control using exactly the same descriptors, with uniform score averaging."""
+    def __init__(self, backbone):
+        self.backbone = backbone
+
+    def run(self, episode):
+
+        start     = clock(self.backbone.device)
+        y         = np.asarray(episode['labels'])
+        n_classes = len(episode['classes'])
+        support   = {'resnet': self.backbone.embeddings(episode['support'])}
+        support.update(simple_features(episode['support']))
+        centres = {key: prototypes(x, y, n_classes) for key, x in support.items()}
+
+        middle = clock(self.backbone.device)
+        query  = {'resnet': self.backbone.embeddings(episode['query'])}
+        query.update(simple_features(episode['query']))
+        scores      = sum(query[k] @ centres[k].T for k in CUES) / len(CUES)
+        predictions = scores.argmax(axis=1).tolist()
+        end         = clock(self.backbone.device)
+        return Result(predictions, middle - start, end - middle, dict(trainable_parameters=0))
