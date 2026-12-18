@@ -4,7 +4,8 @@
     "features",
     "retrieval",
     "finetune",
-    "meta_icl"
+    "meta_icl",
+    "cue_average"
   ],
   "budgets": [
     3,
@@ -265,6 +266,50 @@
         }
       },
       "query_mode": "independent contextual predictions"
+    },
+    "cue_average": {
+      "learner": "cue_average",
+      "dataset_sha256": "0333aa3e9f4109f2ac5c4423e1aef180f860ed7eb301248af9e4e584cf27f20d",
+      "budgets": [
+        3,
+        5,
+        10,
+        15,
+        20,
+        25,
+        50,
+        75,
+        100
+      ],
+      "runs": 50,
+      "seed": 2026,
+      "task_count": 50,
+      "query_count": 10,
+      "device": "cuda",
+      "cpu_threads": 1,
+      "platform": "Linux-5.14.0-687.25.1.el9_8.x86_64-x86_64-with-glibc2.34",
+      "python": "3.11.18",
+      "versions": {
+        "torch": "2.7.1+cu128",
+        "torchvision": "0.22.1+cu128",
+        "numpy": "2.4.6",
+        "Pillow": "13.0.0",
+        "scikit-learn": "1.9.1",
+        "requests": "2.34.2"
+      },
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "backbone": "resnet18",
+      "weights": "IMAGENET1K_V1",
+      "image_size": 224,
+      "cues": [
+        "resnet",
+        "colour",
+        "coverage",
+        "orientation",
+        "frequency"
+      ],
+      "cue_image_size": 128,
+      "selection": "uniform_cosine_average"
     }
   },
   "aulc_available": true,
