@@ -92,11 +92,11 @@ PY
 # Stage 2.1 - Benchmarking (Analysis) --learners cnn features retrieval finetune meta_icl
 # ------------------------------
 ### 1. Compute all metrics 
-python plotting/metrics.py --data dataset --results results/complete_50runs --out analysis/complete_50runs_all \
-    --learners cnn features retrieval finetune meta_icl cue_average
+# python plotting/metrics.py --data dataset --results results/complete_50runs --out analysis/complete_50runs \
+#     --learners cnn features retrieval finetune meta_icl cue_average
 
 ### 2. Plot the figures
-# python plotting/figures.py --analysis analysis/complete_50runs_all --budget 5
+# python plotting/figures.py --analysis analysis/complete_50runs --budget 5
 
 # ------------------------------
 # Stage 3 - Follow-up Experiment (New Learner)
