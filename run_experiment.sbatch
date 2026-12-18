@@ -12,12 +12,12 @@
 #SBATCH --gres=gpu:1
 
 # Specify memory.
-#SBATCH --mem=18G
+#SBATCH --mem=10G
 
 # Maximum time limit of 10 minutes.
-#SBATCH --time=02:00:00
+#SBATCH --time=01:30:00
 # Decide the name of the job.
-#SBATCH --job-name=finetune_gpu
+#SBATCH --job-name=cue_spatial_gpu
 # Name of the slurm output. x = job name.
 #SBATCH --output=zz_full_runs/%j_%x.out
 
@@ -66,20 +66,20 @@ PY
 # ------------------------------
 
 ### 1. Generate the Dataset Benchmark VCI-50
-python generation/generate.py --out dataset --seed 2026
+# python generation/generate.py --out dataset --seed 2026
 
 ### 2. Audit all tasks comply with requirements
-python generation/audit.py --data dataset
+# python generation/audit.py --data dataset
 
 # ------------------------------
 # Stage 2.1 - Benchmarking (Execution)
 # ------------------------------
 ### NOTE: Meta-ICL requires an extra step.
-python src/train_meta_icl.py --out results/meta_icl_complete_prior --device cuda --steps 1000 --batch-size 16 --seed 2026
+# python src/train_meta_icl.py --out results/meta_icl_complete_prior --device cuda --steps 1000 --batch-size 16 --seed 2026
 
 ### Run for all combined
-python src/benchmark.py --data dataset --learners cnn features finetune retrieval meta_icl --runs 50 --seed 2026 --out results/complete_50runs \
-    --meta-checkpoint results/meta_icl_complete_prior/meta_icl.pt --device cuda
+# python src/benchmark.py --data dataset --learners cnn features finetune retrieval meta_icl --runs 50 --seed 2026 --out results/complete_50runs \
+#     --meta-checkpoint results/meta_icl_complete_prior/meta_icl.pt --device cuda
 
 ### Run independently to save time
 # python src/benchmark.py --data dataset --runs 50 --learners cnn --out results/complete_50runs --device cuda
@@ -92,12 +92,14 @@ python src/benchmark.py --data dataset --learners cnn features finetune retrieva
 # Stage 2.1 - Benchmarking (Analysis) --learners cnn features retrieval finetune meta_icl
 # ------------------------------
 ### 1. Compute all metrics 
-python plotting/metrics.py --data dataset --results results/complete_50runs --out analysis/complete_50runs --learners cnn features retrieval finetune meta_icl
+python plotting/metrics.py --data dataset --results results/complete_50runs --out analysis/complete_50runs_all \
+    --learners cnn features retrieval finetune meta_icl cue_average
 
 ### 2. Plot the figures
-python plotting/figures.py --analysis analyanalysis/complete_50 --budget 5
+# python plotting/figures.py --analysis analysis/complete_50runs_all --budget 5
 
 # ------------------------------
 # Stage 3 - Follow-up Experiment (New Learner)
 # ------------------------------
-### TODO
+# python src/benchmark.py --data dataset --runs 50 --learners cue_average --out results/complete_50runs --device cuda
+

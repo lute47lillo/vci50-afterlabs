@@ -6,7 +6,7 @@ Few-shot learning is the evaluation setting, not a restriction on the method.
 See `summary.md` for the final 50 task definitions, selection criteria, class meanings, controls and references.
 See `learners.md` for the esummary and explanation of all benchmarked learners
 See `analysis.md` for the analysis of final results and figure creation.
-See `meta_icl.md` for the explicit explanation of Meta In-context learning method.
+See `meta_icl.md` for the explanation of Meta In-context learning method.
 
 ## Run
 
